@@ -1,12 +1,12 @@
-# Intro Lessons - Part 2. Your first program!
+# Intro Lessons - Part 2: Your first program!
 
 Now that you have the Arduino IDE up and running, we will make our first program and upload it to the Arduino. 
 
-## Understand the basic program structure
+## Understand the basic program building blocks
 
 Arduino programs, which they call "sketches," are written in a variant of the C++ language. If that means something to you, then you probably have a good head start. If it doesn't mean anything to you, don't worry. We'll go over everything you need to know to get coding.
 
-You can think of a program as a list of instructions for a computer to follow. There are some rules about how the computer reads, understands, and tries to follow those instructions.
+You can think of a program as a list of instructions for a computer to follow. There are some rules the computer follows as it reads, understands, and tries to follow those instructions.
 
 ### The (general/basic) Rules:
 
@@ -28,12 +28,16 @@ You can think of a program as a list of instructions for a computer to follow. T
 			
 	
 ### Basic program elements and structure:
+
+Let's take a look at the new program you [compiled and uploaded](##sending-a-program-to-your-arduino) in the last lesson.
+
+![Arduino IDE with a new program in the editor window](new-program-window.png)
 			
-At the highest level, Arduino programs are made up of functions, which are like smaller programs inside your program (subroutines for my qBasic homies - representing MS DOS!!!).
+At the highest level, Arduino programs are made up of functions, which are like smaller programs inside your program (subroutines for my qBasic homies - represent!).
 			
-Every Arduino program (sketch) must have these two functions: `setup()` and `loop()`
+Every Arduino program (Arduino calls them sketches) must have these two functions: `setup()` and `loop()`
 			
-We will worry about the details of how these lines and functions are defined later, but for now you just need to know that:
+For now you just need to know that:
 			
 ```Arduino
 void setup() {
@@ -51,8 +55,7 @@ void loop() {
 }
 ```
 
-is the container for the instructions that make your program execute your intent.
-
+is the container for the instructions that make your program execute your intent. We will worry later about what this `void` keyword does and functions and how a function is defined. Let's talk about how we use them.
 
 Any instructions we put inside the `{ }` will be executed when the board powers up. After `setup()` the board will jump right to `loop()`. It will run all the instructions in the `loop()` curly braces and then when it's done, it will go back to the beginning of `loop()`.
 	
