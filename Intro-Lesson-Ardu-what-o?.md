@@ -25,3 +25,7 @@ Fully configurable input/output pins
 I^2C is what the xChips use. More about that later.
 				
 By combining these abilities with some program logic you can make all kinds of useful behaviors and gadgets.
+
+## Next steps
+
+Now that we know a little more about what Arduino is, let's [get started](Intro-Lesson-part-1.md)!

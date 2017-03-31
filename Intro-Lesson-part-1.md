@@ -96,7 +96,7 @@ It's board programming time. Make sure you have a window up with a new program o
 	
 	If we made it this far, the game is already over and it's all downhill from here. There are tons of great programming resources online, and now we have the tools to connect to our Arduinos, send it our programs and do some testing. 
 	
-	You could learn Arduino programming completely on your own with just these basic skills, trial and error, and a little patience. Don't worry, we won't be throwing you in the deep end. Let's go over how a program works in the [next section](Intro Lesson---part-2.md).
+	You could learn Arduino programming completely on your own with just these basic skills, trial and error, and a little patience. Don't worry, we won't be throwing you in the deep end. Let's go over how a program works in the [next section](Intro-Lesson-part-2.md).
 
 		
 		
