@@ -30,6 +30,8 @@
  `println()` is short for `print line` and most programmers pronounce it like "print lin." Now you'll be one of the cool kids when you talk to other programmers.
  
  ![Serial Monitor with println output](serial-println-hello.png)
+
+Give it a shot right now. When you get bored printing the same message over and over, we'll move on to something a little more fun.
  
 ## Recap Time!
 
