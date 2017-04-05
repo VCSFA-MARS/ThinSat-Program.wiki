@@ -17,7 +17,7 @@
  Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!Hello!...
  ```
  
- Why did it do that? Well, it turns out in computer land there is a special character that means "start a new line" and it's called - wait for it - the newline character. If you want to print something to the serial window and have the next output start on its own line, you need to add one to your `print()` statement. 
+ Why did it do that? Well, it turns out in computer land there is a special character that means "start a new line" and it's called - wait for it - the newline character. If you want to print something to the serial window and have the next output start on its own line, you need to add one to your `Serial.print()` statement. 
  
  Fortunately, this is such a common task that there is a special command that takes care of it for us!
  
