@@ -1,13 +1,23 @@
-Welcome to the Arduino-Lessons wiki!
+# Welcome to the Arduino-Lessons wiki!
 
-[test link 1](arduino-uno-r3.png)
+This is the homepage for the VCSFA/MARS Arduino educational resources.
 
-![](arduino-uno-r3.png)
+There are self-paced lessons and tutorials that serve as an introduction and basic training for using Arduino and the ThinSat program's x-Chips.
 
-[test link 2](../arduino-uno-r3.png)
+By following these lessons, you will gain a foundation in Arduino programming.
 
-![](../arduino-uno-r3.png)
+## Contents:
 
-Hard-coded link:
+[Lesson 1: Installing Arduino Software and programming your first chip!](intro-lesson-part-1)
 
-![](https://github.com/nickcounts/Arduino-Lessons/wiki/arduino-uno-r3.png)
+[Lesson 2: Understanding your first program - basic elements and structure](intro-lesson-part-2)
+
+[Lesson 3: Your first (ok, second) program - Hello, world!](intro-lesson-part-3)
+
+[Lesson 4: Working with the Serial Monitor window](intro-lesson-part-4)
+
+[Lesson 5: Sending messages to Arduino with the Serial Monitor window](intro-lesson-part-5)
+
+[Lesson 6: How to do math and writing a simple calculator](intro-lesson-part-6)
+
+
