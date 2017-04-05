@@ -20,14 +20,14 @@ void loop() {
 
 Does that make sense? See how we used the lack of a newline in `Serial.print() `to our advantage? You can make longer, more complicated serial outputs by using a bunch of `Serial.print()` statements in a row and finishing with a `Serial.println()` to clean up the output. Neat, right?
 
-##An Electronic Abacus
+## An Electronic Abacus
 
 Ok, now for a simple calculator program. And I mean simple. To start we will only be able to add two numbers together. But to do this, we will learn about mathematical operators, handle multiple inputs, and finally talk about variables.
 
 > **Note:** If you think having only addition is lame, you might be surprised to know that addition is technically the only math function computers can do. [Even subtraction in a computer is done by addition](https://en.wikipedia.org/wiki/Method_of_complements). Seriously. All other math performed by even the biggest supercomputer is made up of many, many addition operations. 
 
 
-###Fun with Mathematical Operators
+### Fun with Mathematical Operators
 
 Doing math in a program is usually pretty straightforward. Everything should feel very familiar or basic arithmetic. The operators are:
 
@@ -73,7 +73,7 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
 
 1. Start a new program and paste in the code from our last challenge:
 
-    ```Arduino
+  ```Arduino
     void setup() {
         // put your setup code here, to run once:
         Serial.begin(9600);
@@ -86,7 +86,8 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
             Serial.println(Serial.readString() );
         }
     }
-    ```
+  ```
+  
 2. Print our message "Enter a number and I will add 5" so the user knows what's going on.
 
   Where's a good place to add this code? 
@@ -95,13 +96,13 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
   * If we put it in the `void setup()` function *outside* of the `if` statement, it will print a bajillion times while the Arduino is waiting for us to type something. That's not great either.
   * What's a section of code that only runs once?
 
-    ```Arduino
+  ```Arduino
     void setup() {
         // put your setup code here, to run once:
         Serial.begin(9600);
         Serial.println("Enter a number and I will add 5");
     }
-    ```
+  ```
 
 3. Wait for a number to be entered. 
 
@@ -121,7 +122,7 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
             Serial.println(Serial.readString()  + 5);
         }
     }
-    ```
+  ```
 
   Crushing it. See what we did there? Since Serial.readString() is giving us whatever we send to the Arduino, we can just add 5 right inside the parenthesis and print the answer straight to the Serial Monitor. 
   
