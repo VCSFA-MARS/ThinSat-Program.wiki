@@ -101,7 +101,7 @@ Because I'm a jerk. There is a problem with the program I told you to write. We 
 
 I did this to you because I wanted you to learn an:
 
-##Important lesson!
+## Important lesson!
 
 > **Just because it compiles and uploads, doesn't mean it works!**
 
