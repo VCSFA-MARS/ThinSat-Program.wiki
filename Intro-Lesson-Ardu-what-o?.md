@@ -28,4 +28,4 @@ By combining these abilities with some program logic you can make all kinds of u
 
 ## Next steps
 
-Now that we know a little more about what Arduino is, let's [get started](Intro-Lesson-part-1.md)!
+Now that we know a little more about what Arduino is, let's [get started](intro-lesson-part-1)!

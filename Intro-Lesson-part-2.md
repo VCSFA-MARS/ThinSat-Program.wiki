@@ -70,5 +70,5 @@ You probably noticed the `//` inside the `{ }`. Any text following `//` is ignor
 > * What do the lines in the `setup()` function do?
 > * What do the lines in the `loop()` function do?
 
-Continue to the [next lesson](intro-lesson-part-3.md) to see if you're right!		
+Continue to the [next lesson](intro-lesson-part-3) to see if you're right!		
 		
