@@ -1,3 +1,3 @@
 Welcome to the Arduino-Lessons wiki!
 
-![](arduino-uno-r3.png)
+![Photo of an Arduino Uno Board](arduino-uno-r3.png)
