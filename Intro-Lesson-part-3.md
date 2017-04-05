@@ -37,7 +37,7 @@ There is also an input area to send a message to the Arduino. Serial output show
 
 	So what does this instruction do?
 	
-	- Calls the "print" function of the Serial library (more on this later)
+	- Calls the "print" function of the Serial library (more on this [later](#using-arduinos-built-in-commands))
 	- Passes it an "argument" - which in this case is the characters that spell ```Hello!```
 	- The Serial.print function will push the contents of your argument out over the open serial connection (USB).
 
