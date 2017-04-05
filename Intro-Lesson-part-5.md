@@ -37,15 +37,16 @@ Ready? It's coding time.
 	
 	}
   ```
-	We're really close now. Remeber that whatever is between the `{ }` from the `if` statement will only run if our condition is met. Now we just need to:
+
+  We're really close now. Remeber that whatever is between the `{ }` from the `if` statement will only run if our condition is met. Now we just need to:
 
 5. Write the message contents to the Serial Monitor when there is a message in the buffer by adding `Serial.println(Serial.readString() );` between the `{ }` of the `if	` statement.
 
- ```Arduino
+  ```Arduino
 	if (Serial.available() > 0) {
 	  Serial.println(Serial.readString() );
 	}
-	```  
+  ```  
 
 6. Profit. Now it's time to compile and upload.
 
