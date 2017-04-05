@@ -41,17 +41,17 @@ Let's summarize what we know about using the serial window:
 
 2. You can write to the serial window using the open connection with `Serial.println()`
 
-   ``` Arduino
-Serial.print("the next output will be on this line");
-```
+  ``` Arduino
+   Serial.print("the next output will be on this line");
+   ```
  
   writes to the serial window through the open connection and only outputs what you pass as an argument. 
   
 3. You can add a newline character to your serial output with `Serial.println()`
 
-  ```Arduino
-Serial.println("The next output will be on a new line");
-```
+   ```Arduino
+   Serial.println("The next output will be on a new line");
+   ```
  
 Of course, we still haven't used the input window... let's fix that now
 
