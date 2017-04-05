@@ -83,9 +83,9 @@ Ok, now that the theory is out of the way, how do you get the messages from the 
 Serial.available()
 ```
 
-If there aren't any messages in the buffer, `Serial.available()` return `0`. If there are, it will return a number that tells you how long your messages are.
+If there aren't any messages in the buffer, `Serial.available()` will return `0`. If there are, it will return a number that tells you how long your messages are.
 
-### What on Earth is this return 0 stuff?
+### What on Earth is this "return 0" stuff?
 
 Again, I promise we won't get too technical. All functions can send a message when they are finished executing. Whatever message they send is *returned* to whatever instruction called the function. For now, you can think about it like this:
 

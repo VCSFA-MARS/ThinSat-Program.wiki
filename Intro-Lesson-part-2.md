@@ -29,7 +29,7 @@ You can think of a program as a list of instructions for a computer to follow. T
 	
 ### Basic program elements and structure:
 
-Let's take a look at the new program you [compiled and uploaded](##sending-a-program-to-your-arduino) in the last lesson.
+Let's take a look at the new program you [compiled and uploaded](intro-lesson-part-1##sending-a-program-to-your-arduino) in the last lesson.
 
 ![Arduino IDE with a new program in the editor window](new-program-window.png)
 			
