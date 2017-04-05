@@ -1,11 +1,29 @@
 # What is Arduino?
 
-![](arduino-uno-r3.png)
+![This is Arduino](arduino-uno-r3.png)
+
+This is Arduino. Ok, that's not very helpful.
+
+Arduino is a combination of hardware and software for building custom electronic devices. They include a programmable chip (processor) that allows you to write your own program logic to generate any behavior you can imagine.
+
+People use them to make everything from home automation systems, to robots and everything in-between.
+
+Pretty neat, right?
+
+Here is a brief description of the Arduino Ecosystem:
 
 ## System / Ecosystem
-* Hardware - Chip (Atmel)
-* Development Environment - Writes code and actually programs the chip
-* Language - "C" - with some ease of use simplifications
+* **Hardware:** Atmel Processor (the chip)
+
+  If that doesn't mean anything to you, don't worry!
+
+* **Development Environment**
+
+  This is where you write the code and actually program the chip. It makes a lot of the programming language tasks a lot easier. Speaking of the language:
+
+* **Language:** 
+
+  The language is a "C++" variant for embedded processors. Sounds fancy, right? Don't let it intimidate you - we'll be up and running in no time.
 
 ## What can you do with Arduino?
 Fully configurable input/output pins
@@ -24,7 +42,7 @@ Fully configurable input/output pins
   I2C     Inter-Integrated Circuit
 ```
 				
-I^2C is what the xChips use. More about that later.
+I2C is what the ThinSat program's x-Chips use. More about that later.
 				
 By combining these abilities with some program logic you can make all kinds of useful behaviors and gadgets.
 
