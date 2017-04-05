@@ -8,7 +8,7 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 ## Contents:
 
-[Introduction: Ardu-what-o???](intro-lesson-ardu-what-o?)
+[Introduction: Ardu-what-o???](Intro-Lesson-Ardu-what-o%3F)
 
 [Lesson 1: Installing Arduino Software and programming your first chip!](intro-lesson-part-1)
 
@@ -21,4 +21,3 @@ By following these lessons, you will gain a foundation in Arduino programming.
 [Lesson 5: Sending messages to Arduino with the Serial Monitor window](intro-lesson-part-5)
 
 [Lesson 6: How to do math and writing a simple calculator](intro-lesson-part-6)
-
