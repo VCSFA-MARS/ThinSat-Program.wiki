@@ -15,9 +15,9 @@ Here is a brief description of the Arduino Ecosystem:
 ## System / Ecosystem
 * **Hardware:** Atmel Processor (the chip)
 
-  If that doesn't mean anything to you, don't worry!
+  Your program actually runs on the Atmel processor on your Arduino board. If that doesn't mean anything to you, don't worry, it'll become clear in the next lesson.
 
-* **Development Environment**
+* **Development Environment:** The Arduino IDE software
 
   This is where you write the code and actually program the chip. It makes a lot of the programming language tasks a lot easier. Speaking of the language:
 
