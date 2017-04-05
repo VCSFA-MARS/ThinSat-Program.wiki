@@ -24,19 +24,19 @@ Ready? It's coding time.
 
   Your empty if conditional block will look like this:
 
-	```Arduino
+  ```Arduino
 	if () {
 	
 	}
-	```
+  ```
 
 4. We only want to run our code if the buffer's message length is greater than 0, so let's add that check as our conditional:
 
- ```Arduino
+  ```Arduino
 	if (Serial.available() > 0) {
 	
 	}
-	```
+  ```
 	We're really close now. Remeber that whatever is between the `{ }` from the `if` statement will only run if our condition is met. Now we just need to:
 
 5. Write the message contents to the Serial Monitor when there is a message in the buffer by adding `Serial.println(Serial.readString() );` between the `{ }` of the `if	` statement.
@@ -63,7 +63,7 @@ Ready? It's coding time.
         Serial.println(Serial.readString() );
       }
   }
-```
+  ```
 
 ## Running our third program
 
