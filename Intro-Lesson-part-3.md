@@ -59,13 +59,13 @@ Text is the most basic kind of output most programs can generate. Arduinos don't
 	Lesson_1_-_Program_2:8: error: missing terminating " character
    Serial.print("Hello!);
    ^
-/Users/nickcounts/Documents/Arduino/Lesson_1_-_Program_2/Lesson_1_-_Program_2.ino: In function 'void loop()':
-Lesson_1_-_Program_2:9: error: expected primary-expression before '}' token
- }
- ^
-exit status 1
-missing terminating " character
-```
+	/Users/nickcounts/Documents/Arduino/Lesson_1_-_Program_2/Lesson_1_-_Program_2.ino: In function 'void loop()':
+	Lesson_1_-_Program_2:9: error: expected primary-expression before '}' token
+	 }
+	 ^
+	exit status 1
+	missing terminating " character
+	```
 
   This is called a compiler error, and it takes a little practice to get good at reading them. For now, you just need to know that it means the computer doesn't know how to interpret what you wrote and it will generally tell you where it had the trouble. 
 
@@ -190,7 +190,7 @@ Now that you have taken a minute to think about what you expect to see:
 	
   What do you see on the Serial Window? 
   
-Let's learn about formatting our serial output and asking for input through the serial window in [the next lesson](intro-lesson-part-4.md).
+Let's learn about formatting our serial output and asking for input through the serial window in [the next lesson](intro-lesson-part-4).
 
 
 		
