@@ -167,6 +167,10 @@ Now that we know how to check if we have any messages, how do we read them?
 
 Arduino provides several commands for reading your serial messages, but we will focus on `Serial.readString()`
 
-When you use `Serial.readString()` it is like you are saying "give me the contents of the buffer as a string." What's a string? 
+When you use `Serial.readString()` it is like you are saying "give me the contents of the buffer as a string." What's a string? We haven't talked about variable types, and we're not quite ready. For now, you just need to know that readString returns the contents in a printable form.
+
+Now we can pass the results of `Serial.readString()` to `Serial.println()` and echo whatever we type to our Arduino back to the Serial Monitor!
+
+Let's bring it all together in the [next section](intro-lesson-part-5).
 
 
