@@ -36,7 +36,7 @@ Let's say we want the computer to remember the number 10 (ten). Seems straightfo
    
 There are a bunch more details to this, and we won't get lost in the nitty-gritty. But we've been ignoring this detail so far, so let me show you what's been happening under the hood
 
-##Arguments, return types, and functions - oh my
+## Arguments, return types, and functions - oh my
 
 Remember when we [talked about](intro-lesson-part-2#basic-program-elements-and-structure:) `void setup()`? How about how we've been [passing 9600 as the argument](intro-lesson-part-3#how-and-why-it-works) to `Serial.begin()`? 
 
@@ -75,7 +75,9 @@ Luckily we don't need to know any more than that. But it can be confusing the fi
 
 ![Math that looks wrong but is right](math-example-output-data-types.png)
 
-## 4 / 3 = 1 what the @#$%@#%$$
+## 4 / 3 = 1... What the @#$%@#%$?
+
+![Why, computer, why!?!?](frustrated-animation-2.gif)
 
 Argh. But yes, that's actually right because we were doing *integer division*. Notice how 4.0 / 3.0 gives a more reasonable 1.33. That's because when the Arduino IDE sees the decimal points in `4.0 / 3.0` it knows we need *floating point* division and automatically picks the correct representation and math function for us.
 
