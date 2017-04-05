@@ -95,8 +95,78 @@ Again, I promise we won't get too technical. All functions can send a message wh
 - If there are none, then `Serial.available()` will reply `0` because there are zero messages.
 
 
+You probably noticed that I used the words `if` and `then` in both of those bullet points. Seems like it would be pretty handy to be able to carry out different instructions depending on what `Serial.available()` returns, right? Then it's time to introduce:
+
+# Conditionals!
+
+Contidionals is programming speak for logic that allows you to run some code if a condition is met, and not run other code. 
+
+it lets us do things like:
+
+* **if** the switch is **on**
+
+* **then** print "The switch is on"
+ 
+* **if not, then** print "The switch is off"
+
+Now in our case, we want to see if there is a message waiting for us in the buffer. There are a lot of ways to check if we are in this condition, and as you get more experience you will start to see how different instructions can result in the same behavior. For now, we're going to pick a straightforward method that illustrates `if/then`.
+
+## A Basic if-then statement in Arduino
+
+```Arduino
+if (Serial.available() > 0) {
+    // there was a message waiting for us!
+    // Code between these {} will only be
+    // executed if the length of the serial message
+    // is bigger than 0.
+    
+}
+```
+
+That looks like a lot of new, confusing syntax, but we've already been using some of it. The general form of an if/then statement in Arduino is `if (true-or-false-condition) { do this code if true; }`
+
+Notice there are two things that are grouped by `()` or `{}`. They are similar but used for different purposes. Everything inside a () or {} gets treated as one block, or one group of instructions.
+
+- `()` are used to keep all of your logical operators together. That just means whatever condition you want to test for before executing your code goes in the `()`.
+- `{}` are used to keep all of the code together that is executed if the condition in your `()` is true.
 
 
+## What is a logical operator?
 
+
+Let's break down the `(Serial.available() > 0)` conditional. 
+
+When your code runs, Serial.available() will spit out a number that tells you how long the message is in the buffer. It will be compared to `0` using the `>` symbol. You might remember that `>` is the symbol for "greater than."
+
+As an example, we will pretend we have a buffered message with a length of 5. When the Arduino gets to `(Serial.available() > 0)` it will read it like this:
+
+```
+True or false: 5 is greater than 0?
+```
+
+Since 5 is greater than 0, it will turn the whole `(Serial.available() > 0)` block into `true` and it will run the instructions inside the `{ }`.
+
+There are a bunch of different comparisons we can make:
+
+- `> ` Greater Than
+- `< ` Less Than
+- `==` Equal to
+- `!=` Not equal to
+- `>=` Greater than or equal to
+- `<=` Less than or equal to
+
+We will use these more in later lessons. Each of these looks at the number on either side and returns true if the condition is met, or false if it is not. 
+
+> **Note:**
+> If you are wondering why "equals to" is `==` it is because the single `=` sign is used for [variable assignment](), which we will cover later.
+
+
+## Back to reading our message from Serial
+
+Now that we know how to check if we have any messages, how do we read them?
+
+Arduino provides several commands for reading your serial messages, but we will focus on `Serial.readString()`
+
+When you use `Serial.readString()` it is like you are saying "give me the contents of the buffer as a string." What's a string? 
 
 
