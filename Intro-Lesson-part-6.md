@@ -134,4 +134,4 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
 
    Hmm... That doesn't seem right, does it? What's going on?
   
-   Let's find out in the next lesson.
+   Let's find out in the [next lesson](intro-lesson-part-7).
