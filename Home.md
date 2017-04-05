@@ -8,3 +8,6 @@ Welcome to the Arduino-Lessons wiki!
 
 ![](../arduino-uno-r3.png)
 
+Hard-coded link:
+
+![](https://github.com/nickcounts/Arduino-Lessons/wiki/arduino-uno-r3.png)
