@@ -1,4 +1,4 @@
-# Intro Lessons = Part 5: Serial Input - Bringing it all together
+# Intro Lessons - Part 5: Serial Input - Bringing it all together
 
 Let's write our first *interactive* program!
 
