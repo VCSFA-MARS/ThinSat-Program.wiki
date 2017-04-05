@@ -18,9 +18,9 @@ Text is the most basic kind of output most programs can generate. Arduinos don't
   * 9600 baud
   * autoscroll on. 
 
-	These are the default values, and they tell the Serial Monitor how to interpret the data coming over USB from the Arduino. We will cover some of this later, but for now just know that the defaults are good.
+These are the default values, and they tell the Serial Monitor how to interpret the data coming over USB from the Arduino. We will cover some of this later, but for now just know that the defaults are good.
 
-	There is also an input area to send a message to the Arduino. Serial output shows up in the window. Right now there's nothing because the board isn't doing anything. Let's fix that!
+There is also an input area to send a message to the Arduino. Serial output shows up in the window. Right now there's nothing because the board isn't doing anything. Let's fix that!
 			
 ## Write a message to the computer from the Arduino!
 		
