@@ -73,8 +73,8 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
 
 1. Start a new program and paste in the code from our last challenge:
 
-  ```Arduino
-    void setup() {
+   ```Arduino
+   void setup() {
         // put your setup code here, to run once:
         Serial.begin(9600);
     }
@@ -86,7 +86,7 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
             Serial.println(Serial.readString() );
         }
     }
-  ```
+   ```
   
 2. Print our message "Enter a number and I will add 5" so the user knows what's going on.
 
@@ -115,13 +115,13 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
    Let's add "Your number + 5 = " before the answer to make it easy to read. Here we go:
   
    ```Arduino
-  void loop() {
-        // put your main code here, to run repeatedly:
-        if (Serial.available() > 0) {
-            Serial.print("Your number + 5 = ");
-            Serial.println(Serial.readString()  + 5);
-        }
-    }
+   void loop() {
+         // put your main code here, to run repeatedly:
+         if (Serial.available() > 0) {
+             Serial.print("Your number + 5 = ");
+             Serial.println(Serial.readString()  + 5);
+         }
+   }
    ```
 
    Crushing it. See what we did there? Since Serial.readString() is giving us whatever we send to the Arduino, we can just add 5 right inside the parenthesis and print the answer straight to the Serial Monitor. 
