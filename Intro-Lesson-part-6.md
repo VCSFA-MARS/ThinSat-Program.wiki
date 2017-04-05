@@ -90,31 +90,31 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
   
 2. Print our message "Enter a number and I will add 5" so the user knows what's going on.
 
-  Where's a good place to add this code? 
+   Where's a good place to add this code? 
     
-  * If we put it inside our `if` statement, it won't be displayed until *after* we type a number, so that's no good.
-  * If we put it in the `void setup()` function *outside* of the `if` statement, it will print a bajillion times while the Arduino is waiting for us to type something. That's not great either.
-  * What's a section of code that only runs once?
+   * If we put it inside our `if` statement, it won't be displayed until *after* we type a number, so that's no good.
+   * If we put it in the `void setup()` function *outside* of the `if` statement, it will print a bajillion times while the Arduino is waiting for us to type something. That's not great either.
+   * What's a section of code that only runs once?
 
-  ```Arduino
+   ```Arduino
     void setup() {
         // put your setup code here, to run once:
         Serial.begin(9600);
         Serial.println("Enter a number and I will add 5");
     }
-  ```
+   ```
 
 3. Wait for a number to be entered. 
 
-  Our program is already doing this. Cool, right? It's just waiting for us to send it a number. Let's move on to the next step.
+   Our program is already doing this. Cool, right? It's just waiting for us to send it a number. Let's move on to the next step.
   
 4. Print the answer.
 
-  This should be a piece of cake. We know how to add, and we know that Serial.readString() returns whatever we type. So, we should be able to print `Serial.readString() + 5` and we win at programming. 
+   This should be a piece of cake. We know how to add, and we know that Serial.readString() returns whatever we type. So, we should be able to print `Serial.readString() + 5` and we win at programming. 
   
-  Let's add "Your number + 5 = " before the answer to make it easy to read. Here we go:
+   Let's add "Your number + 5 = " before the answer to make it easy to read. Here we go:
   
-  ```Arduino
+   ```Arduino
   void loop() {
         // put your main code here, to run repeatedly:
         if (Serial.available() > 0) {
@@ -122,16 +122,16 @@ First, let's steal code from ourselves to make this easier. We can tweak our las
             Serial.println(Serial.readString()  + 5);
         }
     }
-  ```
+   ```
 
-  Crushing it. See what we did there? Since Serial.readString() is giving us whatever we send to the Arduino, we can just add 5 right inside the parenthesis and print the answer straight to the Serial Monitor. 
+   Crushing it. See what we did there? Since Serial.readString() is giving us whatever we send to the Arduino, we can just add 5 right inside the parenthesis and print the answer straight to the Serial Monitor. 
   
 5. Compile, upload, and test it out.
   
-  Enter a simple number into the Serial Monitor. I'll use 5.
+   Enter a simple number into the Serial Monitor. I'll use 5.
   
-  ![Example output from our program. Something isn't right](program-4a-sample-output.png)
+   ![Example output from our program. Something isn't right](program-4a-sample-output.png)
 
-  Hmm... That doesn't seem right, does it? What's going on?
+   Hmm... That doesn't seem right, does it? What's going on?
   
-  Let's find out in the next lesson.
+   Let's find out in the next lesson.
