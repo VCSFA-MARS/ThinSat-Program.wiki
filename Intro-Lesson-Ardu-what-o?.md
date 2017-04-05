@@ -1,5 +1,7 @@
 # What is Arduino?
 
+![](arduino-uno-r3.png)
+
 ## System / Ecosystem
 * Hardware - Chip (Atmel)
 * Development Environment - Writes code and actually programs the chip
