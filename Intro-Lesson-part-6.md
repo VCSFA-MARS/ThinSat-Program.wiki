@@ -1,6 +1,6 @@
 # Intro Lessons - Part 6: A Simple Calculator
 
-Did you get it to work? Bonus points if you got it without looking up an answer. If you didn't get it, don't worry. It just takes a little experience. You'll be solving programming problems before you know it. Speaking of solutions to problems, here is a solution to the [challenge from part 5](intro-lesson-part-5#-running-our-third-program):
+Did you get it to work? Bonus points if you got it without looking up an answer. If you didn't get it, don't worry. It just takes a little experience. You'll be solving programming problems before you know it. Speaking of solutions to problems, here is a solution to the [challenge from part 5](intro-lesson-part-5#running-our-third-program):
 
 ```Arduino
 void setup() {
