@@ -31,7 +31,7 @@
  
  ![Serial Monitor with println output](serial-println-hello.png)
 
-Give it a shot right now. When you get bored printing the same message over and over, we'll move on to something [a little more fun](#recap-time).
+Give it a shot right now. When you get bored printing the same message over and over, we'll move on to something [a little more fun](#reading-input-over-the-serial-monitor).
  
 ## Recap Time!
 
