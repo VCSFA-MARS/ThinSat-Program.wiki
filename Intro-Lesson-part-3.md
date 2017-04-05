@@ -76,7 +76,7 @@ Text is the most basic kind of output most programs can generate. Arduinos don't
    * Forgot the `;` at the end of an instruction
    * Mismatched `()` or `""`  - all surrounding marks need to be in matched pairs.
 
-  Check your program carefully if you have an error message and fix it by making it match the [code from step 1](##-write-a-message-to-the-computer-from-the-arduino!).
+  Check your program carefully if you have an error message and fix it by making it match the [code from step 1](#write-a-message-to-the-computer-from-the-arduino).
 
   Once your program compiles without errors, it's time to upload it to the Arduino!
 
