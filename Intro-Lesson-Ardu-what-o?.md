@@ -1,8 +1,10 @@
 # What is Arduino?
 
+This is Arduino. 
+
 ![This is Arduino](arduino-uno-r3.png)
 
-This is Arduino. Ok, that's not very helpful.
+Ok, that's not very helpful.
 
 Arduino is a combination of hardware and software for building custom electronic devices. They include a programmable chip (processor) that allows you to write your own program logic to generate any behavior you can imagine.
 
