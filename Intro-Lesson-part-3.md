@@ -12,11 +12,11 @@ Text is the most basic kind of output most programs can generate. Arduinos don't
 
 ![Image of an empty Serial Window](serial-window.png)
 
-	You will notice some settings:
+   You will notice some settings:
 	
-	* "No Line Ending" (or "Newline" on a Mac)
-	* 9600 baud
-	* autoscroll on. 
+  * "No Line Ending" (or "Newline" on a Mac)
+  * 9600 baud
+  * autoscroll on. 
 
 	These are the default values, and they tell the Serial Monitor how to interpret the data coming over USB from the Arduino. We will cover some of this later, but for now just know that the defaults are good.
 
