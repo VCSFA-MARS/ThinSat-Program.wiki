@@ -4,7 +4,7 @@ Now that we've learned about data types, let's look at some of the different thi
 
 ## What's in a string?
 
-Do you remember we said a `String` is a *class* when we were [talking about data types](intro-lesson-part-7#arguments-return-types-and-functions---oh my)? We said more on that later. Well now is later.
+Do you remember we said a `String` is a *class* when we were [talking about data types](intro-lesson-part-7) ? We said more on that later. Well now is later.
 
 Classes are an important part of something called [Object-Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (or OOP). That's a deep topic for another day, but we will be taking advantage of some of the benefits of OOP.
 
