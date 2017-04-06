@@ -34,7 +34,7 @@ If you wanted to count the letters in a piece of text you would have to go throu
 
 That's exactly what objects let you do. Instead of giving a bunch of text to some other function (that you might have to write!) to count up all the letters, you use one of the object's built-in functions at ask it to count its own letters.
 
-We use dot notation, just like we do with Serial.begin(), to tell our string what function we want it to use.
+If we're going to use these tools, we're gonna have to start using variables. What are variables? Thought you'd never ask.
 
 ## Variables and Names
 
