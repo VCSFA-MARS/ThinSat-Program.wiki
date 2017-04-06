@@ -2,7 +2,7 @@
 
 This is the homepage for the VCSFA/MARS Arduino educational resources.
 
-There are self-paced lessons and tutorials that serve as an introduction and basic training for using Arduino and the ThinSat program's x-Chips.
+Here you will find self-paced lessons and tutorials that serve as an introduction and basic training for using Arduino and the ThinSat program's x-Chips.
 
 By following these lessons, you will gain a foundation in Arduino programming.
 
