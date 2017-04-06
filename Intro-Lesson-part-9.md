@@ -77,102 +77,102 @@ This is gonna be cake now. Let's start by
 
 1. Asking for the first number. Take a moment and think about what instructions we need to make that work.
 
-  Let's take this approach:
+   Let's take this approach:
 
-  1. Write a message to the user asking for a number
-  2. Read the message from the user and save it to a variable
-  3. Convert the saved message from a String to an int and save it as a variable
+   1. Write a message to the user asking for a number
+   2. Read the message from the user and save it to a variable
+   3. Convert the saved message from a String to an int and save it as a variable
     
-  Let's steal some more old code and put this together. We know how to check to see if there's something in the buffer. Remember our `if () {}` statement? We should be able to put our variable naming and saving inside the `{}` and we'll be golden, right?
+   Let's steal some more old code and put this together. We know how to check to see if there's something in the buffer. Remember our `if () {}` statement? We should be able to put our variable naming and saving inside the `{}` and we'll be golden, right?
 
-    ``` Arduino
-    void setup() {
-      // put your setup code here, to run once:
-      Serial.begin(9600);
-    }
-    
-    void loop() {
-      // put your main code here, to run repeatedly:
-      
-      // Ask the user for the first number and remember it
-    
-      if (Serial.available() > 0) {
-        Serial.println("Enter the first number:");
-        String userMessage = Serial.readString();
-        int number1 = userMessage.toInt();
-      }
-      
-      // Ask the user for the second number and remember it
-      
-      // Add the two numbers together and remember it
-      
-      // Print the new number that we remembered
-      
-    }
+   ``` Arduino
+   void setup() {
+   // put your setup code here, to run once:
+     Serial.begin(9600);
+   }
+   
+   void loop() {
+     // put your main code here, to run repeatedly:
+     
+     // Ask the user for the first number and remember it
+   
+     if (Serial.available() > 0) {
+       Serial.println("Enter the first number:");
+       String userMessage = Serial.readString();
+       int number1 = userMessage.toInt();
+     }
+     
+     // Ask the user for the second number and remember it
+     
+     // Add the two numbers together and remember it
+     
+     // Print the new number that we remembered
+     
+   }
     ```
 
-    What's even better is that since the next step is basically the same thing, we can copy-paste the code we just wrote and simply change the variable name!
+   What's even better is that since the next step is basically the same thing, we can copy-paste the code we just wrote and simply change the variable name!
 
 2. Ask for the second number
 
-    By just changing the variable int number1 to int number2, we can reuse our code.
+   By just changing the variable int number1 to int number2, we can reuse our code.
 
-    ```Arduino    
-    void setup() {
-      // put your setup code here, to run once:
-      Serial.begin(9600);
-    }
+   ```Arduino    
+   void setup() {
+     // put your setup code here, to run once:
+     Serial.begin(9600);
+   }
+   
+   void loop() {
+     // put your main code here, to run repeatedly:
+     
+     // Ask the user for the first number and remember it
+   
+     if (Serial.available() > 0) {
+       Serial.println("Enter the first number:");
+       String userMessage = Serial.readString();
+       int number1 = userMessage.toInt();
+     }
+     
+     // Ask the user for the second number and remember it
+   
+     if (Serial.available() > 0) {
+       Serial.println("Enter the first number:");
+       String userMessage = Serial.readString();
+       int number2 = userMessage.toInt();
+     }
+     
+     // Add the two numbers together and remember it
+     
+     // Print the new number that we remembered
+     
+   }
+   ```
     
-    void loop() {
-      // put your main code here, to run repeatedly:
-      
-      // Ask the user for the first number and remember it
-    
-      if (Serial.available() > 0) {
-        Serial.println("Enter the first number:");
-        String userMessage = Serial.readString();
-        int number1 = userMessage.toInt();
-      }
-      
-      // Ask the user for the second number and remember it
-    
-      if (Serial.available() > 0) {
-        Serial.println("Enter the first number:");
-        String userMessage = Serial.readString();
-        int number2 = userMessage.toInt();
-      }
-      
-      // Add the two numbers together and remember it
-      
-      // Print the new number that we remembered
-      
-    }
-    ```
-    
-    Jeez this is a breeze! And we definitely know how to do the last two steps:
+   Jeez this is a breeze! And we definitely know how to do the last two steps:
     
 3. Add the two numbers together and remember it.
 
-  We remember that addition is just number1 + number2. Now let's make a new variable to hold the answer and set it equal to number1 + number2. 
+   We remember that addition is just number1 + number2. Now let's make a new variable to hold the answer and set it equal to number1 + number2. 
     
-  Wait a second, we don't want the same problem we had before. Let's make sure we use the right data type for the variable that holds our answer.
+   Wait a second, we don't want the same problem we had before. Let's make sure we use the right data type for the variable that holds our answer.
   
-  Now, what will we call the variable that stores the answer... hmm....
+   Now, what will we call the variable that stores the answer... hmm....
   
-  ```Arduino  
-    // Add the two numbers together and remember it
-    int answer = number1 + number2;
-  ```
+   ```Arduino  
+     // Add the two numbers together and remember it
+     int answer = number1 + number2;
+   ```
 
 4. Print the answer to the Serial Monitor!
 
-  Alright, last but not least. We just have to print the answer to the Serial Monitor. We've done this a bunch. Piece of cake.
+   Alright, last but not least. We just have to print the answer to the Serial Monitor. We've done this a bunch. Piece of cake.
   
-  ```Arduino
-    // Print the new number that we remembered
-    Serial.print("The answer is: ");
-    Serial.println(answer);
-  ```
+   ```Arduino
+     // Print the new number that we remembered
+     Serial.print("The answer is: ");
+     Serial.println(answer);
+   ```
 
 ## Our simple calculator
 
