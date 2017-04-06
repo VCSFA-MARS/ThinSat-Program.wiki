@@ -77,7 +77,7 @@ Luckily we don't need to know any more than that. But it can be confusing the fi
 
 ## 4 / 3 = 1... What the @#$%@#%$?
 
-![Why, computer, why!?!?](frustrated-animation-2.gif)
+![Why, computer, why!?!?](frustrated-animation-1.gif)
 
 Argh. But yes, that's actually right because we were doing *integer division*. Notice how 4.0 / 3.0 gives a more reasonable 1.33. That's because when the Arduino IDE sees the decimal points in `4.0 / 3.0` it knows we need *floating point* division and automatically picks the correct representation and math function for us.
 
