@@ -153,8 +153,8 @@ void setup() {
   userName.toUpperCase();
   
   Serial.println("Shouting his name looks like " + userName);
-  
 }
+
 void loop() {
   // put your main code here, to run repeatedly:
 }
@@ -163,4 +163,8 @@ void loop() {
 Some object functions return something and do something to the data in the object. `toUpperCase()` is an example of a function that modifies the data.
 
 When you use `userName.toUpperCase()` you are saying "Hey, userName object, make all your letters capitals."
+
+Try the program above. It should give you something like:
+
+![](skywalker-output-2.png)
 
