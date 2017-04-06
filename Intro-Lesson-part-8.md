@@ -1,10 +1,10 @@
-# Fixing Our Calculator Program
+# String Theory
 
-Now that we've learned about data types, let's look at some of the different things we can do with [Strings](https://www.arduino.cc/en/Reference/StringObject) and see if any of them look promising.
+In the last lesson we learned about data types. Now we know that an 5 is different if it's an `integer` or a `String`. Let's look a little closer at  [Strings](https://www.arduino.cc/en/Reference/StringObject) and see if we can turn a string into an integer.
 
 ## What's in a string?
 
-Do you remember we said a `String` is a *class* when we were [talking about data types](intro-lesson-part-7#arguments-return-types-and-functions---oh-my) ? We said more on that later. Well now is later.
+Do you remember last time we said a `String` is a *class* when we were [talking about data types](intro-lesson-part-7#arguments-return-types-and-functions---oh my)? We said "more on that later." Well now is later.
 
 Classes are an important part of something called [Object-Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (or OOP). That's a deep topic for another day, but we will be taking advantage of some of the benefits of OOP.
 
@@ -23,10 +23,9 @@ We use text all the time. Think about some of the different things we do with te
 * **Search** - find some text in a lot of other text
 * **Replace** - replace a word with another word
 * **Compare** - are two words the same?
-* **Change** capitalization
-* **Sort** / Alphabetize
-* **Count** the words
-* **Count** the letters
+* **Change capitalization**
+* **Sort** - Alphabetize
+* **Count** - how many words or letters?
 
 Maybe you don't do all of these a lot, but you've probably done all of them at some point. 
 
@@ -83,11 +82,15 @@ That's not too bad, right? Here are some examples:
 
 ```Arduino
 String myName = "Luke Skywalker";
-int wompratLength = 2;
+int lengthOfWomprat = 2;
 bool hasTheForce = true;
 ```
 
-Once you have written these in your program, the variable name stands in for the contents. So you could do things like this:
+Let's break that down. First created a `String` called `userName` and said it will hold "Luke Skywalker" as its contents. Then we made an `integer` called `lengthOfWamprat` and set it equal to 2. Finally we made a `boolean` called `hasTheForce` and set it to `true`.
+
+We could have named our variables anything. In fact, the computer throws away your variable names when you compile the code and converts them to names it understands. By picking good, descriptive names for your variables you can make your code a lot easier to read. Sometimes it's hard to make a good variable name, and sometimes bad variable names make it hard to debug a program.
+
+Once you have written these in your program, the variable name "stands in" for the contents. So you could do things like this:
 
 ```Arduino
 void setup() {
@@ -108,12 +111,13 @@ void loop() {
 }
 ```
 
+See how some of that code almost reads like a sentance? Check out `if (hasTheForce) { Serial.println(); }`. You could probably have guessed what that line did before you started these lessons!
 
-And your program will do this:
+Alright, compile your code and upload it. Your program will do this:
 
 ![](skywalker-output.png)
 
-Cool, right? Now let is witness the power of this fully armed and operational String Object!
+Cool, right? Now let us witness the power of this fully armed and operational String Object!
 
 ## You down with OOP?
 
@@ -167,3 +171,4 @@ When you use `userName.toUpperCase()` you are saying "Hey, userName object, make
 Try the program above. It should give you something like:
 
 ![](skywalker-output-2.png)
+

@@ -55,8 +55,8 @@ Pretty big difference, right? So from now on we'll need to pay a little attentio
 
 | Type | Description |
 | ---- | ----------- |
-| void | nothing! - literally nothing. We only use this when we are defining a function and don't want it to return anything |
-|bool | bool is short for boolean, which means true or false. A bool is a single bit. 1 for true, 0 for false|
+| void | nothing! - literally nothing. We only use this when we are defining a function and don't want it to return anything
+|bool | bool is short for boolean, which means true or false. A bool is a single bit. 1 for true, 0 for false| 
 | int  | an integer - by default this is a 16-bit signed integer which means we can hold values between −32,767 and +32,767. Should be enough, right? |
 |float | a 32-bit representation of a decimal. Can have a value between -3.4028235E+38 and 3.4028235E+38. Good grief.
 | char | an 8-bit signed integer for storing the character's ASCII code. Lot's more on this later. Is technically a number between -128 and 127 |
@@ -85,7 +85,7 @@ Argh. But yes, that's actually right because we were doing *integer division*. N
 But wait, ***why*** did our calculator break? How is 5 + 5 = 55?
 
 The `+` operator looked at the data type returned by `Serial.readString()` and used a special function just for Strings. In the String addition case, strings get joined when you add them.
-I
+
 It turns out we accidentally learned how to join two pieces of text using the `+` operator. Cool, right? If you make a new program that looks like this:
 
 ```Arduino
@@ -108,8 +108,6 @@ Then run the program and send `is neat!` over the Serial Monitor, it will do thi
 
 ![Example of string addition](program-4c-output.png)
 
-Joining Strings (programmers call it [concatenation](https://en.wikipedia.org/wiki/Concatenation)) can be very useful, but not for our calculator.
+Joining Strings (programmers call it [concatenation](https://en.wikipedia.org/wiki/Concatenation)) can be very useful, but not for our calculator. What we need is a way to be sure our numbers the right data type so that the `+` operator does the kind of math we want.
 
-We need a way to be sure our numbers the right data type so that the `+` operator does the kind of math we want. As always, there are a bunch of approaches. One involves introducing *variables* - but we're not quite there yet. 
-
-Instead, let's look at some other cool things that `Serial` can do in the [next lesson](intro-lesson-part-8).
+Maybe we can take one kind of data type and turn it into another? In the  [next lesson](intro-lesson-part-8) we will learn some `String` theory.
