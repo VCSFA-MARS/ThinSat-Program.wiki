@@ -23,3 +23,7 @@ By following these lessons, you will gain a foundation in Arduino programming.
 [Lesson 6: How to do math and writing a simple calculator](intro-lesson-part-6)
 
 [Lesson 7: Introduction to Data Types](intro-lesson-part-7)
+
+[Lesson 8: String Theory and Variables](intro-lesson-part-8)
+
+[Lesson 9: Writing a simple calculator](intro-lesson-part-9)

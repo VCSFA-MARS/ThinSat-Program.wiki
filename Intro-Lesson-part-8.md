@@ -101,6 +101,7 @@ void setup() {
   bool hasTheForce = true;
 
   Serial.println("His name is " + userName);
+  
   if (hasTheForce) {
     Serial.println("The force is strong with him");
   }
@@ -147,6 +148,7 @@ void setup() {
   bool    hasTheForce     = true;
 
   Serial.println("His name is " + userName );
+  
   Serial.print("Name length: ");
   Serial.println(userName.length());
   
@@ -172,3 +174,4 @@ Try the program above. It should give you something like:
 
 ![](skywalker-output-2.png)
 
+Ok, we finally have all the pieces we need to fix our calculator program in the [next lesson](intro-lesson-part-9)!
