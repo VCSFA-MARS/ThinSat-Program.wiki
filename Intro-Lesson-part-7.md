@@ -55,7 +55,8 @@ Pretty big difference, right? So from now on we'll need to pay a little attentio
 
 | Type | Description |
 | ---- | ----------- |
-| void | nothing! - literally nothing. We only use this when we are defining a function and don't want it to return anything
+| void | nothing! - literally nothing. We only use this when we are defining a function and don't want it to return anything |
+|bool | bool is short for boolean, which means true or false. A bool is a single bit. 1 for true, 0 for false|
 | int  | an integer - by default this is a 16-bit signed integer which means we can hold values between −32,767 and +32,767. Should be enough, right? |
 |float | a 32-bit representation of a decimal. Can have a value between -3.4028235E+38 and 3.4028235E+38. Good grief.
 | char | an 8-bit signed integer for storing the character's ASCII code. Lot's more on this later. Is technically a number between -128 and 127 |
