@@ -21,3 +21,5 @@ By following these lessons, you will gain a foundation in Arduino programming.
 [Lesson 5: Sending messages to Arduino with the Serial Monitor window](intro-lesson-part-5)
 
 [Lesson 6: How to do math and writing a simple calculator](intro-lesson-part-6)
+
+[Lesson 7: Introduction to Data Types](intro-lesson-part-7)
