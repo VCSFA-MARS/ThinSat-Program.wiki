@@ -1,5 +1,5 @@
 # ☒CHIP OC01
-<img src="extras/OC01.png" width="300" align="right">
+<img src="OC01.png" width="300" align="right">
 Burn Wire Module.
 
 This module can be purchased on [Xinabox CC](https://xinabox.cc/OC01/).
