@@ -7,6 +7,8 @@ File > Preferences >
 Mac
 Arduino > Preferences
 
+![](xinabox-images/arduino-preferences.png)
+
 Both:
 
 Additional Board Manager URLs
