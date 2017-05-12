@@ -55,4 +55,6 @@ Wrong! We're so close, but there's one more thing we need to do.
 Our last step is to add the x-chips libraries to the Arduino IDE so we can use the special features of each x-chip module.
 
 
+[xCore library zip file](xCore-master.zip)
+
 [latest drivers for esp8266 ](https://github.com/esp8266/Arduino/releases)
