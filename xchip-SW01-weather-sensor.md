@@ -1,5 +1,5 @@
 # ☒CHIP SW01 
-<img src="SW01.png" width="300" align="right">
+<img src="xinabox-images/SW01.png" width="300" align="right">
 Digital (I2C) Humidity, Pressure and Temperature Sensor.
 This module can be purchased on [Xinabox CC](https://xinabox.cc/SW01/)
 

@@ -52,7 +52,11 @@ Wrong! We're so close, but there's one more thing we need to do.
 
 ### Step 3
 
-Our last step is to add the x-chips libraries to the Arduino IDE so we can use the special features of each x-chip module.
 
+If you are a using Windows 7 or earlier, you will likely need FTDI drivers. These drivers allow the USB control chip in the x-chip USB interface to talk to your computer. 
 
-[latest drivers for esp8266 ](https://github.com/esp8266/Arduino/releases)
+Download the latest [FTDI drivers](https://github.com/xinabox/xIP01/blob/master/drivers/FTDI%20Driver%20(CDM_v2.12.00_WHQL_Certified).exe) and install them. Windows 7 users may need to "Run as Administrator"
+
+Once installation is complete, your computer should recognize the x-chips when you connect by USB.
+
+That's it! Now it's time to install the x-inabox libraries in part 2.

@@ -1,5 +1,5 @@
 # ☒CHIP SG03
-<img src="SG03.png" width="300" align="right">
+<img src="xinabox-images/SG03.png" width="300" align="right">
 Library for SG03: Alcohol Sensor
 
 ## About the SG03

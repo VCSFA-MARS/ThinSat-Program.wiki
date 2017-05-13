@@ -1,5 +1,5 @@
 # ☒CHIP SW03
-<img src="SW03.png" width="300" align="right">
+<img src="xinabox-images/SW03.png" width="300" align="right">
 
 ## Requirments
   - [xCore Library](https://github.com/xinabox/xCore)

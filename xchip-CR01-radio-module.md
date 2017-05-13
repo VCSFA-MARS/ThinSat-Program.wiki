@@ -4,7 +4,7 @@
 The SX1276/77/78/79 transceivers feature the LoRaTM long
 range modem that provides ultra-long range spread
 spectrum communication and high interference immunity
-whilst minimising current consumption.
+whilst minimizing current consumption.
 
 Using Semtech’s patented LoRaTM modulation technique
 SX1276/77/78/79 can achieve a sensitivity of over -148dBm

@@ -1,5 +1,5 @@
 # ☒CHIP SL01
-<img src="SL01.png" width="300" align="right">
+<img src="xinabox-images/SL01.png" width="300" align="right">
 Digital (I2C) Light Sensor.
 
 This module can be purchased on [Xinabox CC](https://xinabox.cc/SW01/).
