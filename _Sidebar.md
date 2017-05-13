@@ -17,5 +17,5 @@
 
 **Introduction**
 
-* [Setup and Install](Setting-up-Arduino-for-x-inabox.md)
+* [Setup and Install](Setting-up-Arduino-for-x-inabox)
 * [Libraries](Installing-xchip-libraries)
