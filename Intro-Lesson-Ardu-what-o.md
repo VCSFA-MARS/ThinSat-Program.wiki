@@ -1,6 +1,6 @@
 # What is Arduino?
 
-This is Arduino. 
+This is an Arduino.
 
 ![This is Arduino](arduino-uno-r3.png)
 
@@ -23,7 +23,7 @@ Here is a brief description of the Arduino Ecosystem:
 
   This is where you write the code and actually program the chip. It makes a lot of the programming language tasks a lot easier. Speaking of the language:
 
-* **Language:** 
+* **Language:**
 
   The language is a "C++" variant for embedded processors. Sounds fancy, right? Don't let it intimidate you - we'll be up and running in no time.
 
@@ -40,15 +40,15 @@ Fully configurable input/output pins
   * Means of communicating, controlling, etc with digital signals instead of having to make your own system using variable voltages.
   * Serial Busses available on Arduino:
 
-``` 
+```
   USB     universal serial bus
   UART    universal Asynchronous Receiver/Transmitter
   SPI     Serial Peripheral Interface
   I2C     Inter-Integrated Circuit
 ```
-				
+
 I2C is what the ThinSat program's x-Chips use. More about that later.
-				
+
 By combining these abilities with some program logic you can make all kinds of useful behaviors and gadgets.
 
 Was any of that confusing? Don't worry if it is. We are going to work through examples that will clear all of this up.
