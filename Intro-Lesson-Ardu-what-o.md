@@ -53,6 +53,8 @@ By combining these abilities with some program logic you can make all kinds of u
 
 Was any of that confusing? Don't worry if it is. We are going to work through examples that will clear all of this up.
 
+Emily will write something funny here
+
 ## Next steps
 
 Now that we know a little more about what Arduino is, let's [get started](intro-lesson-part-1)!
