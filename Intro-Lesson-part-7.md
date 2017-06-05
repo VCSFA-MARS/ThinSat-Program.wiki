@@ -1,6 +1,6 @@
 # Why did the calculator break?
 
-Alright, what's going on with the code from last lesson? We're pretty sure 5 + 5 is not 55. And it seems unlikely that the computer is *that bad* at math.
+Alright, what's going on with the code from last lesson? No idea!! We're pretty sure 5 + 5 is not 55. And it seems unlikely that the computer is *that bad* at math.
 
 Do some experiments with different numbers. Do you see a pattern?
 
@@ -30,15 +30,15 @@ Let's say we want the computer to remember the number 10 (ten). Seems straightfo
 2. The **characters** 1 and 0 in that order (like what you would type or print)
 
    In this case 10 isn't one number, it's actually two separate characters grouped together. And they can be grouped as
-   
+
    - A group of **characters** (called a `char array` - more on that later)
    - A **String**, which is a special grouping of characters with a set of convenient tools we can use.
-   
+
 There are a bunch more details to this, and we won't get lost in the nitty-gritty. But we've been ignoring this detail so far, so let me show you what's been happening under the hood
 
 ## Arguments, return types, and functions - oh my
 
-Remember when we [talked about](intro-lesson-part-2#basic-program-elements-and-structure:) `void setup()`? How about how we've been [passing 9600 as the argument](intro-lesson-part-3#how-and-why-it-works) to `Serial.begin()`? 
+Remember when we [talked about](intro-lesson-part-2#basic-program-elements-and-structure:) `void setup()`? How about how we've been [passing 9600 as the argument](intro-lesson-part-3#how-and-why-it-works) to `Serial.begin()`?
 
 It turns out that all functions expect their arguments as a specific type and return values as a specific type. `Serial.begin()` is expecting an integer. Since we just typed in the number, the Arduino IDE took care of the type for us.
 
@@ -56,7 +56,7 @@ Pretty big difference, right? So from now on we'll need to pay a little attentio
 | Type | Description |
 | ---- | ----------- |
 | void | nothing! - literally nothing. We only use this when we are defining a function and don't want it to return anything
-|bool | bool is short for boolean, which means true or false. A bool is a single bit. 1 for true, 0 for false| 
+|bool | bool is short for boolean, which means true or false. A bool is a single bit. 1 for true, 0 for false|
 | int  | an integer - by default this is a 16-bit signed integer which means we can hold values between −32,767 and +32,767. Should be enough, right? |
 |float | a 32-bit representation of a decimal. Can have a value between -3.4028235E+38 and 3.4028235E+38. Good grief.
 | char | an 8-bit signed integer for storing the character's ASCII code. Lot's more on this later. Is technically a number between -128 and 127 |
