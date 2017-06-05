@@ -16,7 +16,7 @@ Now click on the "Additional Board Manager URLs" item, which will bring up a sma
 
 ```http://arduino.esp8266.com/stable/package_esp8266com_index.json ```
 
-If you just started with ARduino, this list will be empty. Long time users amy have other URLs in the list. Don't worry, just add this one to the end of the list.
+If you just started with Arduino, this list will be empty. Long time users may have other URLs in the list. Don't worry, just add this one to the end of the list.
 
 Your window should look something like this:
 
