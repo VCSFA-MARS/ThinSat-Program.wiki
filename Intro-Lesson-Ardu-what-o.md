@@ -53,6 +53,8 @@ By combining these abilities with some program logic you can make all kinds of u
 
 Was any of that confusing? Don't worry if it is. We are going to work through examples that will clear all of this up.
 
+Say this fast: She brews a proper cup of coffee in a copper coffee pot.
+
 ## Next steps
 
 Now that we know a little more about what Arduino is, let's [get started](intro-lesson-part-1)!
