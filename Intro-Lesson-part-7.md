@@ -1,6 +1,6 @@
 # Why did the calculator break?
 
-Alright, what's going on with the code from last lesson? No idea!! We're pretty sure 5 + 5 is not 55. And it seems unlikely that the computer is *that bad* at math.
+Alright, what's going on with the code from last lesson? We're pretty sure 5 + 5 is not 55. And it seems unlikely that the computer is *that bad* at math.
 
 Do some experiments with different numbers. Do you see a pattern?
 
