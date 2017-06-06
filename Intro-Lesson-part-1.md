@@ -60,6 +60,7 @@ The main features we will be using have toolbar buttons on the IDE.
 
   > NOTE: If you plug your Arduino into a different USB Port, the IDE may not know where your Arduino is anymore and you will have to redo this step.
 
+(#select-the-right-board)
 3. Select the board we are working with by clicking: `Tools` then `Board`
 
   This will bring up  a list of all the different Arduino boards the IDE supports. In our case we want `Arduino/Genuino Uno`
@@ -72,24 +73,26 @@ Let's get to some of that fun stuff now.
 
 ## Sending a program to your Arduino
 
-It's programming time. Make sure you have a window up with a new program open (like the picture in [Installing the Arduino IDE](#installing-the-arduino-ide))
+It's programming time. Open a new window up with a new blank program, shown below.
 
-1. Upload your first program to the Arduino by clicking the upload button.
+  ![Arduino IDE with a new program in the editor window](new-program-window.png)
 
-  This will:
+1. Upload this program to the Arduino by clicking the upload button.
 
-  1. Verify (compile - I promise we'll talk about this later) the program
+  The IDE will:
+
+  1. Verify and compile the program
   2. Put the board into programming mode
   3. Send the new program
   4. Reboot the Arduino after the program is uploaded.
      ​
-  Hopefully you didn't have any issues. The most common problems are:
+  Hopefully you didn't have any issues but if you did the most common problems are:
   ​		
-  * Wrong board selected
+  * [Wrong board selected](#select-the-right-board)
   * Wrong port selected
   * Old/bad drivers for the board.
-    * This is unlikely for us this time, since we're using standard Arduino chips. When we start using the x-chips, we may run into this but we'll deal with drivers then.
-    * Some windows machines might need updated - use device manager and update. There are drivers in the Arduino/drivers directory (.inf)
+    * This is unlikely for us this time, since we're using standard Arduino chips. When we start using the xChips, we may run into this.
+    * Some Windows machines might need updated - use device manager and update. There are drivers in the Arduino/drivers directory (.inf)
 
 
 2. Celebrate!  
