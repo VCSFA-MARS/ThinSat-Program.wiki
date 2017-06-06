@@ -1,74 +1,84 @@
-# Intro Lessons - Part 2: Your first program!
+# Intro Lessons - Part 2: Your First Program!
 
-Now that you have the Arduino IDE up and running, we will make our first program and upload it to the Arduino. 
+Now that you have the Arduino IDE up and running, we will make our first program and upload it to the Arduino.
 
-## Understand the basic program building blocks
+## Understand the Basic Program Building Blocks
 
-Arduino programs, which they call "sketches," are written in a variant of the C++ language. If that means something to you, then you probably have a good head start. If it doesn't mean anything to you, don't worry. We'll go over everything you need to know to get coding.
+Arduino programs, called sketches, are written in a variant of the C++ language. If you don't know any coding languages, don't worry we'll go over everything you need to know to get going.
 
 You can think of a program as a list of instructions for a computer to follow. There are some rules the computer follows as it reads, understands, and tries to follow those instructions.
 
-### The (general/basic) Rules:
+### The Basic Rules:
 
-1. Top to bottom - mostly
+1. Top to Bottom
 
 	The computer will go line by line, from top to bottom, and follow each instruction. There are exceptions to this that we will learn about later, but in general your program instructions will be executed sequentially.
-	
-2. Spelling counts - Always!
 
-	That includes capitalization. I know, I know, it's the worst. But the computer is pretty dumb, and it thinks we know exactly what we are doing. So if we misspell something, it thinks we must have meant it. What does this mean in practice?
-	
-	It means that `print` and `Print` would be two different instructions. If this sounds complicated, don't worry - the Arduino IDE has some tools built in that help you catch some of these problems. And once you've made the mistake once or twice, you'll know what happened and how to fix it.
-	
-3. Format matters - sort of
+2. Spelling Counts - Always!
+
+	In order for the compiler to understand you, you have to spell things the same way every time, including capitalization and spaces. It means that `print` and `Print` would be two different instructions, and `apple_pie` is different than `apple pie`.
+
+3. Format Matters
 
 	Every language has a syntax. This just means a set of rules for how to write the instructions, and how the computer will understand them. It's kind of like punctuation and grammar for programming. There aren't a lot of rules, but you have to follow them or the computer will get *very* confused.
-	
-	We will cover the specifics later, but some examples are that every instruction ends with a `;` and that every `(` or `"` must have a corresponding `)` or `"`. If you forget, don't worry - the computer will let you know!
-			
-	
-### Basic program elements and structure:
 
-Let's take a look at the new program you [compiled and uploaded](intro-lesson-part-1#sending-a-program-to-your-arduino) in the last lesson.
+	We will cover the specifics later, but some key points:
+	* Every instruction ends with a `;` like how sentences end in a period.
+	* Every parentheses `()`, curly bracket `{}`, square bracket `[]`, and quote `""` must be closed.
+	* Any text following `//` is ignored by the program, and is called a comment. Comments are important for clarity, you can leave notes for yourself and others to better understand the code. You can also use the comment to temporarily hide parts of code without erasing them completely, this is great for testing. You will see more examples of this.  
+
+ The Arduino IDE has some tools built in that help you catch most of these problems. And once you've made the mistake once or twice, you'll know what happened and how to fix it.
+
+### Basic Program Elements and Structure:
+
+Let's take a look at the empty program you [compiled and uploaded](intro-lesson-part-1#sending-a-program-to-your-arduino) in the last lesson.
 
 ![Arduino IDE with a new program in the editor window](new-program-window.png)
-			
-At the highest level, Arduino programs are made up of functions, which are like smaller programs inside your program (subroutines for my qBasic homies - represent!).
-			
-Every Arduino program (Arduino calls them sketches) must have these two functions: `setup()` and `loop()`
-			
+
+At the highest level, Arduino programs are made up of functions, which are smaller programs inside your program .
+
+Every Arduino sketch must have these two functions: `setup()` and `loop()`
+
 For now you just need to know that:
-			
+
 ```Arduino
 void setup() {
 	// put your setup code here, to run once:
-			
+
 }
 ```
-			
+
 is the container for everything you want to happen when your Arduino first turns on, and
 
 ```Arduino
 void loop() {
 	// put your main code here, to run repeatedly:
-			
+
 }
 ```
 
-is the container for the instructions that make your program execute your intent. We will worry later about what this `void` keyword does and functions and how a function is defined. Let's talk about how we use them.
+is the main container for the instructions that make your program execute your intent.
 
-Any instructions we put inside the `{ }` will be executed when the board powers up. After `setup()` the board will jump right to `loop()`. It will run all the instructions in the `loop()` curly braces and then when it's done, it will go back to the beginning of `loop()`.
-	
-### Comments
+Your Arduino will execute everything in curly braces for `void setup()`first, this is where you perform all of your setup steps like defining variables.
 
-You probably noticed the `//` inside the `{ }`. Any text following `//` is ignored by the program. This is how you can write notes for clarity, or temporarily remove a line without erasing it. This is really useful when you're writing a program and want to try different approaches.
-	
-> **POP QUIZ!** Now that we've been over the basic program structure, can you figure out what your Arduino board is doing right now?
->  
-> Hints:
->  
-> * What do the lines in the `setup()` function do?
-> * What do the lines in the `loop()` function do?
+The code will then perform everything between the curly braces in `void loop()`, and then restart the loop.
+
+For example look at this example code called Blink that turns an LED light on and off:
+
+```
+// the loop function repeats over and over again forever
+void loop() {
+  digitalWrite(LED_LIGHT, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(1000);                       // wait for one second
+  digitalWrite(LED_LIGHT, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);                       // wait for one second
+}
+
+```
+
+> **REVIEW**
+> * What does the `void setup()` function do? How many times does it run?
+> * What does the `void loop()` function do? How many times does it run?
+> * In the above Blink example, what do you expect the LED light to do next?
 
 Continue to the [next lesson](intro-lesson-part-3) to see if you're right!		
-		
