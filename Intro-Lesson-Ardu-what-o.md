@@ -1,14 +1,12 @@
 # What is Arduino?
 
-This is an Arduino.
+Arduino is an open-source electronics platform designed for beginners to get started with programming and electronics! 
 
 ![This is Arduino](arduino-uno-r3.png)
 
-Ok, that's not very helpful.
+Arduino is a combination of hardware and software for building custom electronic devices. They include a programmable chip (processor) that allows you to write your own programs to generate any behavior you can imagine.
 
-Arduino is a combination of hardware and software for building custom electronic devices. They include a programmable chip (processor) that allows you to write your own program logic to generate any behavior you can imagine.
-
-People use them to make everything from home automation systems, to robots and everything in-between.
+People use them to make musical instruments, home automation systems, robots, run science experiments and everything in-between.
 
 Pretty neat, right?
 
@@ -21,7 +19,7 @@ Here is a brief description of the Arduino Ecosystem:
 
 * **Development Environment:** The Arduino IDE software
 
-  This is where you write the code and actually program the chip. It makes a lot of the programming language tasks a lot easier. Speaking of the language:
+  This is where you write the code on your computer and actually program the chip. It makes a lot of the programming language tasks a lot easier. Speaking of the language:
 
 * **Language:**
 
@@ -29,7 +27,7 @@ Here is a brief description of the Arduino Ecosystem:
 
 ## What can you do with Arduino?
 
-BY connecting electronic components (lights, switches, motors, sensors, etc...) to the different pins on the Arduino's processor you can build almost any electronic gadget you can imagine. Here are some of the things you can make the Arduino do to its input/output pins:
+By connecting electronic components (lights, switches, motors, sensors, etc.) to the different pins on the Arduino's processor you can build almost any electronic gadget. Here are some of the things you can make the Arduino do to its input/output pins:
 
 Fully configurable input/output pins
 * Read voltage
@@ -47,13 +45,9 @@ Fully configurable input/output pins
   I2C     Inter-Integrated Circuit
 ```
 
-I2C is what the ThinSat program's x-Chips use. More about that later.
+I2C is what the ThinSat program's xChips use. More about that later.
 
 By combining these abilities with some program logic you can make all kinds of useful behaviors and gadgets.
-
-Was any of that confusing? Don't worry if it is. We are going to work through examples that will clear all of this up.
-
-Say this fast: She brews a proper cup of coffee in a copper coffee pot.
 
 ## Next steps
 
