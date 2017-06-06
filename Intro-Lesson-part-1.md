@@ -15,7 +15,7 @@ Let's get started!
 
 # Getting Arduino IDE Installed and Setup
 
-First some terminology: IDE stands for "Integrated Development Environment"
+First some terminology: IDE stands for "Integrated Development Environment", It is also called a compiler.
 
 This just means a piece of software that lets your write programs, debug, compile, upload, and test them. These tasks could all be completed with a text editor and a few other programs, but it's much easier to do in the IDE because everything is in one place.
 
