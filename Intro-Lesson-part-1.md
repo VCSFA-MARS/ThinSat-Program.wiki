@@ -57,8 +57,7 @@ The main features we will be using have toolbar buttons on the IDE.
 
   > NOTE: If you plug your Arduino into a different USB Port, the IDE may not know where your Arduino is anymore and you will have to redo this step.
 
-(#select-the-right-board)
-3. Select the board we are working with by clicking `Tools` then `Board`
+3. Select the board we are working with by clicking: `Tools` then `Board`
 
   This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Arduino/Genuino Uno`
   ​
@@ -86,7 +85,7 @@ It's programming time. Open a new window up with a new blank program, shown belo
 
   Hopefully you didn't have any issues, but if you did, the most common problems are:
   ​		
-  * [Wrong board selected](#select-the-right-board)
+  * Wrong board selected
   * Wrong port selected
   * Old/bad drivers for the board
     * This is unlikely for us this time, since we're using standard Arduino chips. When we start using the xChips, we may run into this.
@@ -95,8 +94,8 @@ It's programming time. Open a new window up with a new blank program, shown belo
 
 2. Celebrate!  
 
-  If we made it this far, the game is already over and it's all downhill from here. There are tons of great programming resources online, and now we have the tools to connect to our Arduinos, send it our programs and do some testing.
+  There are tons of great programming resources online, and now we have the tools to connect to our Arduinos, send our programs and do some testing.
 
-  You could learn Arduino programming completely on your own with just these basic skills, trial and error, and a little patience. Don't worry, we won't be throwing you in the deep end. Let's go over how a program works in the [next section](intro-lesson-part-2).
+  Let's go over how a program works in the [next section](intro-lesson-part-2).
 
   ​
