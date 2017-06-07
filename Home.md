@@ -30,5 +30,5 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 
 ## xChips Contents:
-[Introduction]
+[Introduction](xchip-introduction)
 
