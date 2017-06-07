@@ -31,4 +31,4 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 ## xChips Contents:
 [Introduction](xchip-introduction)
-
+[Set Up and Install Arduino IDE for xChips](xchip-setup)
