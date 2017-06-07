@@ -2,7 +2,7 @@
 
 One of the most important things a program can do is tell you something. It can be an answer to a math problem, a measurement, a search result, or anything, really. On a computer, output is usually displaying something on a screen like text or graphics.
 
-Text is the most basic kind of output most programs can generate. Arduinos don't have a lot of options for text output since they don't have built in screen, but they can send text over the USB connection to the computer they're connected to. So that's where we will start. 
+Text is the most basic kind of output most programs can generate. Arduinos don't have a lot of options for text output since they don't have built in screen, but they can send text over the USB connection to the computer they're connected to. So that's where we will start.
 
 ## Interacting with Your Arduino Over USB
 
@@ -20,7 +20,7 @@ The Serial Monitor display will pop up.
   * 9600 baud
   * Autoscroll on.
 
-These are the default values, and they tell the Serial Monitor how to interpret the data coming over USB from the Arduino. We will cover some of this in 
+These are the default values, and they tell the Serial Monitor how to interpret the data coming over USB from the Arduino. We will cover some of this in
 
 [Deeper Understanding](#deeper-understanding), but for now just know that the defaults are good.
 
@@ -88,7 +88,7 @@ missing terminating " character
 
 Error messages mean the computer doesn't know how to interpret what you wrote and is unable to send the program to the Arduino.
 
-In the example above, I forgot to close the `"` marks in my `Serial.print()` statement. The Arduino IDE will try to highlight the problem line for you in red. Sometimes errors can be tricky to find, and the messages can be a lot more cryptic. 
+In the example above, I forgot to close the `"` marks in my `Serial.print()` statement. The Arduino IDE will try to highlight the problem line for you in red. Sometimes errors can be tricky to find, and the messages can be a lot more cryptic.
 
 > TRY IT: Try making intentional typos and seeing what the error messages look like and then fixing them.
 
@@ -98,7 +98,7 @@ When the upload completes, the Arduino will reboot and start running your progra
 
 # Running Our First Program
 
-REVIEW: Since `Serial.print("Hello World")` command is in `void loop()`, what do you expect to see? 
+REVIEW: Since `Serial.print("Hello World")` command is in `void loop()`, what do you expect to see?
 
 How do your expectations compare to what was actually printed?
 
@@ -106,7 +106,7 @@ How do your expectations compare to what was actually printed?
 
 Our first code was pretty cool, but lets see if we can modify it to make it better.
 
-1. Add `Serial.println();` after `Serial.print("Hello World");` 
+1. Add `Serial.println();` after `Serial.print("Hello World");`
 
 You should now have a program that looks like this:
 
@@ -128,7 +128,11 @@ void loop() {
 
 What is different from your first code? What do you think `Serial.println();` does?
 
+Answer: `Serial.println()` Makes the serial print to a new line, like pressing the `enter` key on your keyboard.
+
 > TRY IT: Try modifying  `Serial.print("Hello World!");` to print your name on the screen!
+
+>TRY IT: What happens if you put text inside `Serial.println()`? Don't forget to use quotation marks.
 
 
 
@@ -156,8 +160,9 @@ void loop() {
 
 What is different from your first code? What do you think `delay(1000);` does?
 
-> TRY IT: Try modifying the `delay(1000)` number to a bigger or smaller value.
+Answer: `delay()` Is a command that makes your Arduino pause. The number inside the parentheses is the number of milli-seconds it will wait.
 
+> TRY IT: Try modifying the `delay(1000)` number to a bigger or smaller value.
 
 
 ## Important Lesson!
@@ -183,8 +188,6 @@ void loop() {
 ```
 
 2. Verify and upload the code to your Arduino.
-
-   ​
 
 The serial monitor is no longer being initialized in the `void setup()` function, and you can no longer print to the monitor.
 

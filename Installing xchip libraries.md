@@ -24,14 +24,14 @@ Now we need to add the remaining libraries. It works exactly the same as above. 
 
 
 
-| xChip | Description                | Library |
-|-------|----------------------------|---------|
-| <img src="xinabox-images/CW01.png" width="300" align="center">CW01  | WiFi module and processor. | [xCore](xinabox-libraries/xCore-master.zip)   |
-| <img src="xinabox-images/OD01.png" width="300" align="center">OD01  | OLED display module.       | [xOD01](xinabox-libraries/xOD01-master.zip)   |
-| <img src="xinabox-images/SW01.png" width="300" align="center">SW01  | Weather sensor module.     | [xSW01](xinabox-libraries/xSW01-master.zip)   |
-| <img src="xinabox-images/IP01.png" width="300" align="center">SL01  | Light sensor module.       | [xSL01](xinabox-libraries/xSL01-master.zip)   |
-| <img src="xinabox-images/IP01.png" width="300" align="center">IP01  | USB Interface Module.      | [None]    |
-| <img src="xinabox-images/IP01.png" width="300" align="center"> IP01 | USB Interface Module.      | [None]    |
+| xChip | Name |Description          | Library |
+|-------|------|---------------------|---------|
+| <img src="xinabox-images/CW01.png" width="300" align="center"> |CW01  | WiFi module and processor. | [xCore](xinabox-libraries/xCore-master.zip)   |
+| <img src="xinabox-images/OD01.png" width="300" align="center"> |OD01  | OLED display module.       | [xOD01](xinabox-libraries/xOD01-master.zip)   |
+| <img src="xinabox-images/SW01.png" width="300" align="center"> |SW01  | Weather sensor module.     | [xSW01](xinabox-libraries/xSW01-master.zip)   |
+| <img src="xinabox-images/IP01.png" width="300" align="center"> |SL01  | Light sensor module.       | [xSL01](xinabox-libraries/xSL01-master.zip)   |
+| <img src="xinabox-images/IP01.png" width="300" align="center"> |IP01  | USB Interface Module.      | [None]    |
+
 
 
 ## Step 3
@@ -56,6 +56,6 @@ Notice the upload progress. Once it's done, your x-chips should reboot and displ
 
 ![](xinabox-images/first-xchip-running.jpg)
 
-You did it! 
+You did it!
 
 Now that we have everything working, we'll start learning about each x-chip module and how to use it.
