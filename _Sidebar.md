@@ -1,6 +1,6 @@
 ## Arduino 
 
-* [Introduction](introduction)
+* [Introduction](intro-lesson-ardu-what-o)
 * [Lesson 1](lesson-1)
 * [Lesson 2](lesson-2)
 * [Lesson 3](lesson-3)
