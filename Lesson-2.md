@@ -81,4 +81,4 @@ void loop() {
 > * What does the `void loop()` function do? How many times does it run?
 > * In the above Blink example, what do you expect the LED light to do next?
 
-Continue to the [next lesson](intro-lesson-part-3) to see if you're right!		
+Continue to the [next lesson](lesson-3) to see if you're right!		

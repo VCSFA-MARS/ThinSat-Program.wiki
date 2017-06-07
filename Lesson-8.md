@@ -4,19 +4,19 @@ In the last lesson we learned about data types. Now we know that an 5 is differe
 
 ## What's in a string?
 
-Do you remember last time we said a `String` is a *class* when we were [talking about data types](intro-lesson-part-7#arguments-return-types-and-functions---oh my)? We said "more on that later." Well now is later.
+Do you remember last time we said a `String` is a *class* when we were [talking about data types](lesson-7#arguments-return-types-and-functions---oh my)? We said "more on that later." Well now is later.
 
 Classes are an important part of something called [Object-Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (or OOP). That's a deep topic for another day, but we will be taking advantage of some of the benefits of OOP.
 
 When we use a `String` in Arduino, it is a little more than just a special way to read the 1s and 0s like `int` or `float`. It is actually one big package that holds a list of characters (the data) and functions that work the list of characters.
 
-The terminology is a little dense if you read the documentation. For example: when you are doing something with a `String` you are actually using an `object` that is an `instance` of the `String` `class`. 
+The terminology is a little dense if you read the documentation. For example: when you are doing something with a `String` you are actually using an `object` that is an `instance` of the `String` `class`.
 
-It's a lot to take in. We won't worry ourselves with `instances` right now. Classes are like templates for making objects. 
+It's a lot to take in. We won't worry ourselves with `instances` right now. Classes are like templates for making objects.
 
 ### An example String object:
 
-I think an example will help clear this up. 
+I think an example will help clear this up.
 
 We use text all the time. Think about some of the different things we do with text all the time. Here are some examples:
 
@@ -27,7 +27,7 @@ We use text all the time. Think about some of the different things we do with te
 * **Sort** - Alphabetize
 * **Count** - how many words or letters?
 
-Maybe you don't do all of these a lot, but you've probably done all of them at some point. 
+Maybe you don't do all of these a lot, but you've probably done all of them at some point.
 
 If you wanted to count the letters in a piece of text you would have to go through each letter yourself and count them up, right? Wouldn't it be great if you could just ask the text how many letters it had?
 
@@ -39,7 +39,7 @@ If we're going to use these tools, we're gonna have to start using variables. Wh
 
 When you are writing a program, it's really useful to be able to name a piece of data. This lets you reuse the same information without having to reload it or ask for the same input over and over. It can also make it a lot easier to read a program. What does that mean?
 
-Let's say you want a program to ask for the user's name and remember it so you can print the name whenever you send a message over Serial. 
+Let's say you want a program to ask for the user's name and remember it so you can print the name whenever you send a message over Serial.
 
 ### Life without variables
 
@@ -101,7 +101,7 @@ void setup() {
   bool hasTheForce = true;
 
   Serial.println("His name is " + userName);
-  
+
   if (hasTheForce) {
     Serial.println("The force is strong with him");
   }
@@ -148,16 +148,16 @@ void setup() {
   bool    hasTheForce     = true;
 
   Serial.println("His name is " + userName );
-  
+
   Serial.print("Name length: ");
   Serial.println(userName.length());
-  
+
   if (hasTheForce) {
     Serial.println("The force is strong with him");
   }
 
   userName.toUpperCase();
-  
+
   Serial.println("Shouting his name looks like " + userName);
 }
 
@@ -174,4 +174,4 @@ Try the program above. It should give you something like:
 
 ![](skywalker-output-2.png)
 
-Ok, we finally have all the pieces we need to fix our calculator program in the [next lesson](intro-lesson-part-9)!
+Ok, we finally have all the pieces we need to fix our calculator program in the [next lesson](lesson-9)!

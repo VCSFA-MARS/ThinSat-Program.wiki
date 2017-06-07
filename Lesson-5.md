@@ -26,7 +26,7 @@ Ready? It's coding time.
 
   ```Arduino
 	if () {
-	
+
 	}
   ```
 
@@ -34,7 +34,7 @@ Ready? It's coding time.
 
   ```Arduino
 	if (Serial.available() > 0) {
-	
+
 	}
   ```
 
@@ -51,7 +51,7 @@ Ready? It's coding time.
 6. Profit. Now it's time to compile and upload.
 
   Your program should look like this:
-  
+
   ```Arduino
   void setup() {
       // put your setup code here, to run once:
@@ -81,4 +81,4 @@ Do you have any ideas how to make this happen? There are many approaches, but we
 
 All we need to do is add one `Serial.print()` statement to our `if() { } ` statement.
 
-Why don't you give it a shot on your own and we will look at the solution and and write a small calculator program in the [next section](intro-lesson-part-6).
+Why don't you give it a shot on your own and we will look at the solution and and write a small calculator program in the [next section](lesson-6).

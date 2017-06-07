@@ -94,9 +94,9 @@ Open a new window up with a new blank program, shown below.
 
   There are tons of great programming resources online, and now we have the tools to connect to our Arduinos, send our programs and do some testing.
 
-  Let's go over how a program works in the [next section](intro-lesson-part-2).
+  Let's go over how a program works in the [next section](lesson-2).
 
   ​
 
- 
+
   ​

@@ -38,7 +38,7 @@ There are a bunch more details to this, and we won't get lost in the nitty-gritt
 
 ## Arguments, return types, and functions - oh my
 
-Remember when we [talked about](intro-lesson-part-2#basic-program-elements-and-structure:) `void setup()`? How about how we've been [passing 9600 as the argument](intro-lesson-part-3#how-and-why-it-works) to `Serial.begin()`?
+Remember when we [talked about](lesson-1#basic-program-elements-and-structure:) `void setup()`? How about how we've been [passing 9600 as the argument](lesson-2#how-and-why-it-works) to `Serial.begin()`?
 
 It turns out that all functions expect their arguments as a specific type and return values as a specific type. `Serial.begin()` is expecting an integer. Since we just typed in the number, the Arduino IDE took care of the type for us.
 
@@ -110,4 +110,4 @@ Then run the program and send `is neat!` over the Serial Monitor, it will do thi
 
 Joining Strings (programmers call it [concatenation](https://en.wikipedia.org/wiki/Concatenation)) can be very useful, but not for our calculator. What we need is a way to be sure our numbers the right data type so that the `+` operator does the kind of math we want.
 
-Maybe we can take one kind of data type and turn it into another? In the  [next lesson](intro-lesson-part-8) we will learn some `String` theory.
+Maybe we can take one kind of data type and turn it into another? In the  [next lesson](lesson-8) we will learn some `String` theory.

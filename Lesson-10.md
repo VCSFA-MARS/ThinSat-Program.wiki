@@ -16,7 +16,7 @@ Scope is a funny term - it basically means "the part of your code where the vari
 
 You might be thinking "Can't my whole program see a variable after I define it?"
 
-Well, no. Or more correctly, not necessarily. In fact, almost never. 
+Well, no. Or more correctly, not necessarily. In fact, almost never.
 
 Now you're probably thinking "That's dumb. If I make a variable, I want my whole program to be able to see it!"
 
@@ -24,7 +24,7 @@ Well... no, you probably don't. Not really. Almost never.
 
 ## How scope works
 
-Remember waaaaaaaaay back at the beginning when we were going over the [basic structure of programs](intro-lesson-part-2#basic-program-elements-and-structure)? We said that every Arduino program has to have two functions `void setup(){ }` and `void loop(){ }`.
+Remember waaaaaaaaay back at the beginning when we were going over the [basic structure of programs](lesson-2#basic-program-elements-and-structure)? We said that every Arduino program has to have two functions `void setup(){ }` and `void loop(){ }`.
 
 In that old lesson we said that the curly braces after `setup()` and `loop()` hold all the instructions that make up each function. They act like a container... like tupperware for code. In fact, it's not just the `{ }` that surround a function. Any set of `{ }` act like a container.
 
@@ -47,7 +47,7 @@ The worst bugs are the kind you don't see. They happen when your code compiles a
 
 So how does it help?
 
-Remember that basically every instruction we use is a `function`. When we call `Serial.println()` there is a whole lot of code that happens out of our sight. Inside the `println()` function code there are a bunch of variables, each with their own name. 
+Remember that basically every instruction we use is a `function`. When we call `Serial.println()` there is a whole lot of code that happens out of our sight. Inside the `println()` function code there are a bunch of variables, each with their own name.
 
 ### Thought experiment
 
@@ -60,7 +60,7 @@ If your `loop()` function *and* the `println()` function both saw the same thing
 1. Your String `message` = "Luke Skywalker"
 2. You make a call to `Serial.println("X-wing");`
 3. The `println()` function turns "X-wing" into a bunch of 1s and 0s and saves it to `message`. But becasue every variable is available everywhere, it's the same `message` as in 1!
-4. Now `message` = 1001010101011010010101111010100101010 or some crazy garbage like that. 
+4. Now `message` = 1001010101011010010101111010100101010 or some crazy garbage like that.
 
 Remember Luke Skywalker? No you don't. And neither does the program. It's gone, overwritten by another function because the names were the same.
 
@@ -83,7 +83,7 @@ Here's the code for the `loop()` function:
 ```Arduino
 void loop() {
   // put your main code here, to run repeatedly:
-  
+
   // Ask the user for the first number and remember it
 
   if (Serial.available() > 0) {
@@ -91,7 +91,7 @@ void loop() {
     String userMessage = Serial.readString();
     int number1 = userMessage.toInt();
   }
-  
+
   // Ask the user for the second number and remember it
 
   if (Serial.available() > 0) {
@@ -99,10 +99,10 @@ void loop() {
     String userMessage = Serial.readString();
     int number2 = userMessage.toInt();
   }
-  
+
   // Add the two numbers together and remember it
   int answer = number1 + number2;
-  
+
   // Print the new number that we remembered
   Serial.print("The answer is: ");
   Serial.println(answer);
@@ -116,17 +116,17 @@ So what's the solution? How do we make this work!?
 There is one more detail to the the way `{ }` work. If `{ }` are *nested* so that there are outer and inner `{ }` then the inner `{ }` will can see variables defined in the outer `{ }`. And to make it just a tiny bit more confusing, there is an invisible set of `{ }` around your entire program. We need a visual:
 
 ```Arduino
-// any variables defined above the setup() function are called global variables 
+// any variables defined above the setup() function are called global variables
 // and can be seen by every function in your program.
 
 int NumberForEveryone = 47;
 
 void setup() {
   // all code inside the setup() { } can see the NumberForEveryone.
-  
-  // Any variables defined in a function's outer-most { } can be 
+
+  // Any variables defined in a function's outer-most { } can be
   // seen anywhere in the function. This is called a local variable.
-  
+
   int NumberForSetupOnly = 100;
 
 }
@@ -134,21 +134,17 @@ void setup() {
 void loop() {
   // NumberForEveryone is visible to code in loop()
   // NumberForSetupOnly is hidden to code in loop()
-  
+
   int NumberForLoopOnly = 36;
-  
+
   if () {
     // NumberForLoopOnly is visible inside if { }
-    
+
     int NumberForIfBlockOnly = 0;
-  
+
   }
-  
+
   // NumberForIfBlockOnly is not available
 
 }
 ```
-
-
-
-

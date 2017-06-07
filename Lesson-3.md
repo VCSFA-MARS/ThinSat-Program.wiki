@@ -226,4 +226,4 @@ A baud rate is bits per second, how much data is traveling through the USB per s
 
 
 
-Let's learn about formatting our serial output and asking for input through the serial window in [the next lesson](intro-lesson-part-4).
+Let's learn about formatting our serial output and asking for input through the serial window in [the next lesson](lesson-4).

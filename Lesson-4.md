@@ -1,5 +1,5 @@
 # Intro Lessons - Part 4: Working With the Serial Window
-  
+
 ## Recap Time!
 
 Let's summarize what we know about using the serial window:
@@ -20,7 +20,7 @@ Let's summarize what we know about using the serial window:
    Serial.println("The next output will be on a new line");
    ```
 
-Of course, we still haven't used the input window... let's fix that now
+Of course, we still haven't used the input window... let's fix that now.
 
 # Reading Input Over the Serial Monitor
 
@@ -140,4 +140,4 @@ When you use `Serial.readString()` it is like you are saying "give me the conten
 
 Now we can pass the results of `Serial.readString()` to `Serial.println()` and echo whatever we type to our Arduino back to the Serial Monitor!
 
-Let's bring it all together in the [next section](intro-lesson-part-5).
+Let's bring it all together in the [next section](lesson-5).

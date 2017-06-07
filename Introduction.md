@@ -51,4 +51,4 @@ By combining these abilities with some program logic, you can make all kinds of 
 
 ## Next steps
 
-Now that we know a little more about what Arduino is, let's [get started](intro-lesson-part-1)!
+Now that we know a little more about what Arduino is, let's [get started](lesson-1)!
