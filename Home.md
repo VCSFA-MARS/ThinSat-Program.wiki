@@ -8,7 +8,7 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 ## Arduino Contents:
 
-[Introduction: Arduino](Intro-Lesson-Ardu-what-o)
+[Introduction: Arduino](intro-Lesson-Ardu-what-o)
 
 [Lesson 1: Installing Arduino Software](intro-lesson-part-1)
 
