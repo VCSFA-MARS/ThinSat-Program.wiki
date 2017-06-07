@@ -13,7 +13,7 @@
 
 ## xChips
 
-* Introduction
+* [Introduction](xchip-introduction)
 * The xChips
 * [Setup and Install](xchip-setup)
 * [Libraries](Installing-xchip-libraries)
