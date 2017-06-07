@@ -1,33 +1,43 @@
-# Setting up Arduino IDE for xChips
+## Instaling Arduino IDE
 
-xChips run on an Arduino variant called ESP2866. Catchy, right? This chip is not supported "out of the box" by the Arduino IDE. Fortunately, it's easy to get up and running.
+The Arduino IDE is an open-source software for programming various electronic devices. IDE stands for "Integrated Development Environment", which means you can  write, test and upload your code all from the same place.
 
-## Installing the ESP2866 Drivers
+1. Download and install from [Arduino.cc](https://www.arduino.cc/en/Main/Software)
+2. Follow the installer prompts. It may ask you for permission to install some drivers. Select 'Yes'.
+3. Launch Arduino after install.
+
+  You will see a programming window with an empty program template. This is the basic required structure of the Arduino language.
+
+  ![Arduino IDE with a new program in the editor window](new-program-window.png)
+
+  If you have already used the Arduino IDE, your window may have different text. Arduino IDE starts up with the last program file open when you launch the program.
+
+## Setting up Arduino IDE for xChips
+
+XinaBox is not supported "out of the box" by the Arduino IDE. So we will have to install the drivers. Fortunately, it's easy to get up and running.
+
 
 ### Step 1:
 
-Open the Arduino IDE. On Windows computers click on `File > Preferences` or `Arduino > Preferences` for Mac users.
+Ensure that Arduino IDE is open. On Windows computers click on `File > Preferences` or `Arduino > Preferences` for Mac users.
 
 This will bring up the preferences pane:
 
 ![](xinabox-images/arduino-preferences.png)
 
-Now click on the "Additional Board Manager URLs" item, which will bring up a smal editing window. Add the following URL to the list. 
+Now click on the "Additional Board Manager URLs" item, which will bring up a small editing window. Add the following URL to the list.
 
-```http://arduino.esp8266.com/stable/package_esp8266com_index.json ```
-
-If you just started with Arduino, this list will be empty. Long time users may have other URLs in the list. Don't worry, just add this one to the end of the list.
+``http://arduino.esp8266.com/stable/package_esp8266com_index.json``
 
 Your window should look something like this:
 
 ![](xinabox-images/arduino-preferences-board-manager.png)
 
-
 Click OK to add the URL and click OK to accept the changes to your Arduino IDE's preferences.
 
 ### Step 2
 
-Now that the Arduino IDE knows where to look for the drivers, it's time to add them.
+Now that the Arduino IDE knows where to look for the xChip drivers, it's time to add them.
 
 Click on ```Tools > Board: "Arduino/Genuino Uno```
 
@@ -35,28 +45,20 @@ Your system might have different text in the quotation marks, depending on what 
 
 ![](xinabox-images/arduino-tools-board.png)
 
-This will open a list of all the Arduino processors your IDE currently supports. If you see ESP2866, click it and you're done!
+Select the `Boards Manager...` from the top of the list.
 
 ![](xinabox-images/arduino-board-manager.png)
 
-For new users (or users who want to update their drivers), select the "Boards Manager..." from the top of the list. This will bring up the following menu.
+Type into the search bar `ESP8266` and you will find the ```esp8266 by ESP8266 Community``` item, select `Install` to install the driver.
 
 ![](xinabox-images/arduino-board-manager-installing.png)
 
+### Step 3 (Only for Windows 7 and Earlier)
 
-You can scroll through to find ```esp8266``` or you can type into the search bar at the top to narrow it down. Once you find the ```esp8266 by ESP8266 Community``` item, select Install.
-
-That's it, you're done. Now we're ready talk to the xChips, right?
-
-Wrong! We're so close, but there's one more thing we need to do.
-
-### Step 3
-
-
-If you are a using Windows 7 or earlier, you will likely need FTDI drivers. These drivers allow the USB control chip in the x-chip USB interface to talk to your computer. 
+If you are a using Windows 7 or earlier, you will likely need FTDI drivers. These drivers allow the USB control chip in the xChip USB interface to talk to your computer.
 
 Download the latest [FTDI drivers](https://github.com/xinabox/xIP01/blob/master/drivers/FTDI%20Driver%20(CDM_v2.12.00_WHQL_Certified).exe) and install them. Windows 7 users may need to "Run as Administrator"
 
 Once installation is complete, your computer should recognize the xChips when you connect by USB.
 
-That's it! Now it's time to install the x-inabox libraries in [part 2](Installing-xchip-libraries).
+That's it! Now it's time to install the XinaBox libraries in [part 2](Installing-xchip-libraries).
