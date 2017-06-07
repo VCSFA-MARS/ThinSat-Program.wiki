@@ -1,6 +1,6 @@
-# Setting up Arduino IDE for x-chips
+# Setting up Arduino IDE for xChips
 
-x-chips run on an Arduino variant called ESP2866. Catchy, right? This chip is not supported "out of the box" by the Arduino IDE. Fortunately, it's easy to get up and running.
+xChips run on an Arduino variant called ESP2866. Catchy, right? This chip is not supported "out of the box" by the Arduino IDE. Fortunately, it's easy to get up and running.
 
 ## Installing the ESP2866 Drivers
 
@@ -46,7 +46,7 @@ For new users (or users who want to update their drivers), select the "Boards Ma
 
 You can scroll through to find ```esp8266``` or you can type into the search bar at the top to narrow it down. Once you find the ```esp8266 by ESP8266 Community``` item, select Install.
 
-That's it, you're done. Now we're ready talk to the x-chips, right?
+That's it, you're done. Now we're ready talk to the xChips, right?
 
 Wrong! We're so close, but there's one more thing we need to do.
 
@@ -57,6 +57,6 @@ If you are a using Windows 7 or earlier, you will likely need FTDI drivers. Thes
 
 Download the latest [FTDI drivers](https://github.com/xinabox/xIP01/blob/master/drivers/FTDI%20Driver%20(CDM_v2.12.00_WHQL_Certified).exe) and install them. Windows 7 users may need to "Run as Administrator"
 
-Once installation is complete, your computer should recognize the x-chips when you connect by USB.
+Once installation is complete, your computer should recognize the xChips when you connect by USB.
 
 That's it! Now it's time to install the x-inabox libraries in [part 2](Installing-xchip-libraries).
