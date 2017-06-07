@@ -1,15 +1,15 @@
 ## Arduino 
 
 * [Introduction](Introduction)
-* [Lesson 1](intro-lesson-part-1)
-* [Lesson 2](intro-lesson-part-2)
-* [Lesson 3](intro-lesson-part-3)
-* [Lesson 4](intro-lesson-part-4)
-* [Lesson 5](intro-lesson-part-5)
-* [Lesson 6](intro-lesson-part-6)
-* [Lesson 7](intro-lesson-part-7)
-* [Lesson 8](intro-lesson-part-8)
-* [Lesson 9](intro-lesson-part-9)
+* [Lesson 1](lesson-1)
+* [Lesson 2](lesson-2)
+* [Lesson 3](lesson-3)
+* [Lesson 4](lesson-4)
+* [Lesson 5](lesson-5)
+* [Lesson 6](lesson-6)
+* [Lesson 7](lesson-7)
+* [Lesson 8](lesson-8)
+* [Lesson 9](lesson-9)
 
 ## xChips
 
