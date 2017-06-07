@@ -1,4 +1,4 @@
-## Instaling Arduino IDE
+## Installing Arduino IDE
 
 The Arduino IDE is an open-source software for programming various electronic devices. IDE stands for "Integrated Development Environment", which means you can  write, test and upload your code all from the same place.
 
