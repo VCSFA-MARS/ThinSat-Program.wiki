@@ -26,9 +26,10 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 [Lesson 8: String Theory and Variables](intro-lesson-part-8)
 
-[Lesson 9: Writing a simple calculator](intro-lesson-part-9)
+[Lesson 9: Writing a Simple Calculator](intro-lesson-part-9)
 
 
 ## xChips Contents:
 [Introduction](xchip-introduction)
+
 [Set Up and Install Arduino IDE for xChips](xchip-setup)
