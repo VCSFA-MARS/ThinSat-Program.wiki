@@ -1,0 +1,20 @@
+## xChip Introduction
+XinaBox, pronounced “X in a box” is a system of square interconnecting programmable electronic components.
+
+There are different modules that can perform tasks such as measure temperature, display data and connect to WiFi. The xSystem is programmed with the Arduino IDE, which will be explained further in [xChip Setup](xchip-setup.md).
+
+The boards connect by lining up the edge slots and then using the connector piece to secure the physical and electrical connection.
+*The pieces need to be face up and aligned to connect. You will know that a piece is face up when the xChip name is visible.* See the pictures below for alignment reference.
+
+![Correct alignment](IMG_4023.JPG)
+> Correct alignment
+
+![Incorrect alignment](IMG_4024.JPG)
+> Incorrect: Connector slots misaligned
+
+![Upside down chip](IMG_4025.JPG)
+> Incorrect: xChip is upside down. Be careful, because the slots are aligned and will connect!
+
+The connector pieces can become worn with excessive use, causing poor connections. Be careful when mating chips together and to minimize wear, do not connect and disconnect the chips unless you are performing a lab. The chips themselves should resist normal wear and tear but if a connector becomes worn it will need to be replaced.
+
+Additional information with respect to the MEDO Space can be found on the corporate website at https://medo.site/space/
