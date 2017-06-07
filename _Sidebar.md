@@ -1,6 +1,6 @@
 ## Arduino 
 
-* [Introduction](Intro-Lesson-Ardu-what-o)
+* [Introduction](Introduction)
 * [Lesson 1](intro-lesson-part-1)
 * [Lesson 2](intro-lesson-part-2)
 * [Lesson 3](intro-lesson-part-3)
@@ -15,5 +15,5 @@
 
 * Introduction
 * The xChips
-* [Setup and Install](Setting-up-Arduino-for-x-inabox)
+* [Setup and Install](xchip-setup)
 * [Libraries](Installing-xchip-libraries)
