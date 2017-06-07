@@ -21,7 +21,7 @@ Here is a brief description of the Arduino Ecosystem:
 
   This is where you write the code on your computer and actually program the chip. It makes a lot of the programming language tasks a lot easier. Speaking of the language...
 
-* **Language:**
+* **Language:** The Arduino language.
 
   The language is a "C++" variant for embedded processors. Sounds fancy, right? Don't let it intimidate you -- we'll be up and running in no time.
 

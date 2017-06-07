@@ -6,9 +6,9 @@ Here you will find self-paced lessons and tutorials that serve as an introductio
 
 By following these lessons, you will gain a foundation in Arduino programming.
 
-## Contents:
+## Arduino Contents:
 
-[Introduction: Arduino](Intro-Lesson-Ardu-what-o)
+[Introduction: Arduino](intro-Lesson-Ardu-what-o)
 
 [Lesson 1: Installing Arduino Software](intro-lesson-part-1)
 
@@ -27,3 +27,8 @@ By following these lessons, you will gain a foundation in Arduino programming.
 [Lesson 8: String Theory and Variables](intro-lesson-part-8)
 
 [Lesson 9: Writing a simple calculator](intro-lesson-part-9)
+
+
+## xChips Contents:
+[Introduction](xchip-introduction)
+
