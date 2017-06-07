@@ -1,4 +1,4 @@
-#Your First Program: Output!
+# Your First Program: Output!
 
 One of the most important things a program can do is tell you something. It can be an answer to a math problem, a measurement, a search result, or anything, really. On a computer, output is usually displaying something on a screen like text or graphics.
 
