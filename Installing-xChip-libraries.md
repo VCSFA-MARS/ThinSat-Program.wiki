@@ -1,8 +1,8 @@
-# Setting up Arduino IDE for x-chips - part 2
+# Setting up Arduino IDE for xChips - part 2
 
-To use x-chips, we need the xCore library and a library for each special xchip module.
+To use xChips, we need the xCore library and a library for each special xChips module.
 
-The first library we will install is called xCore and it contains all the code that ties the x-chip system together. We'll learn more about how the code works later. For now, let's get everything installed.
+The first library we will install is called xCore and it contains all the code that ties the xChips system together. We'll learn more about how the code works later. For now, let's get everything installed.
 
 ## Step 1
 
@@ -36,11 +36,11 @@ Now we need to add the remaining libraries. It works exactly the same as above. 
 
 ## Step 3
 
-Let's test your library installation. First we need to put together some x-chips.
+Let's test your library installation. First we need to put together some xChips.
 
 Take the USB module, the WiFi module, and the Display module and click them together using the connectors. It should look something like this:
 
-![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
+![xChips test assembly](xinabox-images/first-xchip-test.jpg)
 
 Plug it into your USB port. Make sure to select the correct port from `Tools > Port`
 
@@ -52,10 +52,10 @@ A program will load in your Arduino IDE. Click the upload button. If everything 
 
 
 
-Notice the upload progress. Once it's done, your x-chips should reboot and display the following:
+Notice the upload progress. Once it's done, your xChips should reboot and display the following:
 
 ![](xinabox-images/first-xchip-running.jpg)
 
 You did it!
 
-Now that we have everything working, we'll start learning about each x-chip module and how to use it.
+Now that we have everything working, we'll start learning about each xChips module and how to use it.
