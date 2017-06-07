@@ -1,4 +1,4 @@
-# Intro Lessons - Part 3: Your First Program: Output!
+#Your First Program: Output!
 
 One of the most important things a program can do is tell you something. It can be an answer to a math problem, a measurement, a search result, or anything, really. On a computer, output is usually displaying something on a screen like text or graphics.
 
@@ -21,15 +21,14 @@ The Serial Monitor display will pop up.
   * Autoscroll on.
 
 These are the default values, and they tell the Serial Monitor how to interpret the data coming over USB from the Arduino. We will cover some of this in
-
 [Deeper Understanding](#deeper-understanding), but for now just know that the defaults are good.
 
-The large empty white area is the Input area, and is empty because the board isn't sending any data. Let's fix that!
+The large empty white area is the input area, and it is empty because the board isn't sending any data. Let's fix that!
 
 ## Write Your First Code!
 
-1. Add the following line of code to the `void setup()` function between the `{ }`: `Serial.begin(9600);`
-2. Add the following line of code to the `void loop()` function between the `{ }`: `Serial.print("Hello World!");`
+1. Add the following line of code to the `void setup()` function between the `{ }` : `Serial.begin(9600);`
+2. Add the following line of code to the `void loop()` function between the `{ }` : `Serial.print("Hello World!");`
 
 > NOTE: Remember the syntax rules from lesson 1.
 
@@ -54,8 +53,8 @@ Serial.print("Hello World");
   -  This command is in `void setup()` because we only need to do this step once.
 
 * `Serial.print("Hello World");`
-  - `Serial.print` is the command, we are going to 'print' information onto the Serial Monitor
-  - The syntax of the command `(" ")` tells the program what to print. What ever is in the `(" ")` will be printed.
+  - `Serial.print` is the command that says we are going to 'print' information onto the Serial Monitor.
+  - The syntax of the command `(" ")` tells the program what to print. Whatever is in the `(" ")` will be printed.
 
 
   > Helpful Hint: You can think of this like reading a sentence where someone is speaking:
@@ -64,7 +63,7 @@ Serial.print("Hello World");
   >
   > You know what Emily said because it is in quotation marks.
 
-------
+----
 
  Now it's time to get your program onto the Arduino:
 
@@ -90,21 +89,21 @@ Error messages mean the computer doesn't know how to interpret what you wrote an
 
 In the example above, I forgot to close the `"` marks in my `Serial.print()` statement. The Arduino IDE will try to highlight the problem line for you in red. Sometimes errors can be tricky to find, and the messages can be a lot more cryptic.
 
-> TRY IT: Try making intentional typos and seeing what the error messages look like and then fixing them.
+> TRY IT: Try making intentional typos and seeing what the error messages look like, then fix them.
 
-4. Upload the program, once it verifies without error by clicking the ➜ button.
+4. Upload the program once it verifies without error by clicking the ➜ button.
 
 When the upload completes, the Arduino will reboot and start running your program - let's check out what the Arduino is saying!
 
 # Running Our First Program
 
-REVIEW: Since `Serial.print("Hello World")` command is in `void loop()`, what do you expect to see?
+>REVIEW: Since `Serial.print("Hello World")` command is in `void loop()`, what do you expect to see?
 
 How do your expectations compare to what was actually printed?
 
 ## Modifying Our First Program
 
-Our first code was pretty cool, but lets see if we can modify it to make it better.
+Our first code was pretty cool, but maybe we want to clean up the output. Let's see if we can modify it to make it better.
 
 1. Add `Serial.println();` after `Serial.print("Hello World");`
 
@@ -160,7 +159,7 @@ void loop() {
 
 What is different from your first code? What do you think `delay(1000);` does?
 
-Answer: `delay()` Is a command that makes your Arduino pause. The number inside the parentheses is the number of milli-seconds it will wait.
+Answer: `delay()` Is a command that makes your Arduino pause. The number inside the parentheses is the number of milli-seconds it will wait, so `delay(1000)` will pause the Arduino for one second.
 
 > TRY IT: Try modifying the `delay(1000)` number to a bigger or smaller value.
 
