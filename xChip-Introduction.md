@@ -1,4 +1,4 @@
-## What are xChips
+## xChip Introduction
 XinaBox, pronounced “X in a box” is a system of square interconnecting programmable electronic components.
 
 There are different modules that can perform tasks such as measure temperature, display data and connect to WiFi. The xSystem is programmed with the Arduino IDE, which will be explained further in [xChip Setup](xchip-setup.md).
