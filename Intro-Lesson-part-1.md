@@ -3,7 +3,7 @@
 
 By the end of this lesson, we should be able to write a basic Arduino program, send it to the Arduino, and run it. This lesson will cover the following topics:
 
-1. Get the Arduino IDE installed, set up and talking to the board (half the battle!)
+1. Get the Arduino IDE installed, set up and talking to the board (half the battle!).
 2. Get the IDE to send a program to the board.
 3. Understanding the basic program structure.
 4. Our first program! Output-- Writing text to the serial console.
@@ -73,14 +73,12 @@ It's programming time. Open a new window up with a new blank program, shown belo
 
   ![Arduino IDE with a new program in the editor window](new-program-window.png)
 
-1. Upload this program to the Arduino by clicking the upload button.
+1. Upload this program to the Arduino by clicking the upload button. The IDE will:
 
-  The IDE will:
-
-  1. Verify and compile the program.
-  2. Put the board into programming mode.
-  3. Send the new program.
-  4. Reboot the Arduino after the program is uploaded.
+  * Verify and compile the program.
+  * Put the board into programming mode.
+  * Send the new program.
+  * Reboot the Arduino after the program is uploaded.
      ​
 
   Hopefully you didn't have any issues, but if you did, the most common problems are:

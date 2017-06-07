@@ -1,4 +1,4 @@
-# Intro Lessons - Part 2: Your First Program!
+
 
 Now that you have the Arduino IDE up and running, we will make our first program and upload it to the Arduino.
 
