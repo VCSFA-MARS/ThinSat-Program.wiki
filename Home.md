@@ -10,7 +10,7 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 [Introduction: Arduino](intro-Lesson-Ardu-what-o)
 
-[Lesson 1: Installing Arduino Software](intro-lesson-part-1)
+[Lesson 1: Installing Arduino Software](lesson-1)
 
 [Lesson 2: Understanding Basic Program Elements and Structure](intro-lesson-part-2)
 
