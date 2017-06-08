@@ -39,9 +39,7 @@ Click OK to add the URL and click OK to accept the changes to your Arduino IDE's
 
 Now that the Arduino IDE knows where to look for the xChip drivers, it's time to add them.
 
-Click on ```Tools > Board: "Arduino/Genuino Uno```
-
-Your system might have different text in the quotation marks, depending on what Arduino you were using last.
+Click on ```Tools > Board```
 
 ![](xinabox-images/arduino-tools-board.png)
 

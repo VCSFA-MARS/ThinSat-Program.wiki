@@ -39,20 +39,52 @@ Plug it into your USB port, and this will power your circuit, the LEDs should fl
 
 Copy this code into the Arduino IDE.
 
+```
+///////////////////////////////////////////////
+//This program prints "Hello World" on xChip OD01
+//////////////////////////////////////////////
+
+#include "xCore.h"  //This library makes the processor usable
+#include "xOD01.h"  //This library makes the OLED screen usable
+
+void setup() {  
+// These first commands prepare the xSystem, by starting the chips
+// This section will run only once
+
+Wire.begin(2,14); // Starts the communication with the xSystem
+OLED.begin();     // Turn on the OLED Display OD01
+}
+
+void loop() {
+// This is where the body of the program is.
+// This section will repeat indefinitely
+
+OD01.set1X();   // set display text to normal size
+
+OD01.print("Hello World") ; // Display text on the OLED Screen
+
+delay(2000);   // two second delay before executing the next command
+
+OD01.clear();  // Sends a command to the OD01 to clear the display
+
+//The program will now repeat from the top of void loop()
+}
+```
+
+Next you will verify the code by pressing the blue arrow in the upper left corner of the Arduino IDE.
+
+TROUBLESHOOTING
+
+UPLOAD
+
+Great! If everything worked out you should see this and every 2 seconds the worlds should flicker:
+![PICTURE](no-link)
+
+# Modifying Your Code
+
+Let's see what else we can do with our program.
 
 
-
-
-
-Now open an example file from one of the libraries we just installed. Let's test the Display module by going to `File > Examples > xOD01 > OD01_HelloWorld`
-
-A program will load in your Arduino IDE. Click the upload button. If everything worked, you'll see something like this:
-
-![](xinabox-images/xchip-hello-world-upload.png)
-
-
-
-Notice the upload progress. Once it's done, your x-chips should reboot and display the following:
 
 ![](xinabox-images/first-xchip-running.jpg)
 
