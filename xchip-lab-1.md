@@ -39,7 +39,7 @@ Plug it into your USB port, and this will power your circuit, the LEDs should fl
 
 Copy this code into the Arduino IDE.
 
-```
+```Arduino
 ///////////////////////////////////////////////
 //This program prints "Hello World" on xChip OD01
 //////////////////////////////////////////////
