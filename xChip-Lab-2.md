@@ -6,3 +6,5 @@ To perform this lab you will need:
 3. OD01 xChip- OLED display module
 4. SL01 xChip- Visible light and UVA/UVB sensor
 5. 3 connector pieces
+
+![SL01 xChip](SW01.png)
