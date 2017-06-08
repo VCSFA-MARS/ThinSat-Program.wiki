@@ -33,3 +33,7 @@ By following these lessons, you will gain a foundation in Arduino programming.
 [Introduction](xchip-introduction)
 
 [Set Up and Install Arduino IDE for xChips](xchip-setup)
+
+[Install xChip Libraries](installing-xchip-libraries)
+
+[Lab 1: Hello World!](xchip-lab-1)
