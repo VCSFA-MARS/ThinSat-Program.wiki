@@ -15,6 +15,6 @@
 
 * [Introduction](xchip-introduction)
 * The xChips
-* [Setup and Install](xchip-setup)
-* [Libraries](Installing-xchip-libraries)
+* [Setup and Install Arduino IDE](xchip-setup)
+* [Installing Libraries](Installing-xchip-libraries)
 * [Lab 1: Hello World!](xchip-lab-1)
