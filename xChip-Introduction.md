@@ -1,7 +1,9 @@
-## What are xChips?
-XinaBox, pronounced “X in a box”, is a product line of square interconnecting programmable electronic components called xChips. Designed by MEDO Space, it was selected because of its simple simplistic "plug and play" design that makes assembly easy for students.  
+# What are xChips?
+XinaBox, pronounced “X in a box”, is a product line of square interconnecting programmable electronic components called xChips. Designed by MEDO Space, it was selected because of its simple "plug and play" design that makes assembly easy for students.  
 
-Each xChip performs a different task, such as measuring temperature, displaying data, and connecting to WiFi. The "xSystem," a term we will use to describe a functional connection of xChips, is programmed with the Arduino IDE, which will be explained further in [xChip Setup](xchip-setup.md).
+Each xChip performs a different task, such as measuring temperature, displaying data, or connecting to WiFi. The "xSystem," a term we will use to describe a functional connection of xChips, is programmed with the Arduino IDE, which will be explained further in [xChip Setup](xchip-setup.md).
+
+# How to Plug and Play with Them!
 
 The boards connect by lining up the edge slots and then using the connector piece to secure the physical and electrical connection.
 *The pieces need to be face up and aligned to connect. You will know that a piece is face up when the xChip name is visible.* See the pictures below for alignment reference.
