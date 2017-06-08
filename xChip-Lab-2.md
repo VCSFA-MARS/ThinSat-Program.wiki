@@ -7,4 +7,4 @@ To perform this lab you will need:
 4. SL01 xChip- Visible light and UVA/UVB sensor
 5. 3 connector pieces
 
-![SL01 xChip](SW01.png)
+![SL01 xChip](C:\Users\Intern\Documents\Arduino-Lessons.wiki\xinabox-images\SL01.png)
