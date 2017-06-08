@@ -1,7 +1,16 @@
+# Lab 1: Hello World!
 
-Let's test your library installation. First we need to put together some x-chips.
+To perform this lab you will need:
+1. IP01 xChip- USB module
+2. CW01 xChip- WiFi module and processor
+3. OD01 xChip- OLED display module
+4. 2 connector pieces
 
-Take the USB module, the WiFi module, and the Display module and click them together using the connectors. It should look something like this:
+***
+
+Let's put together our firs xSystem!
+
+Take IP01 (the USB module), CW01 (the processor module), and the Display module and click them together using the connectors. It should look something like this:
 
 ![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
 
