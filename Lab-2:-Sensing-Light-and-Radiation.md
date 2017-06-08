@@ -1,1 +1,0 @@
-#Lab 2: Sensing Light and Radiation
