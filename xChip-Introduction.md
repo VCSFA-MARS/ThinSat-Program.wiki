@@ -1,4 +1,4 @@
-## What are xChips?
+# What are xChips?
 XinaBox, pronounced “X in a box”, is a product line of square interconnecting programmable electronic components called xChips. Designed by MEDO Space, it was selected because of its simple "plug and play" design that makes assembly easy for students.  
 
 Each xChip performs a different task, such as measuring temperature, displaying data, or connecting to WiFi. The "xSystem," a term we will use to describe a functional connection of xChips, is programmed with the Arduino IDE, which will be explained further in [xChip Setup](xchip-setup.md).
