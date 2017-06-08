@@ -8,13 +8,41 @@ To perform this lab you will need:
 
 ***
 
-Let's put together our firs xSystem!
+## Assembly
+Let's put together our first xSystem!
 
-Take IP01 (the USB module), CW01 (the processor module), and the Display module and click them together using the connectors. It should look something like this:
+Take IP01 (the USB module), CW01 (the processor module), and OD01 (the display module) and click them together using the connectors. It should look something like this:
 
 ![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
 
-Plug it into your USB port. Make sure to select the correct port from `Tools > Port`
+Plug it into your USB port, and this will power your circuit, the LEDs should flash momentarily while it boots up. The processor is preinstalled with a Hello World program, so the display module should be display `Hello World` as well!
+
+## Configuring the Arduino IDE
+1. Open Arduino IDE.
+
+2. Select the port the xChip is connected to by clicking the `Tools` menu and selecting `Port`.
+  This will bring up a list of available connections.
+    * Windows users are looking for something like `COM4`
+    * Mac users should have something like `/dev/cu.usbmodem1411411`
+
+  Click the port, and now your Arduino IDE knows which USB port to look for your xSystem. That's a great start. Now we need to tell it what kind of board it's going to see.
+
+  > NOTE: If you plug your Arduino into a different USB Port, the IDE may not know where your xSystem is anymore and you will have to redo this step.
+
+
+3. Select the board we are working with by clicking: `Tools` then `Board`
+
+  This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Generic ESP8266`. Do not change any default settings.
+
+
+## Our First Code
+
+Copy this code into the Arduino IDE.
+
+
+
+
+
 
 Now open an example file from one of the libraries we just installed. Let's test the Display module by going to `File > Examples > xOD01 > OD01_HelloWorld`
 
