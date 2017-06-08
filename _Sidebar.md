@@ -17,3 +17,4 @@
 * The xChips
 * [Setup and Install](xchip-setup)
 * [Libraries](Installing-xchip-libraries)
+* [Lab 1: Hello World!](xchip-lab-1)
