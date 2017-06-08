@@ -8,25 +8,25 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 ## Arduino Contents:
 
-[Introduction: Arduino](intro-Lesson-Ardu-what-o)
+[Introduction: Arduino](introduction)
 
 [Lesson 1: Installing Arduino Software](lesson-1)
 
-[Lesson 2: Understanding Basic Program Elements and Structure](intro-lesson-part-2)
+[Lesson 2: Understanding Basic Program Elements and Structure](lesson-2)
 
-[Lesson 3: Your First Program - Hello, World!](intro-lesson-part-3)
+[Lesson 3: Your First Program - Hello, World!](lesson-3)
 
-[Lesson 4: Working with the Serial Monitor Window](intro-lesson-part-4)
+[Lesson 4: Working with the Serial Monitor Window](lesson-4)
 
-[Lesson 5: Sending messages to Arduino with the Serial Monitor window](intro-lesson-part-5)
+[Lesson 5: Sending messages to Arduino with the Serial Monitor window](lesson-5)
 
-[Lesson 6: How to do math and writing a simple calculator](intro-lesson-part-6)
+[Lesson 6: How to do math and writing a simple calculator](lesson-6)
 
-[Lesson 7: Introduction to Data Types](intro-lesson-part-7)
+[Lesson 7: Introduction to Data Types](lesson-7)
 
-[Lesson 8: String Theory and Variables](intro-lesson-part-8)
+[Lesson 8: String Theory and Variables](lesson-8)
 
-[Lesson 9: Writing a Simple Calculator](intro-lesson-part-9)
+[Lesson 9: Writing a Simple Calculator](lesson-9)
 
 
 ## xChips Contents:
