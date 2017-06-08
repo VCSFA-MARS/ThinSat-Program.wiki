@@ -35,9 +35,6 @@ Let's get the Arduino IDE up and running.
 
 <<<<<<< Updated upstream:Lesson-1.md
 ## A Quick Tour
-=======
-## The Nickel Tour
->>>>>>> Stashed changes:Intro-Lesson-part-1.md
 
 The main features we will be using have toolbar buttons on the IDE.
 
@@ -71,15 +68,9 @@ Awesome! We're making good progress. A lot of the problems you are likely to hav
 
 Let's get to some of that fun stuff now.
 
-<<<<<<< Updated upstream:Lesson-1.md
 ## Sending a Program to Your Arduino
 
 Open a new window up with a new blank program, shown below.
-=======
-## Sending a program to your Arduino
-
-It's programming time. Open a new window up with a new blank program, shown below.
->>>>>>> Stashed changes:Intro-Lesson-part-1.md
 
   ![Arduino IDE with a new program in the editor window](new-program-window.png)
 
@@ -99,20 +90,11 @@ It's programming time. Open a new window up with a new blank program, shown belo
     * This is unlikely for us this time, since we're using standard Arduino chips. When we start using the xChips, we may run into this.
     * Some Windows machines might need to be updated - use device manager and update. There are drivers in the Arduino/drivers directory (.inf).
 
-
 2. Celebrate!  
 
   There are tons of great programming resources online, and now we have the tools to connect to our Arduinos, send our programs and do some testing.
 
-<<<<<<< Updated upstream:Lesson-1.md
   Let's go over how a program works in the [next section](lesson-2).
-
-  ​
-
-=======
-  Let's go over how a program works in the [next section](intro-lesson-part-2).
-
-  ​
 
 ## Lesson Goals:
 
@@ -213,7 +195,7 @@ It's programming time. Open a new window up with a new blank program, shown belo
 
   There are tons of great programming resources online, and now we have the tools to connect to our Arduinos, send our programs and do some testing.
 
-  Let's go over how a program works in the [next section](intro-lesson-part-2).
->>>>>>> Stashed changes:Intro-Lesson-part-1.md
+  Let's go over how a program works in the [next section](lesson-2).
+
 
   ​

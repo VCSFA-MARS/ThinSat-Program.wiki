@@ -12,6 +12,18 @@ The Arduino IDE is an open-source software for programming various electronic de
 
   If you have already used the Arduino IDE, your window may have different text. Arduino IDE starts up with the last program file open when you launch the program.
 
+# Take a Tour of Arduino IDE
+
+  The main features we will be using have toolbar buttons on the IDE.
+
+  * **Verify** - This button will check our program for errors and make it ready to be uploaded to the Arduino.
+  * **Upload** - This will upload your program to the Arduino. Once the upload is completed, the Arduino will reset and automatically start running your code!
+  * **Serial Monitor** - Allows you to interact with your Arduino from your computer over a USB cable.
+  * **Program Editor Area** - Where you write your code.
+  * **Arduino Message Area** - Error messages and success messages from program verification and uploading are displayed here.
+
+  ![](arduino-ide-layout.png)
+
 ## Setting up Arduino IDE for xChips
 
 XinaBox is not supported "out of the box" by the Arduino IDE. So we will have to install the drivers. Fortunately, it's easy to get up and running.
