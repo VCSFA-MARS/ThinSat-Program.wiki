@@ -1,1 +1,1 @@
-(content)
+Now that we've installed the necessary drivers and libraries for the xChips, we will move into the basics of writing code in the Arduino IDE.
