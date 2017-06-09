@@ -85,24 +85,13 @@ The code will then perform everything between the curly braces in `void loop()`,
 
 
 
-For example, look at this example code called "Blink" that turns an LED light on and off in an Arduino circuit:
+## Interacting with the xChip Over USB
 
+When writing a sketch, we must eventually upload the finished code to our xSystem in order to program it. When we have code to upload, we program the xSystem using our computer's USB port. Our xSystem should always include the [IP01](xchip-IP01-usb-interface) USB interface chip, which is what we plug into our computer's USB port.
 
+When we have a program ready, we will take our xSystem and plug in its IP01 into our USB port. We then have to check two things in our our IDE toolbar:
+1. Under Tools>Board, select "Generic ESP8266 Module". If this option is not listed, go to "Board Manager" instead, search for ESP8266, and install.
+2. Under Tools>Port, make sure the correct port is selected.
 
-```
-// the loop function repeats over and over again forever
-
-void loop() {
-
-  digitalWrite(LED_LIGHT, HIGH);   // turn the LED on (HIGH is the voltage level)
-
-  delay(1000);                       // wait for one second
-
-  digitalWrite(LED_LIGHT, LOW);    // turn the LED off by making the voltage LOW
-
-  delay(1000);                       // wait for one second
-
-}
-```
 
 In our [first xChip lab](xchip-lab-1), we will write our first xSystem program and learn more about xChip libraries, functions, and integration.
