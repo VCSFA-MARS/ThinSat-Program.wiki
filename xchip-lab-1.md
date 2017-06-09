@@ -27,19 +27,17 @@ Plug it into your USB port, and this will power your circuit, the LEDs should fl
 
   Click the port, and now your Arduino IDE knows which USB port to look for your xSystem. That's a great start. Now we need to tell it what kind of board it's going to see.
 
-  > NOTE: If you plug your Arduino into a different USB Port, the IDE may not know where your xSystem is anymore and you will have to redo this step.
-
+  > NOTE: If you plug your Arduino into a different USB Port later, the IDE may not know where your xSystem is anymore and you will have to redo this step.
 
 3. Select the board we are working with by clicking: `Tools` then `Board`
 
   This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Generic ESP8266`. Do not change any default settings.
 
-
 ## Our First Code
 
-Copy this code into the Arduino IDE.
+Copy this code into the Arduino IDE, erasing any code that is already present.
 
-```Arduino
+``` Arduino
 ///////////////////////////////////////////////
 //This program prints "Hello World" on xChip OD01
 //////////////////////////////////////////////
@@ -56,12 +54,13 @@ OLED.begin();     // Turn on the OLED Display OD01
 }
 
 void loop() {
-// This is where the body of the program is.
+// This is where the body of the program is
+// This is the section we will be modifying
 // This section will repeat indefinitely
 
 OD01.set1X();   // set display text to normal size
 
-OD01.print("Hello World") ; // Display text on the OLED Screen
+OD01.println("Hello World") ; // Display text on the OLED Screen
 
 delay(2000);   // two second delay before executing the next command
 
@@ -71,23 +70,158 @@ OD01.clear();  // Sends a command to the OD01 to clear the display
 }
 ```
 
-Next you will verify the code by pressing the blue arrow in the upper left corner of the Arduino IDE.
+Next you will verify the code by pressing the blue arrow in the upper left corner of the Arduino IDE. After all of your errors, if any, are remedied go ahead and upload the code to your xSystem.
 
-TROUBLESHOOTING
+If you need a reminder about coding fundamentals go back to [EMPTY LINK]()
 
-UPLOAD
-
-Great! If everything worked out you should see this and every 2 seconds the worlds should flicker:
+Great! If everything worked out you should see this and every 2 seconds the words should flicker:
 ![PICTURE](no-link)
 
 # Modifying Your Code
 
+> Note: We will only be editing the `void loop()` function for now, so I am only going to display that portion of the code in the tutorial, but the unaltered setup sections still need to be part of your complete code.
+
+### Scrolling Text
+
 Let's see what else we can do with our program.
 
+Comment out `OD01.clear();` by adding `//` to the front of the command, like so: `// OD01.clear();`. The text should change from red to gray.
+
+Your `void loop()` section should look like this now:
+
+``` Arduino
+void loop() {
+// This is where the body of the program is
+// This is the section we will be modifying
+// This section will repeat indefinitely
+
+OD01.set1X();   // set display text to normal size
+
+OD01.println("Hello World") ; // Display text on the OLED Screen
+
+delay(2000);   // two second delay before executing the next command
+
+// OD01.clear();  // Sends a command to the OD01 to clear the display
+
+//The program will now repeat from the top of void loop()
+}
+```
+
+Verify the code and remedy any errors, if any, before uploading to your xSystem.
+
+Now we have `Hello World` scrolling down our display. Wow!
+
+The `OD01.clear();` statement cleared the OD01 screen from all text. When we commented out the statement, the program ignored the command and the screen stopped being cleared each time the `void loop()` section repeated.
+
+### Faster Scrolling
+
+Next we are going to modify the `delay(2000);` line. Change `2000` to `1000`, so that the line reads `delay(1000);`.
+
+Your modified `void loop()` should look like this now:
+
+```Arduino
+void loop() {
+// This is where the body of the program is
+// This is the section we will be modifying
+// This section will repeat indefinitely
+
+OD01.set1X();   // set display text to normal size
+
+OD01.println("Hello World") ; // Display text on the OLED Screen
+
+delay(1000);   // one second delay before executing the next command
+
+// OD01.clear();  // Sends a command to the OD01 to clear the display
+
+//The program will now repeat from the top of void loop()
+}
+```
+
+Verify the code and remedy any errors, if any, before uploading to your xSystem.
+
+The text looks about the same, but now a new line is printed every one second instead of two. The `delay()` command is a timed pause in the code, counted in milliseconds
+
+> TRY IT: Try changing the delay time to larger numbers and smaller numbers to see how it affects the xChip.
+
+### Display Your Name
+
+`OD01.print("Hello World");` is the command that says we are going to 'print' information onto the OLED screen. The syntax of the command `(" ")` tells the program what to print. Whatever is in the `(" ")` will be printed.
+
+  > Helpful Hint: You can think of this like reading a sentence where someone is speaking:
+  >
+  > Emily said "Hello World!".
+  >
+  > You know what Emily said because it is in quotation marks.
+
+Change the text to print your first and last name
+
+Just for example, it says `OD01.println("First Last");` but put your first name and last name there!
+
+Your modified `void loop()` should look like this now:
+
+``` Arduino
+void loop() {
+// This is where the body of the program is
+// This is the section we will be modifying
+// This section will repeat indefinitely
+
+OD01.set1X();   // set display text to normal size
+
+OD01.println("First Last") ; // Display text on the OLED Screen
+
+delay(1000);   // one second delay before executing the next command
+
+// OD01.clear();  // Sends a command to the OD01 to clear the display
+
+//The program will now repeat from the top of void loop()
+}
+```
+
+Verify the code and remedy any errors, if any, before uploading to your xSystem.
 
 
-![](xinabox-images/first-xchip-running.jpg)
 
-You did it!
+> TRY IT: Try changing the text to something else. What happens if you put too many characters in a line?
 
-Now that we have everything working, we'll start learning about each x-chip module and how to use it.
+### Two Lines of Text
+
+Modify the line that says `OD01.println("First Last") ;` to say
+`OD01.println("First");` and then add a line of text below that says `OD01.println("Last");`.
+
+
+Your modified `void loop()` should look like this now:
+
+``` Arduino
+void loop() {
+// This is where the body of the program is
+// This is the section we will be modifying
+// This section will repeat indefinitely
+
+OD01.set1X();   // set display text to normal size
+
+OD01.println("First Last") ; // Display text on the OLED Screen
+
+delay(1000);   // one second delay before executing the next command
+
+// OD01.clear();  // Sends a command to the OD01 to clear the display
+
+//The program will now repeat from the top of void loop()
+}
+```
+
+Verify the code and remedy any errors, if any, before uploading to your xSystem.
+
+
+> TRY IT: Try adding a `delay();` between your lines of text.
+
+## Large Text
+
+# Bring it All Together
+
+Now it's time to play!
+
+Using all of the things you've learned in this lesson, see what interesting things you can get the xChip to print.
+
+Don't worry about making mistakes as you code, you won't break the xChip with bad code and you'll learn a lot!
+
+Things you can try:
