@@ -8,6 +8,10 @@ Each xChip performs a different task, such as measuring temperature, displaying 
 The boards connect by lining up the edge slots and then using the connector piece to secure the physical and electrical connection.
 *The pieces need to be face up and aligned to connect. You will know that a piece is face up when the xChip name is visible (e.g. CW01).* See the pictures below for alignment reference.
 
+*When you are connecting and disconnecting the chips, hold the chips along the sides. Do not pull from components. 
+
+ADD PHOTO
+
 | Configuration | Comments|
 |---------|----------|
 |![Correct alignment](IMG_4023.JPG)| Correct alignment. Slots are aligned and both chips are face up.|
