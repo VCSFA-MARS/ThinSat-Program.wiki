@@ -14,7 +14,7 @@ Cause: Baud rate does not match (expand)
 
 Solution: Fix it
 
-##All Labs
+## All Labs
 something about how the USB switches need to be in the correct position (B and DCE) BEFORE even sticking the USB in the port and uploading
 
 
