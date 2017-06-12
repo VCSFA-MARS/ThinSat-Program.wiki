@@ -15,7 +15,7 @@ Take IP01 (the USB module), CW01 (the processor module), and OD01 (the display m
 
 ![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
 
-Plug it into your USB port, and this will power your circuit, the LEDs should flash momentarily while it boots up. The processor is preinstalled with a Hello World program, so the display module should be display `Hello World` as well!
+Plug it into your USB port, this will power your circuit, the LEDs should flash momentarily while it boots up. The processor is preinstalled with a Hello World program, so the display module should be display `Hello World` as well!
 
 ## Configuring the Arduino IDE
 1. Open Arduino IDE.
@@ -72,10 +72,10 @@ OD01.clear();  // Sends a command to the OD01 to clear the display
 
 Next you will verify the code by pressing the blue arrow in the upper left corner of the Arduino IDE. After all of your errors, if any, are remedied go ahead and upload the code to your xSystem.
 
-If you need a reminder about coding fundamentals go back to [EMPTY LINK]()
+If you need a reminder about coding fundamentals go back to [xChip Programming Basics](xChip-programing-basics.md)
 
 Great! If everything worked out you should see this and every 2 seconds the words should flicker:
-![PICTURE](no-link)
+![Hello World](Tutorial Images\hello-world.png)
 
 # Modifying Your Code
 
@@ -212,16 +212,35 @@ delay(1000);   // one second delay before executing the next command
 Verify the code and remedy any errors, if any, before uploading to your xSystem.
 
 
-> TRY IT: Try adding a `delay();` between your lines of text.
+> TRY IT: Try adding a `delay(1000);` between your lines of text.
 
 ## Large Text
+Our final modification. We are going to change the command `OD01.set1X();` to `OD01.set2X();`. This will set our text to twice as large!
+
+Your modified `void loop()` should look like this now:
+
+``` Arduino
+void loop() {
+// This is where the body of the program is
+// This is the section we will be modifying
+// This section will repeat indefinitely
+
+OD01.set2X();   // set display text to large size
+
+OD01.println("First Last") ; // Display text on the OLED Screen
+
+delay(1000);   // one second delay before executing the next command
+
+// OD01.clear();  // Sends a command to the OD01 to clear the display
+
+//The program will now repeat from the top of void loop()
+}
+```
 
 # Bring it All Together
 
-Now it's time to play!
+Wow, we did a lot of coding!
 
-Using all of the things you've learned in this lesson, see what interesting things you can get the xChip to print.
+Using all of the things you've learned in this lesson, see what interesting things you can get the xChip to print. Go have fun.
 
 Don't worry about making mistakes as you code, you won't break the xChip with bad code and you'll learn a lot!
-
-Things you can try:
