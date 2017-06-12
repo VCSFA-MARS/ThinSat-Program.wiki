@@ -15,7 +15,7 @@ Cause: Baud rate does not match (expand)
 Solution: Fix it
 
 ## All Labs
-something about how the USB switches need to be in the correct position (B and DCE) BEFORE even sticking the USB in the port and uploading
+something about how the USB switches need to be in the correct position (B and DCE) BEFORE even sticking the USB in the port and uploading. Sometimes, after uploading a new program, you need to remove the xSystem then put it back into the port to get it to run the new code
 
 
 ## Lab 2
