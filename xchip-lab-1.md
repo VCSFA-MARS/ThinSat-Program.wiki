@@ -11,7 +11,7 @@ To perform this lab you will need:
 ## Assembly
 Let's put together our first xSystem!
 
-Take IP01 (the USB module), CW01 (the processor module), and OD01 (the display module) and click them together using the connectors. 
+Take IP01 (the USB module), CW01 (the processor module), and OD01 (the display module) and click them together using the connectors.
 
   > **NOTE:** Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." Some versions of the module will have the switches on the back side of the chip. We will learn more about this later.
 
@@ -19,7 +19,7 @@ It should look something like this:
 
 ![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
 
-Plug it into your USB port, this will power your circuit, the LEDs should flash momentarily while it boots up. The processor is preinstalled with a Hello World program, so the display module should be display `Hello World` as well!
+Plug it into your USB port, which will power your circuit. The LEDs should flash momentarily while it boots up. The processor is preinstalled with a "Hello World" program, so the display module should be display `Hello World` as well!
 
 ## Configuring the Arduino IDE
 1. Open Arduino IDE.
@@ -29,11 +29,11 @@ Plug it into your USB port, this will power your circuit, the LEDs should flash 
     * Windows users are looking for something like `COM4`
     * Mac users should have something like `/dev/cu.usbmodem1411411`
 
-  Click the port, and now your Arduino IDE knows which USB port to look for your xSystem. That's a great start. Now we need to tell it what kind of board it's going to see.
+  Click the port so that your Arduino IDE knows at which USB port to look for your xSystem. Now we need to tell it what kind of board it's going to see.
 
   > **NOTE:** If you plug your Arduino into a different USB Port later, the IDE may not know where your xSystem is anymore and you will have to redo this step.
 
-3. Select the board we are working with by clicking: `Tools` then `Board`
+3. Select the board we are working with by clicking `Tools` then `Board`
 
   This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Generic ESP8266`. Do not change any default settings.
 
@@ -74,16 +74,16 @@ OD01.clear();  // Sends a command to the OD01 to clear the display
 }
 ```
 
-Next you will verify the code by pressing the blue arrow in the upper left corner of the Arduino IDE. After all of your errors, if any, are remedied go ahead and upload the code to your xSystem.
+Next you will verify the code by pressing the blue arrow in the upper left corner of the Arduino IDE. After all of your errors (if any) are remedied, go ahead and upload the code to your xSystem.
 
-If you need a reminder about coding fundamentals go back to [xChip Programming Basics](xChip-programing-basics.md)
+If you need a reminder about coding fundamentals, go back to [xChip Programming Basics](xChip-programing-basics.md).
 
 Great! If everything worked out you should see this and every 2 seconds the words should flicker:
-![Hello World](Tutorial Images\hello-world.png)
+![Hello World](tutorial-images/hello-world.png)
 
 # Modifying Your Code
 
-> **Note:** We will only be editing the `void loop()` function for now, so I am only going to display that portion of the code in the tutorial, but the unaltered setup sections still need to be part of your complete code.
+> **Note:** We will only be editing the `void loop()` function for now, so I am only going to display that portion of the code in the tutorial. The unaltered setup sections still need to be part of your complete code.
 
 ### Scrolling Text
 
@@ -111,7 +111,7 @@ delay(2000);   // two second delay before executing the next command
 }
 ```
 
-Verify the code and remedy any errors, if any, before uploading to your xSystem.
+Verify the code and remedy any errors before uploading to your xSystem.
 
 Now we have `Hello World` scrolling down our display. Wow!
 
@@ -143,23 +143,25 @@ delay(1000);   // one second delay before executing the next command
 
 Verify the code and remedy any errors, if any, before uploading to your xSystem.
 
-The text looks about the same, but now a new line is printed every one second instead of two. The `delay()` command is a timed pause in the code, counted in milliseconds
+The text looks about the same, but now a new line is printed every one second instead of two. The `delay()` command is a timed pause in the code, counted in milliseconds.
 
 > **TRY IT:** Try changing the delay time to larger numbers and smaller numbers to see how it affects the xChip.
+
+>***THINK ABOUT IT:*** When do you think it would be advantageous to have a scrolling text output? When you think we would only want line of text at a time?
 
 ### Display Your Name
 
 `OD01.print("Hello World");` is the command that says we are going to 'print' information onto the OLED screen. The syntax of the command `(" ")` tells the program what to print. Whatever is in the `(" ")` will be printed.
 
-  > Helpful Hint: You can think of this like reading a sentence where someone is speaking:
+  > **Hint:** You can think of this like reading a sentence where someone is speaking:
   >
   > Emily said "Hello World!".
   >
   > You know what Emily said because it is in quotation marks.
 
-Change the text to print your first and last name
+Change the text to print your first and last name.
 
-Just for example, it says `OD01.println("First Last");` but put your first name and last name there!
+As an example, it says `OD01.println("First Last");` but put your first name and last name there!
 
 Your modified `void loop()` should look like this now:
 
@@ -181,13 +183,13 @@ delay(1000);   // one second delay before executing the next command
 }
 ```
 
-Verify the code and remedy any errors, if any, before uploading to your xSystem.
+Verify the code and remedy any errors before uploading to your xSystem.
 
 
 
 > **TRY IT:** Try changing the text to something else. What happens if you put too many characters in a line?
 
-### Two Lines of Text
+## Two Lines of Text
 
 Modify the line that says `OD01.println("First Last") ;` to say
 `OD01.println("First");` and then add a line of text below that says `OD01.println("Last");`.
@@ -213,13 +215,13 @@ delay(1000);   // one second delay before executing the next command
 }
 ```
 
-Verify the code and remedy any errors, if any, before uploading to your xSystem.
+Verify the code and remedy any errors before uploading to your xSystem.
 
 
 > **TRY IT:** Try adding a `delay(1000);` between your lines of text.
 
 ## Large Text
-Our final modification. We are going to change the command `OD01.set1X();` to `OD01.set2X();`. This will set our text to twice as large!
+For our final modification, we are going to change the command `OD01.set1X();` to `OD01.set2X();`. This will set our text to be twice as large!
 
 Your modified `void loop()` should look like this now:
 
@@ -241,10 +243,10 @@ delay(1000);   // one second delay before executing the next command
 }
 ```
 
-# Bring it All Together
+# Bringing it All Together
 
 Wow, we did a lot of coding!
 
-Using all of the things you've learned in this lesson, see what interesting things you can get the xChip to print. Go have fun.
+Using all of the things you've learned in this lesson, see what interesting things you can get the xChip to print. Have fun with it.
 
-Don't worry about making mistakes as you code, you won't break the xChip with bad code and you'll learn a lot!
+Don't worry about making mistakes as you code -- you won't break the xChip with bad code and you'll learn a lot!
