@@ -8,3 +8,13 @@ To perform this lab you will need:
 5. 3 connector pieces
 
 ![SL01 xChip](xinabox-images/SL01.png)
+
+Install with switch setting A and DCE
+
+Weird thing: The Program uploads and works in this configuration, but there is still an error message when you upload.
+
+serial monitor baud rate
+
+> The IP01 LED blue light will be on.
+
+Every time you unplug your xSystem, you need to reinstall the program.

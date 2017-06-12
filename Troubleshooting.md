@@ -2,6 +2,20 @@
 
 Problem: error: espcomm_upload_mem failed
 
-Solution 1: Make sure the IP01 (USB Module) switches are in the proper configuration for uploading. The top switch should be on `B` the bottom switch should be on `DCE`.
+Cause: The Arduino IDE cannot upload to the xChip, because the xSystem is in the wrong configuration.
 
-Solution 2: Unplug your xSystem and plug is back in.
+Solution 1: Make sure the IP01 (USB Module) switches are in the proper configuration for uploading. The top switch should be on `B` the bottom switch should be on `DCE`. ReUpload.
+
+Solution 2: Unplug your xSystem and plug it back in. ReUpload.
+
+Problem: Scrolling Jibberish on Serial monitor
+
+Cause: Baud rate does not match (expand)
+
+Solution: Fix it
+
+## Lab 2
+
+Problem: There is gibberish on the Serial Monitor.
+
+Cause: The switch was flipped while the program was running.
