@@ -205,7 +205,8 @@ void loop() {
 
 OD01.set1X();   // set display text to normal size
 
-OD01.println("First Last") ; // Display text on the OLED Screen
+OD01.println("First") ; // Display first line on the OLED Screen
+OD01.println("Last"); //Display second line
 
 delay(1000);   // one second delay before executing the next command
 
