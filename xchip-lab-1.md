@@ -11,7 +11,11 @@ To perform this lab you will need:
 ## Assembly
 Let's put together our first xSystem!
 
-Take IP01 (the USB module), CW01 (the processor module), and OD01 (the display module) and click them together using the connectors. It should look something like this:
+Take IP01 (the USB module), CW01 (the processor module), and OD01 (the display module) and click them together using the connectors. 
+
+  > **NOTE:** Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." Some versions of the module will have the switches on the back side of the chip. We will learn more about this later.
+
+It should look something like this:
 
 ![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
 
@@ -27,7 +31,7 @@ Plug it into your USB port, this will power your circuit, the LEDs should flash 
 
   Click the port, and now your Arduino IDE knows which USB port to look for your xSystem. That's a great start. Now we need to tell it what kind of board it's going to see.
 
-  > NOTE: If you plug your Arduino into a different USB Port later, the IDE may not know where your xSystem is anymore and you will have to redo this step.
+  > **NOTE:** If you plug your Arduino into a different USB Port later, the IDE may not know where your xSystem is anymore and you will have to redo this step.
 
 3. Select the board we are working with by clicking: `Tools` then `Board`
 
@@ -79,7 +83,7 @@ Great! If everything worked out you should see this and every 2 seconds the word
 
 # Modifying Your Code
 
-> Note: We will only be editing the `void loop()` function for now, so I am only going to display that portion of the code in the tutorial, but the unaltered setup sections still need to be part of your complete code.
+> **Note:** We will only be editing the `void loop()` function for now, so I am only going to display that portion of the code in the tutorial, but the unaltered setup sections still need to be part of your complete code.
 
 ### Scrolling Text
 
@@ -141,7 +145,7 @@ Verify the code and remedy any errors, if any, before uploading to your xSystem.
 
 The text looks about the same, but now a new line is printed every one second instead of two. The `delay()` command is a timed pause in the code, counted in milliseconds
 
-> TRY IT: Try changing the delay time to larger numbers and smaller numbers to see how it affects the xChip.
+> **TRY IT:** Try changing the delay time to larger numbers and smaller numbers to see how it affects the xChip.
 
 ### Display Your Name
 
@@ -181,7 +185,7 @@ Verify the code and remedy any errors, if any, before uploading to your xSystem.
 
 
 
-> TRY IT: Try changing the text to something else. What happens if you put too many characters in a line?
+> **TRY IT:** Try changing the text to something else. What happens if you put too many characters in a line?
 
 ### Two Lines of Text
 
@@ -212,7 +216,7 @@ delay(1000);   // one second delay before executing the next command
 Verify the code and remedy any errors, if any, before uploading to your xSystem.
 
 
-> TRY IT: Try adding a `delay(1000);` between your lines of text.
+> **TRY IT:** Try adding a `delay(1000);` between your lines of text.
 
 ## Large Text
 Our final modification. We are going to change the command `OD01.set1X();` to `OD01.set2X();`. This will set our text to twice as large!
