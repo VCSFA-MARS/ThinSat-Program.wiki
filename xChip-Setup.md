@@ -71,4 +71,4 @@ Download the latest [FTDI drivers](https://github.com/xinabox/xIP01/blob/master/
 
 Once installation is complete, your computer should recognize the xChips when you connect by USB.
 
-That's it! Now it's time to install the XinaBox libraries in [part 2](Installing-xchip-libraries).
+That's it! Now it's time to install the [XinaBox libraries](Installing-xchip-libraries).
