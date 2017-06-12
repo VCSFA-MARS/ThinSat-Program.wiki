@@ -19,3 +19,4 @@
 * [Installing Libraries](Installing-xchip-libraries)
 * [xChip Programming Basics](xChip-Programming-Basics)
 * [Lab 1: Hello World!](xchip-lab-1)
+* [Troubleshooting](troubleshooting)
