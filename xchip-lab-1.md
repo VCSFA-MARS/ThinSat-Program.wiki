@@ -11,7 +11,7 @@ To perform this lab you will need:
 ## Assembly
 Let's put together our first xSystem!
 
-Take IP01 (the USB module), CW01 (the processor module), and OD01 (the display module) and click them together using the connectors.
+Take IP01, CW01, and OD01 and click them together using the connectors.
 
   > **NOTE:** Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." Some versions of the module will have the switches on the back side of the chip. We will learn more about this later.
 
@@ -248,6 +248,15 @@ delay(1000);   // one second delay before executing the next command
 
 Wow, we did a lot of coding!
 
-Using all of the things you've learned in this lesson, see what interesting things you can get the xChip to print. Have fun with it.
+Using all of the things you've learned in this lesson, see what interesting things you can get the xChip to print. Have fun with it!
 
-Don't worry about making mistakes as you code -- you won't break the xChip with bad code and you'll learn a lot!
+Don't worry about making mistakes as you code -- you won't break the xChip with bad code and you'll learn a lot! When you're ready to move to [Lab 2](xchip-lab-2), you will learn to add a new xChip to the xSystem, read and display data, and use logic statements in your programs.
+
+# Deeper Understanding
+Have you ever wondered how we produce light on a screen? In the world of electronics, there are many ways of creating light from an electrical circuit, all of which involve the conversion of energy from electrical energy to light energy. Some examples include lasers, light bulbs, and LCDs, but in our case, we utilize an LED (actually an OLED, a specific type of LED--more on that soon enough) to make our OD01 xChip display colors, text, and images for us.
+
+### How a Diode Works
+To understand how an LED works, we must first understand its key component-the diode. A diode is an electronic device that, when connected with a circuit, only allows current to flow in one direction. A diode is typically made from a junction of two different types of semiconductor materials, one whose crystals contain an excess of electrons (n-type material) and one whose crystals contain an excess of holes that electrons can move into (p-type material). This combination of n-type and p-type materials only allows electrons from the n-type side to flow to the holes on the p-type side, so current in the circuit that the diode is connected to can thus only move in one direction.
+
+### How the OLED Screen Works
+ LED stands for "Light-Emitting Diode." An LED is just a diode where the semiconductor material dissipates energy in the form of light rather than heat. When the right amount of current flows through the LED, light is emitted. OLED stands for "Organic Light-Emitting Diode," which is a specific type of LED that is used in our OD01 xChip. The "Organic" term refers to the semiconductor material, which is made from an organic compound. Our OLED screen is made up of many controllable pixels that our xChip uses to display our text. While we can control most of the display parameters of the screen, you may notice that we cannot change the colors. This is not because we don't have the coding ability to do this, but because the hardware itself can't be changed. Most LEDs can only display one color because of the lens it was built with, and our OLED was built with a combination of only blue and yellow LEDs.
