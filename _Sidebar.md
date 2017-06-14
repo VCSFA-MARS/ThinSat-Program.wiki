@@ -20,6 +20,6 @@
 * [xChip Programming Basics](xChip-Programming-Basics)
 * [Lab 1: Hello World!](xchip-lab-1)
 * [Lab 2: Light Sensor](xchip-lab-2)
-* Lab 3: Altitude and Pressure
+* [Lab 3: Altitude and Pressure](xchip-lab-3)
 * Lab 4: UV Rays
 * [Troubleshooting](troubleshooting)
