@@ -37,6 +37,7 @@ Copy and paste the code from below into your Arduino IDE. Verify and upload the 
 ```Arduino
 //////////////////////////////////////////////
 // This code reads LUX and displays the data on the OLED
+// // Uses OD01, CW01, IP01, SL01 xChips
 /////////////////////////////////////////////
 
 #include <xCore.h>  //This library makes the processor usable

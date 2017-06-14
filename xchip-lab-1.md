@@ -43,7 +43,8 @@ Copy this code into the Arduino IDE, erasing any code that is already present.
 
 ``` Arduino
 ///////////////////////////////////////////////
-//This program prints "Hello World" on xChip OD01
+// This program prints "Hello World" on xChip OD01
+// Uses OD01, CW01, IP01 xChips
 //////////////////////////////////////////////
 
 #include "xCore.h"  //This library makes the processor usable
