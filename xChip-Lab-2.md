@@ -18,7 +18,7 @@ Click your pieces together using the connector pieces. The xChips can be plugged
 
 What is lux? Lux is a unit of measurement, like a meter or an inch, and it is a way to determine visible light intensity.
 
-The Sl01 visible light sensor can detect light from 3 lux to 220,000 lux.
+The SL01 visible light sensor can detect light from 3 lux to 220,000 lux.
 
 > Direct sunlight is 120,000 lux!
 
@@ -28,7 +28,7 @@ Can you think of an application where a light sensor would be useful?
 
 Sensors like these are practical for automatic lighting applications, such as street lights that automatically turn on at night and your cell phone's 'auto-brightness' feature.
 
-## Upload your code
+## Upload Your Code
 
 Copy and paste the code from below into your Arduino IDE. Verify and upload the program onto your xSystem.
 
@@ -79,23 +79,53 @@ delay(2000);                    // Two second delay before restarting the loop
 }
 ```
 
-You will see the "Title Screen" display for a few seconds and then the real-time light sensor levels will print to screen repeatedly.
+You will see the "Title Screen" display for a few seconds on the OLED and then the real-time light sensor levels will print to screen repeatedly.
 
 ***
 
 ## Logic Statements
 
-**TRY IT:** Try varying the amount of light that the sensor receives by shadowing it or shining a light on it. How does this affect the display? 
+**TRY IT:** Try varying the amount of light that the sensor receives by shining a light on it or shadowing. How does this affect the value of lux?
 
 Now gently cover the visible light sensor on the SL01 xChip with your finger. This will reduce the amount of light that reaches the sensor to nearly zero.
 
 ![It's Dark!](tutorial-images/its-dark.JPG)
 
+Wow! How did that happen? How did the sensor display `It's dark!`? Through the use of logic statements.
 
+Logic statements are like true-false questions and when the answer is *true* you perform a specific set of instructions. These statements follow a very specific syntax. In a very simplified example you can read them like this:
 
+```Arduino
+if (statement is true) {Perform these steps};
+```
 
+You do this kind of logic all the time. For example you might say *"If it's raining, I'll wear a raincoat"*.
+The question becomes *"Is it raining?"* and if *true*, you will wear a raincoat.
+
+```Arduino
+if (SL01.getLUX() < 150){       // If the lux level is less than 150
+  OD01.println ("It's dark!");  // Then print this information
+  }
+  ```
+
+Using the language of the code, the logic statement is *"If the lux level is less than 150, then print "It's dark!""*. The question is *"Is the lux less than 150?"*, if *true* print *"It's dark!"*.
 
 # Deeper Understanding
 
-The fact sheet for the sensor
-[Link](http://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf)
+### More Basic Logic Statements
+
+You can only ask true-false questions in a very specific fashion. Below we are going to evaluate x in relation to zero.
+
+* `>`, `if (x > 0)`, if x is greater than zero
+* `>=`, `if (x >= 0)`, if x is greater than or equal to zero
+* `<`, `if (x < 0)`, if x is less than zero
+* `<=`, `if (x <= 0)`, if x is less than or equal to zero
+* `==`, `if (x == 0)`, if x is equal to zero
+
+> **TRY IT:** Using the statements above, would the statements be true or false if x was 2? If x was -2? If x was 0?
+
+> **NOTE:** Notice that "If x is equal to zero" is `if (x == 0)` NOT `if (x = 0)`. Using two equal signs represents a logical question (you are asking x what it is). Using a single equal sign represents a definition (you are telling x what it is).
+
+#### Technical Information
+
+[SL01 Sensor Datasheet](http://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf)
