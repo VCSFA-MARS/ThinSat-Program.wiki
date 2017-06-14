@@ -10,13 +10,13 @@ The boards connect by lining up the edge slots and then using the connector piec
 
 *When you are connecting and disconnecting the chips, hold the chips along the sides as shown below. Do not pull from components.*  
 
-![How to Hold](C:\Users\MARS\Documents\Arduino-Lessons.wiki\tutorial-images\edge-hold.JPG)
+![How to Hold](tutorial-images/edge-hold.JPG)
 
 | Configuration | Comments|
 |---------|----------|
-|![Correct alignment](C:\Users\MARS\Documents\Arduino-Lessons.wiki\tutorial-images\correct-alignment.JPG)| Correct alignment. Slots are aligned and both chips are face up.|
-|![Incorrect alignment](C:\Users\MARS\Documents\Arduino-Lessons.wiki\tutorial-images\incorrect-alignment.JPG)| Incorrect: Connector slots are misaligned|
-|![Upside down chip](C:\Users\MARS\Documents\Arduino-Lessons.wiki\tutorial-images\upsidedown-alignment.JPG)|Incorrect: xChip is upside down. Be careful, because the slots are aligned and will connect!|
+|![Correct alignment](tutorial-images/correct-alignment.JPG)| Correct alignment. Slots are aligned and both chips are face up.|
+|![Incorrect alignment](tutorial-images/incorrect-alignment.JPG)| Incorrect: Connector slots are misaligned|
+|![Upside down chip](tutorial-images/upsidedown-alignment.JPG)|Incorrect: xChip is upside down. Be careful, because the slots are aligned and will connect!|
 
 
 The connector pieces can become worn with excessive use, causing poor connections. Be careful when mating chips together and to minimize wear, do not connect and disconnect the chips unless you are performing a lab. The chips themselves should resist normal wear and tear but if a connector becomes worn it will need to be replaced.

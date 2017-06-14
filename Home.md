@@ -38,4 +38,6 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 [Lab 1: Hello World!](xchip-lab-1)
 
+[Lab 2: Light Sensor](xchip-lab-2)
+
 [Troubleshooting](troubleshooting)
