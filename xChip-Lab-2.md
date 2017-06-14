@@ -20,7 +20,7 @@ What is lux? Lux is a unit of measurement, like a meter or an inch, and it is a 
 
 The SL01 visible light sensor can detect light from 3 lux to 220,000 lux.
 
-> Direct sunlight is 120,000 lux!
+> **FUN FACT:** Direct sunlight is 120,000 lux!
 
 Can you think of an application where a light sensor would be useful?
 
@@ -92,7 +92,7 @@ Now gently cover the visible light sensor on the SL01 xChip with your finger. Th
 
 ![It's Dark!](tutorial-images/its-dark.JPG)
 
-Wow! How did that happen? How did the sensor display `It's dark!`? Through the use of logic statements.
+Wow! How did that happen? How did the sensor display `It's dark!`? It did so through the use of logic statements.
 
 Logic statements are like true-false questions and when the answer is *true* you perform a specific set of instructions. These statements follow a very specific syntax. In a very simplified example you can read them like this:
 
@@ -113,7 +113,7 @@ Using the language of the code, the logic statement is *"If the lux level is les
 
 # Deeper Understanding
 
-### More Basic Logic Statements
+### The "If" Logic Statement
 
 You can only ask true-false questions in a very specific fashion. Below we are going to evaluate x in relation to zero.
 
@@ -127,6 +127,8 @@ You can only ask true-false questions in a very specific fashion. Below we are g
 
 > **NOTE:** Notice that "If x is equal to zero" is `if (x == 0)` NOT `if (x = 0)`. Using two equal signs represents a logical question (you are asking x what it is). Using a single equal sign represents a definition (you are telling x what it is).
 
-#### Technical Information
+### Datasheets
+
+When working with electronics, the *datasheet* of the device becomes one of our most useful tools. A datasheet is a document that provides technical specifications and other key details for a product. In the case of our SL01 xChip, a datasheet for its embedded light sensor may tell us the range of lux it can measure, its power requirements, or how it communicates with other devices. Take a look at the link below to familiarize yourself with datasheets. The sensors and components on our other xChips will have their own datasheets that we can view and use as well.
 
 [SL01 Sensor Datasheet](http://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf)
