@@ -12,7 +12,7 @@ To perform this lab you will need:
 
 Click your pieces together using the connector pieces. The xChips can be plugged together in any configuration, and the xSystem will work no matter which chips are attached to each other.
 
-![Lab 2 Setup](C:\Users\MARS\Documents\Arduino-Lessons.wiki\tutorial-images\lab-2-setup.JPG)
+![Lab 2 Setup](tutorial-images\lab-2-setup.JPG)
 
 ## The SL01 xChip: LUX
 
