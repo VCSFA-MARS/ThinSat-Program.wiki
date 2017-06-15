@@ -29,8 +29,8 @@ Let's begin by measuring and displaying pressure. Copy and paste the code from b
 
   > **NOTE:** Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." The xChip will not be able to receive code if it is in any other configuration.
 
-  ```
-  //////////////////////////////////////////////////////////////
+```Arduino
+//////////////////////////////////////////////////////////////
 // This code reads Pressure and displays the data on the OLED
 // Written by J. Singh
 //////////////////////////////////////////////////////////////
@@ -82,7 +82,7 @@ void loop() {
 
   Try making this unit conversion yourself by changing the "Pa" to "hPa" and dividing the pressure variable by 100. The `void loop(){}` in your code should now look something like this:
 
-```
+```Arduino
 void loop() {
   // This is the body of the code. It will repeat indefinitely.
 
@@ -106,7 +106,7 @@ Verify the code and remedy any errors before uploading to your xSystem. The disp
 
 Awesome! We can now read our air pressure, so let's try reading something else--altitude. Go ahead and replace your *entire* code with the following:
 
-```
+```Arduino
 /////////////////////////////////////////////////////
 // This code displays altitude on the OLED screen
 // Written by J. Singh
@@ -184,7 +184,7 @@ You probably noticed that the readings we get from sensor change a little bit ea
 
 Replace all of your code with the following. Verify the code and remedy any errors before uploading to your xSystem.
 
-```
+```Arduino
 /////////////////////////////////////////////////////
 // This code displays altitude and its moving average
 // Written by J. Singh
@@ -258,7 +258,7 @@ What if we want our OLED to display altitude *and* pressure simultaneously? Try 
 
 Replace your entire code with the following. Verify the code and remedy any errors before uploading to your xSystem.
 
-```
+```Arduino
 //////////////////////////////////////////////
 // This code displays Pressure and Altitude
 // Written by J. Singh
