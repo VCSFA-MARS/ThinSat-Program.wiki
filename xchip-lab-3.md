@@ -215,10 +215,13 @@ void setup() {
 void loop() {
   // This is the body of the code. It will repeat indefinitely.
 
+
+
   //create a for loop to take a moving average
   int counter;
 
   for (counter=1; counter>0; counter++){
+  OD01.clear();
   float sum;
   float avg_alt;
 
@@ -308,7 +311,7 @@ void loop() {
 }
 
 ```
-Nice! Our OLED should now be alternating between the current pressure and altitude. Now that we've gotten familiar with the SW01 xChip, let's move on to [Lab 4](xchip-lab-4).
+Nice! Our OLED should now be alternating between the current pressure and altitude. Now that we've gotten familiar with the SW01 xChip and learned some new ways we can use data, let's move on to [Lab 4](xchip-lab-4).
 
 # Deeper Understanding
 
@@ -341,4 +344,4 @@ This loop essentially sets a timer for how long it is going to run.
 
 * "initialized variable" may be something like `int counter = 0`. This means the loop declares a variable that will continuously be evaluated as the "condition."
 * "condition" may be something like `counter<50`. This means the for loop will run as long as this condition is true.
-* "increment" creates a change in the initialized variable after running the loop. Often you will see something like `counter++` which adds 1 to the value of `counter` after each iteration. 
+* "increment" creates a change in the initialized variable after running the loop. Often you will see something like `counter++` which adds 1 to the value of `counter` after each iteration.
