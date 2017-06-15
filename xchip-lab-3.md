@@ -1,4 +1,5 @@
-# Lab 3 -- Altitude and Pressure
+# Lab 3: Altitude and Pressure
+
 To perform this lab you will need:
 1. IP01 xChip- USB module
 2. CW01 xChip- WiFi module and processor
@@ -20,7 +21,7 @@ Our SW01 xChip has many different capabilities, but we will begin by using just 
 
 ![SW01 Chip](xinabox-images/SW01.png)
 
-The SW01 xChip, shown above, makes use of the Bosch BME280 Environmental Sensor (the metal square in the middle of the chip).
+The SW01 xChip, shown above, makes use of the Bosch BME280 Environmental Sensor (the metal square in the middle of the chip). The datasheet can be found [here](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf).
 
 ## Displaying Pressure
 
@@ -77,7 +78,7 @@ void loop() {
 
   In theory, our xSystem should be working and displaying the data correctly on the OLED screen. However, you may notice a problem with the display: the "Pa" following our pressure number is cut off. How can we fix this problem?
 
-  We want to keep the pressure value and the unit on the same line, and we want to keep the space between the number and the unit so that it is easy to read. In this case, a good solution would be to change our units. The goal here is to reduce the amount of room on the screen our pressure value takes up. 1 hPa (hectoPascal) is equal to 100 Pa (Pascal), so converting our value to an hPa value will make it smaller.
+  We want to keep the pressure value and the unit on the same line, and we want to keep the space between the number and the unit so that it is easy to read. In this case, a good solution would be to change our units. The goal here is to reduce the amount of room on the screen our pressure value takes up. Additionally, converting to a larger unit will give us a value that has less change from reading to reading. 1 hPa (hectoPascal) is equal to 100 Pa (Pascal), so converting our value to an hPa value will make it smaller.
 
   Try making this unit conversion yourself by changing the "Pa" to "hPa" and dividing the pressure variable by 100. The `void loop(){}` in your code should now look something like this:
 
@@ -171,7 +172,7 @@ void loop() {
 
 Verify the code and remedy any errors before uploading to your xSystem. We should now have our OLED telling us how many meters above sea level it currently is.
 
-When we were introduced to the SW01 xChip, we were told that it was just a humidity, pressure, and temperature sensor. So how does it know altitude? As it turns out, altitude is related to air pressure--the higher the air pressure, the lower the altitude. The SW01 uses this relation to calculate the altitude using a method in its library. Read the [Deeper Understanding]() section at the end of this lab to learn more!.
+When we were introduced to the SW01 xChip, we were told that it was just a humidity, pressure, and temperature sensor. So how does it know altitude? As it turns out, altitude is related to air pressure--the higher the air pressure, the lower the altitude. The SW01 uses this relation to calculate the altitude using a method in its library. Read the [Deeper Understanding](xhip-lab-3#deeper-understanding) section at the end of this lab to learn more!
 
 To prove that the altitude is just calculated from the pressure sensor, let's try something fun. Blow air onto the SW01 xChip and see what happens on the display!
 
@@ -313,4 +314,31 @@ Nice! Our OLED should now be alternating between the current pressure and altitu
 
 ### How an Altimeter Works
 
-### For Loops and the Moving Average
+An altimeter is any device that can measure height above a reference point (sea level is the common reference for measuring altitude). That means that the SW01 xChip is technically an altimeter. The most common means by which altimeters calculate altitude is pressure measurement, although some actually use GPS, sonar, or radar. For the pressure measurement method, an altimeter is usually calibrated in the following way:
+
+`Altitude = C * T * log(Sea Level Pressure/Current Pressure)`
+
+In this equation, C is a calibration constant, T is absolute temperature, and log is the log base 10 function.
+
+If we want to see exactly how the SW01 gives us our values, we can look into the SW01 library. A library is essentially a set of code that tells our program exactly how to execute shortcut functions such as getAltitude(). We will learn more about libraries in later labs.
+
+```
+float xSW01::getAltitude(void){
+	float atmospheric = pressure / 100.0F;
+	altitude = 44330.0 * (1.0 - pow(atmospheric / 1013.25, 0.1903));
+    return altitude;
+
+```
+The code above is what our SL01 xChip uses to give us meters above sea level.
+
+### For Loops
+
+Another key component of programming in any coding language is the use of conditional loops. Conditional loops are pieces of code that repeat for a certain amount of time based on a condition. These pieces of code are very useful to us when making repetitive calculations or controlling a system. Let's look at the "for" loop, one of the most common conditional loops in programming and the fundamental tool behind our moving average code.
+
+`for(initialized variable; condition; increment){instructions}`
+
+This loop essentially sets a timer for how long it is going to run.
+
+* "initialized variable" may be something like `int counter = 0`. This means the loop declares a variable that will continuously be evaluated as the "condition."
+* "condition" may be something like `counter<50`. This means the for loop will run as long as this condition is true.
+* "increment" creates a change in the initialized variable after running the loop. Often you will see something like `counter++` which adds 1 to the value of `counter` after each iteration. 

@@ -247,9 +247,9 @@ delay(1000);   // one second delay before executing the next command
 
 # Bringing it All Together
 
-Wow, we did a lot of coding!
+We did a lot of coding!
 
-Using all of the things you've learned in this lesson, see what interesting things you can get the xChip to print. Have fun with it!
+Using everything you've learned in this lesson, see what interesting things you can get the xChip to print. Have fun with it!
 
 Don't worry about making mistakes as you code -- you won't break the xChip with bad code and you'll learn a lot! When you're ready to move to [Lab 2](xchip-lab-2), you will learn to add a new xChip to the xSystem, read and display data, and use logic statements in your programs.
 

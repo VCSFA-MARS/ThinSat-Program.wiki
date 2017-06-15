@@ -10,13 +10,15 @@ To perform this lab you will need:
 ***
 ## Assembly
 
-Click your pieces together using the connector pieces. The xChips can be plugged together in any configuration, and the xSystem will work no matter which chips are attached to each other.
+Click your pieces together using the connector pieces. The xChips can be plugged together in any configuration, and the xSystem will work no matter which chips are attached where.
 
 ![Lab 2 Setup](tutorial-images/lab-2-setup.JPG)
 
 ## The SL01 xChip: LUX
 
-What is lux? Lux is a unit of measurement, like a meter or an inch, and it is a way to determine visible light intensity.
+What is lux?
+
+Lux is a unit of measurement, like a meter or an inch, and it is a way to determine visible light intensity.
 
 The SL01 visible light sensor can detect light from 3 lux to 220,000 lux.
 
@@ -27,6 +29,8 @@ Can you think of an application where a light sensor would be useful?
 ![SL01 Chip](xinabox-images/SL01.png)
 
 Sensors like these are practical for automatic lighting applications, such as street lights that automatically turn on at night and your cell phone's 'auto-brightness' feature.
+
+The SL01 xChip uses the TSL4531 visible light sensor to read data and uses additional circuitry to  deliver the information to other xChips. The datasheet for the TSL4531 can be found [here](http://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf).
 
 ## Upload Your Code
 
@@ -82,19 +86,19 @@ delay(2000);                    // Two second delay before restarting the loop
 
 You will see the "Title Screen" display for a few seconds on the OLED and then the real-time light sensor levels will print to screen repeatedly.
 
-***
 
-## Logic Statements
 
-**TRY IT:** Try varying the amount of light that the sensor receives by shining a light on it or shadowing. How does this affect the value of lux?
+## Conditional Statements
+
+>**TRY IT:** Try varying the amount of light that the sensor receives by shining a light on it or shadowing. How does this affect the value of lux?
 
 Now gently cover the visible light sensor on the SL01 xChip with your finger. This will reduce the amount of light that reaches the sensor to nearly zero.
 
 ![It's Dark!](tutorial-images/its-dark.JPG)
 
-Wow! How did that happen? How did the sensor display `It's dark!`? It did so through the use of logic statements.
+Wow! How did that happen? How did the sensor display `It's dark!`? It did so through the use of conditional statements.
 
-Logic statements are like true-false questions and when the answer is *true* you perform a specific set of instructions. These statements follow a very specific syntax. In a very simplified example you can read them like this:
+Conditional statements are like true-false questions and when the answer is *true* you perform a specific set of instructions. These statements follow a very specific syntax. In a very simplified example you can read them like this:
 
 ```Arduino
 if (statement is true) {Perform these steps};
@@ -109,13 +113,26 @@ if (SL01.getLUX() < 150){       // If the lux level is less than 150
   }
   ```
 
-Using the language of the code, the logic statement is *"If the lux level is less than 150, then print "It's dark!""*. The question is *"Is the lux less than 150?"*, if *true* print *"It's dark!"*.
+Using the language of the code, the conditional statement is *"If the lux level is less than 150, then print "It's dark!""*. The question is *"Is the lux less than 150?"*, if *true* print *"It's dark!"*.
+
+Now that we've learned to read data from the light sensor, let's try working with another xChip in [Lab 3](xchip-lab-3).
 
 # Deeper Understanding
 
-### The "If" Logic Statement
+### Conditional Statements in Coding
 
-You can only ask true-false questions in a very specific fashion. Below we are going to evaluate x in relation to zero.
+Conditional statements (also called logic statements) are used extremely often in computer programming. Conditional statements are what allow programs to react in certain ways in response to conditions that the programmer can't control--this gives the device being programmed the ability to make decisions on its own. In the Arduino language, we can use *if,* *if/else,* and *switch* conditional statements to control our programs. We will just focus on *if* and *if/else*, which are the two more common statements.
+
+The *if* statement simply says `if (statement is true) {Perform these steps}` whereas the *if/else* says
+```
+if (statement is true){perform these steps}
+else {perform these steps instead}
+```
+The *if/else* simply gives separate instructions for the program to follow if the *if* statement instructions can't be executed.
+
+Earlier in this lab, we mentioned how whether to execute a conditional statement is like a true-false question. When writing code, you can only ask these true-false questions in a very specific fashion. Below we are going to look at a few examples of proper syntax for writing the condition.
+
+*Evaluating x in relation to zero:*
 
 * `>`, `if (x > 0)`, if x is greater than zero
 * `>=`, `if (x >= 0)`, if x is greater than or equal to zero
@@ -127,8 +144,17 @@ You can only ask true-false questions in a very specific fashion. Below we are g
 
 > **NOTE:** Notice that "If x is equal to zero" is `if (x == 0)` NOT `if (x = 0)`. Using two equal signs represents a logical question (you are asking x what it is). Using a single equal sign represents a definition (you are telling x what it is).
 
+*Evaluating a String:*
+* `if(name=="John")`, if the string variable called "name" holds the word "John"
+
+*Evaluating a Boolean:*
+* `if(myBool==false)`, if the boolean variable called "myBool" is set as false
+
+
+
+
 ### Datasheets
 
 When working with electronics, the *datasheet* of the device becomes one of our most useful tools. A datasheet is a document that provides technical specifications and other key details for a product. In the case of our SL01 xChip, a datasheet for its embedded light sensor may tell us the range of lux it can measure, its power requirements, or how it communicates with other devices. Take a look at the link below to familiarize yourself with datasheets. The sensors and components on our other xChips will have their own datasheets that we can view and use as well.
 
-[SL01 Sensor Datasheet](http://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf)
+[SL01 Lux Sensor Datasheet](http://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf)
