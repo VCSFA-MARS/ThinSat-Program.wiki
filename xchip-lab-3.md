@@ -70,13 +70,15 @@ void loop() {
 
 
 }
-  ```
+```
 
   Just like in Lab 2, you will see the "Title Screen" display for five seconds, and then the real-time pressure reading will print to the OLED screen repeatedly.
 
-  ### Unit Conversion
+### Unit Conversion
 
   In theory, our xSystem should be working and displaying the data correctly on the OLED screen. However, you may notice a problem with the display: the "Pa" following our pressure number is cut off. How can we fix this problem?
+  
+  ![Running the first program. The pressure units run off the right side of the OLED screen!](tutorial-images/lab-3-display-overrun.jpg)
 
   We want to keep the pressure value and the unit on the same line, and we want to keep the space between the number and the unit so that it is easy to read. In this case, a good solution would be to change our units. The goal here is to reduce the amount of room on the screen our pressure value takes up. Additionally, converting to a larger unit will give us a value that has less change from reading to reading. 1 hPa (hectoPascal) is equal to 100 Pa (Pascal), so converting our value to an hPa value will make it smaller.
 
@@ -96,7 +98,7 @@ void loop() {
 
   delay(2000);                    //pause for two seconds before displaying new reading
 }
-  ```
+```
 
 Verify the code and remedy any errors before uploading to your xSystem. The display should now look much better.
 
@@ -325,7 +327,7 @@ In this equation, C is a calibration constant, T is absolute temperature, and lo
 
 If we want to see exactly how the SW01 gives us our values, we can look into the SW01 library. A library is essentially a set of code that tells our program exactly how to execute shortcut functions such as getAltitude(). We will learn more about libraries in later labs.
 
-```
+```Arduino
 float xSW01::getAltitude(void){
 	float atmospheric = pressure / 100.0F;
 	altitude = 44330.0 * (1.0 - pow(atmospheric / 1013.25, 0.1903));
