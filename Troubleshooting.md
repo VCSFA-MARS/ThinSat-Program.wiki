@@ -20,7 +20,8 @@ something about how the USB switches need to be in the correct position (B and D
 
 ## Lab 2
 
-*Problem:* There is gibberish on the Serial Monitor.
+**Problem:** There is gibberish on the Serial Monitor.
 
-*Cause 1:* The switch was flipped while the program was running.
-*Cause 2:* The baud rate of the serial monitor doesn't match the `Serial.begin();` statement.
+**Cause 1:** The switch was flipped while the program was running.
+
+**Cause 2:** The baud rate of the serial monitor doesn't match the `Serial.begin();` statement.
