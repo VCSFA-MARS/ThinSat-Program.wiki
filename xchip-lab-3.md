@@ -116,7 +116,7 @@ Awesome! We can now read our air pressure, so let's try reading something else--
 ```Arduino
 /////////////////////////////////////////////////////
 // This code displays altitude on the OLED screen
-// Written by J. Singh
+// Written by E. Bujold
 /////////////////////////////////////////////////////
 
 #include <xCore.h>    //This library allows us to use the CW01 processor
@@ -132,126 +132,41 @@ void setup() {
 
   OD01.set2X();
   OD01.println("===========");    
-  OD01.println(" Altitude  ");    //print opening message on OLED Screen
+  OD01.println(" Altitude  ");    //Print opening message on OLED Screen
   OD01.println("===========");
 
-  delay(5000);                    //allow SW01 sensor to normalize before starting loop
-
+  delay(5000);                    //Allow SW01 sensor to normalize before starting loop
 }
 
 void loop() {
   // This is the body of the code. It will repeat indefinitely.
 
-  OD01.clear();
+int count = 1; //Declare counting variable, used in 'for loop'
 
+OD01.clear();               //Refresh display
+OD01.set2X();               //Set font size
+OD01.println("Altitude:");  //Print header on LED
 
- //Display Altitude
-  float altitude1 = 0;              //declare altitude variable and initialize as zero
-  float altitude2 = 0;              //declare second altitude variable for tracking change
-  SW01.poll();                      //Tell the SW01 sensor to read and store data
-  altitude1 = (SW01.getAltitude()); //set pressure variable equal to the current altitude reading
-  delay(500);
-  SW01.poll();                      //repeat for second variable
-  altitude2 = (SW01.getAltitude());
-
-  float diff= abs(altitude2 - altitude1);   //track change over short period of time
-
-   if(diff>1){                              //if reading spikes very quickly, someone is probably blowing on the sensor
-    OD01.println("Altitude");
-    OD01.print(altitude2);
-    OD01.println(" m");
-    OD01.println("It's windy!");
+//Display Altitude
+  for (count = 1; count < 6; count++){  
+    //'For Loop', if count is less than 6, run the loop, then add 1 to count
+    OD01.set1X();                     //Set font size
+    SW01.poll();                      //Get sensor reading
+    OD01.print(SW01.getAltitude());   //Display sensor reading
+    OD01.println(" m");               //Print units
+    delay(2000);                      //Pause for two seconds then repeat
   }
-  else{
-    OD01.println("Altitude");
-    OD01.print(altitude2);
-    OD01.println(" m");
-  }
-
-  delay(1000);                    //pause for one second then repeat
 
 }
 ```
 
 Verify the code and remedy any errors before uploading to your xSystem. We should now have our OLED displaying how many meters above sea level it believes it is.
+
 This value is *derived* which means it bases it's value on another. In this case altitude is derived from pressure, and when pressure is increased, altitude will decrease. Read the [Deeper Understanding](xhip-lab-3#deeper-understanding) section at the end of this lab to learn more!
 
-To prove that the altitude is just calculated from the pressure sensor, let's try something fun. Blow air onto the SW01 xChip and see what happens on the display!
+To prove that the altitude is just calculated from the pressure sensor, let's try something fun. Blow air onto the SW01 xChip and see what happens on the display. The altitude changes dramatically when the xSystem didn't move up or down. The increased air pressure from you blowing on the sensor was enough to alter the calculation.
 
-What you see is accomplished using an if/else logic statement that you learned about in [Lab 2](xchip-lab-2).
-
-### Taking a Moving Average
-
-You probably noticed that the readings we get from sensor change a little bit each time they are displayed. This is natural, since the air pressure can quickly change due to many factors, including your own breathing if you are close to the sensor. But if someone asked you, "Hey, what is our altitude right now?" what number would you give them? A moving average can be a helpful way for us to give them a more accurate answer. This means we will take an average altitude value that continually gets more accurate with more data points we collect. Don't worry too much about how exactly this works for now.
-
-Replace all of your code with the following. Verify the code and remedy any errors before uploading to your xSystem.
-
-```Arduino
-/////////////////////////////////////////////////////
-// This code displays altitude and its moving average
-// Written by J. Singh
-/////////////////////////////////////////////////////
-
-#include <xCore.h>                //This library allows us to use the CW01 processor
-#include <xOD01.h>                //This library allows us to use the OD01 screen
-#include <xSW01.h>                //This library allows us to use the weather sensor
-
-void setup() {
-  // This setup code will prepare our xSystem for use. It will only run once.
-
-  Wire.begin(2,14);               //Start I2C communication with the xSystem
-  OLED.begin();                   //Turn on the OLED Screen
-  SW01.begin();                   //Turn on the SW01 sensor
-
-  OD01.set2X();                   //Set big font size
-  OD01.println("===========");    
-  OD01.println("AvgAltitude");    //print opening message on OLED Screen
-  OD01.println("===========");
-
-
-
-  delay(5000);                    //allow SW01 sensor to normalize before starting loop
-  OD01.clear();
-}
-
-void loop() {
-  // This is the body of the code. It will repeat indefinitely.
-
-
-
-  //create a for loop to take a moving average
-  int counter;
-
-  for (counter=1; counter>0; counter++){
-  OD01.clear();
-  float sum;
-  float avg_alt;
-
-
-  float altitude = 0;             //declare altitude variable and initialize as zero
-  SW01.poll();                    //Tell the SW01 sensor to read and store data
-  altitude = (SW01.getAltitude());  //set pressure variable equal to the current altitude reading
-  avg_alt = (altitude + sum)/counter;
-  OD01.print("Count: ");        //display amount of data points taken
-  OD01.println(counter);
-  OD01.print("Alt ");           //display the pressure on the OLED screen
-  OD01.print(altitude);
-  OD01.println(" m");
-  OD01.print("Avg ");           //display the moving average
-  OD01.print(avg_alt);
-  OD01.println(" m");
-  sum = sum + altitude;
-
-  delay(2000);                    //pause for two seconds
-  }
-
-
-}
-```
-
-Now our OLED will tell us how many data points it has collected ("Count"), the current altitude (Alt), and the average value (Avg). You can use the Avg value as the accurate altitude!
-
-For the rest of this lab, we will revert to the original method of displaying only the current altitude.
+Another really cool thing about this code is the use of a "For Loop". A 'for loop' is another kind of logic statement that is used to repeat a set of instructions a certain number of times. This is covered in [Deeper Understanding](xhip-lab-3#deeper-understanding) as well.
 
 ## Combining the Readings
 
@@ -270,7 +185,7 @@ Replace your entire code with the following. Verify the code and remedy any erro
 #include <xSW01.h>                //This library allows us to use the weather sensor
 
 void setup() {
-  // This setup code will prepare our xSystem for use. It will only run once.
+// This setup code will prepare our xSystem for use. It will only run once.
 
   Wire.begin(2,14);               //Start I2C communication with the xSystem
   OLED.begin();                   //Turn on the OLED Screen
@@ -285,49 +200,44 @@ void setup() {
 }
 
 void loop() {
-  // This is the body of the code. It will repeat indefinitely.
+// This is the body of the code. It will repeat indefinitely.
+  OD01.clear();             //Clear display
+  OD01.set2X();             //Set font size
+  OD01.println("Weather");  //Display 'Weather' title
 
-  //Display Pressure
-  OD01.clear();                         //Clear the OLED display
-  float pressure = 0;                   //Declare pressure variable and initialize as zero
-  SW01.poll();                          //Tell the SW01 sensor to read and store data
-  pressure = (SW01.getPressure()/100);  //Set pressure variable equal to the current pressure and convert to hPa
+//Display Pressure
+  OD01.set1X();                        //Set font size
+  SW01.poll();                         //Tell the SW01 sensor to read and store data
   OD01.println("Pressure:");
-  OD01.print(pressure);                 //Display the pressure on the OLED screen
+  OD01.print(SW01.getPressure()/100);  //Display the pressure on the OLED screen
   OD01.println(" hPa");
-  delay(2000);                    //Pause for two seconds before displaying new reading
+  OD01.println();
 
-
- //Display Altitude
-  OD01.clear();                   //Clear the OLED display
-  float altitude = 0;             //declare altitude variable and initialize as zero
-  SW01.poll();                    //Tell the SW01 sensor to read and store data
-  altitude = (SW01.getAltitude());  //set altitude variable equal to the current altitude reading
+//Display Altitude
   OD01.println("Altitude:");
-  OD01.print(altitude);           //display the altitude on the OLED screen
-  OD01.println(" m");
-  OD01.println("Above Sea");
-  delay(2000);                    //pause for two seconds
+  OD01.print(SW01.getAltitude()); //Display the altitude on the OLED screen
+  OD01.println(" m above the sea");
+
+  delay(5000);                    //Pause for five seconds
 
 }
 
 ```
-Nice! Our OLED should now be alternating between the current pressure and altitude. Now that we've gotten familiar with the SW01 xChip and learned some new ways we can use data, let's move on to [Lab 4](xchip-lab-4).
+Nice! Our OLED should now be simultaneously displaying pressure and altitude.
 
 # Deeper Understanding
 
-### For Loops
+## For Loops
 
 Another key component of programming in any coding language is the use of conditional loops. Conditional loops are pieces of code that repeat for a certain amount of time based on a condition. These pieces of code are very useful to us when making repetitive calculations or controlling a system. Let's look at the "for" loop, one of the most common conditional loops in programming and the fundamental tool behind our moving average code.
 
-`for(initialized variable; condition; increment){instructions}`
+In our second program for altitude, we used this 'for loop':
 
-This loop essentially sets a timer for how long it is going to run.
-
-* "initialized variable" may be something like `int counter = 0`. This means the loop declares a variable that will continuously be evaluated as the "condition."
-* "condition" may be something like `counter<50`. This means the for loop will run as long as this condition is true.
-* "increment" creates a change in the initialized variable after running the loop. Often you will see something like `counter++` which adds 1 to the value of `counter` after each iteration.
-
+`for (count = 1; count < 6; count++ ) {Do these instructions}`
+1. The program uses a variable that we call a counter, it is a very important piece in the 'for loop' structure. You can set an initial value here as well, `count = 1`. This is only done once.
+2. The counter is compared to a True/False logic statement, such as `count < 6`, if the statement is true, then the loop will be performed.
+3. At the end of the loop, we will add 1 to the counter using a shorthand code `count++`. After 1 is added to the counter, the loop will reevaluate `count` against the logic statement in step 2.
+4. Steps 2 and 3 are repeated until the logic statement is false. When that happens the code will 'break from the loop' and perform the next step outside the 'for loop'
 
 
 ### How an Altimeter Works
@@ -350,6 +260,6 @@ float xSW01::getAltitude(void){
 The code above is what our SL01 xChip uses to give us meters above sea level.
 
 
-### Technical information
+### Technical Information
 
 The SW01 xChip makes use of the Bosch BME280 Environmental Sensor (the metal square in the middle of the chip). The datasheet can be found [here](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf).
