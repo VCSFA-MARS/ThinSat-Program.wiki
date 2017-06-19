@@ -40,4 +40,8 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 [Lab 2: Light Sensor](xchip-lab-2)
 
+[Lab 3: Altitude and Pressure](xchip-lab-3)
+
+[Lab 4: Serial Monitor](xchip-lab-4)
+
 [Troubleshooting](troubleshooting)
