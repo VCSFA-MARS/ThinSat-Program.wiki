@@ -5,15 +5,14 @@ To perform this lab you will need:
 2. CW01 xChip- WiFi module and processor
 3. OD01 xChip- OLED display module
 4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
-5. 3 connector pieces
+5. 3 Connector pieces
 ***
 
-### Assembly
+## Assembly
 
 Click your pieces together using the connector pieces. Again, the xChips can be plugged together in any configuration, and the xSystem will work no matter the configuration. Compared to Lab 2, we will simply be replacing the SL01 with the SW01 xChip.
 
 ![Lab 3 Setup](tutorial-images/lab-3-setup.jpg)
-
 
 ## SW01: The Weather xChip
 
@@ -84,7 +83,7 @@ void loop() {
 
   The goal is to reduce the amount of room on the screen our pressure value takes up. 1 hPa (hectoPascal) is equal to 100 Pa (Pascal), so converting our reading to an hPa value will make it a more compact number, with the same value.
 
-  > This is like converting feet to miles, 1 mile is a smaller number 5280 feet even though they are the same amount of distance.
+  > This is like converting feet to miles, 1 mile is a smaller number than 5280 feet even though they are the same amount of distance.
 
   Try making this unit conversion of "Pa" to "hPa" by dividing the pressure by 100. Don't forget to change your unit display to "hPa". The `void loop(){}` in your code should now look something like this:
 
