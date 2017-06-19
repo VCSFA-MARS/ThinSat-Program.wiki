@@ -27,4 +27,15 @@ After the reboot, the chip runs the new setup()
 
 To keep from disconnecting the xChips, we can leverage this behavior:
 
-With the chip in programming mode (Switch B) open a serial window. This makes the chip think it's in programming mode. Close the serial window to trigger an xChip reboot. 
+With the chip in programming mode (Switch B) open a serial window. This makes the chip think it's in programming mode. Close the serial window to trigger an xChip reboot.
+
+***
+Program in B
+
+switch to A.
+
+OPen serial
+
+Send any message
+
+ 

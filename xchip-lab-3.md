@@ -10,18 +10,20 @@ To perform this lab you will need:
 
 ### Assembly
 
-Click your pieces together using the connector pieces. Again, the xChips can be plugged together in any configuration, and the xSystem will work no matter which chips are attached where. Compared to Lab 2, we will simply be replacing the SL01 with the SW01 xChip.
+Click your pieces together using the connector pieces. Again, the xChips can be plugged together in any configuration, and the xSystem will work no matter the configuration. Compared to Lab 2, we will simply be replacing the SL01 with the SW01 xChip.
 
 ![Lab 3 Setup](tutorial-images/lab-3-setup.jpg)
 
 
-## The SW01 "Weather" xChip
+## SW01: The Weather xChip
 
-Our SW01 xChip has many different capabilities, but we will begin by using just two: pressure measurement and altitude calculation. The SW01 can tell us the air pressure from a range of 300 to 1100 hPa (1 hPa = 100 Pa). Since air pressure is directly related to altitude, our sensor can use its own pressure reading to calculate the current altitude for us. This output will be given in meters above sea level.
+Our SW01 xChip has many different capabilities, it can measure temperature, humidity, altitude and pressure. In the first lab we will take a pressure measurement and altitude calculation. The SW01 can tell us the air pressure from a range of 30000 to 110000 Pascals (Pa).
+
+> 101000 Pa is the air pressure at sea level
+
+Air pressure is directly related to altitude, air pressure decreases as altitude increases, and our sensor can use its own pressure reading to calculate altitude. Altitude is measured in meters above sea level.
 
 ![SW01 Chip](xinabox-images/SW01.png)
-
-The SW01 xChip, shown above, makes use of the Bosch BME280 Environmental Sensor (the metal square in the middle of the chip). The datasheet can be found [here](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf).
 
 ## Displaying Pressure
 
@@ -59,52 +61,55 @@ void loop() {
   // This is the body of the code. It will repeat indefinitely.
 
   OD01.clear();                   //Clear the OLED display
-  float pressure = 0;             //declare pressure variable and initialize as zero
+
   SW01.poll();                    //Tell the SW01 sensor to read and store data
-  pressure = SW01.getPressure();  //set pressure variable equal to the current pressure reading
+
   OD01.println("Pressure:");
-  OD01.print(pressure);           //display the pressure on the OLED screen
+  OD01.print(SW01.getPressure()); //display the pressure on the OLED screen
   OD01.println(" Pa");
 
   delay(2000);                    //pause for two seconds before displaying new reading
-
-
 }
 ```
 
   Just like in Lab 2, you will see the "Title Screen" display for five seconds, and then the real-time pressure reading will print to the OLED screen repeatedly.
 
-### Unit Conversion
+## Unit Conversion
 
-  In theory, our xSystem should be working and displaying the data correctly on the OLED screen. However, you may notice a problem with the display: the "Pa" following our pressure number is cut off. How can we fix this problem?
-  
+  There is a problem with the display: the "Pa" following our pressure number is cut off. How can we fix this problem?
+
   ![Running the first program. The pressure units run off the right side of the OLED screen!](tutorial-images/lab-3-display-overrun.jpg)
 
-  We want to keep the pressure value and the unit on the same line, and we want to keep the space between the number and the unit so that it is easy to read. In this case, a good solution would be to change our units. The goal here is to reduce the amount of room on the screen our pressure value takes up. Additionally, converting to a larger unit will give us a value that has less change from reading to reading. 1 hPa (hectoPascal) is equal to 100 Pa (Pascal), so converting our value to an hPa value will make it smaller.
+  We want to keep the pressure value and the unit on the same line, and we want to keep the space between the number and the unit so that it is easy to read. In this case, a good solution would be to change our units.
 
-  Try making this unit conversion yourself by changing the "Pa" to "hPa" and dividing the pressure variable by 100. The `void loop(){}` in your code should now look something like this:
+  The goal is to reduce the amount of room on the screen our pressure value takes up. 1 hPa (hectoPascal) is equal to 100 Pa (Pascal), so converting our reading to an hPa value will make it a more compact number, with the same value.
+
+  > This is like converting feet to miles, 1 mile is a smaller number 5280 feet even though they are the same amount of distance.
+
+  Try making this unit conversion of "Pa" to "hPa" by dividing the pressure by 100. Don't forget to change your unit display to "hPa". The `void loop(){}` in your code should now look something like this:
 
 ```Arduino
 void loop() {
   // This is the body of the code. It will repeat indefinitely.
 
   OD01.clear();                   //Clear the OLED display
-  float pressure = 0;             //declare pressure variable and initialize as zero
+
   SW01.poll();                    //Tell the SW01 sensor to read and store data
-  pressure = (SW01.getPressure()/100);  //set pressure variable equal to the current pressure reading divided by 100
   OD01.println("Pressure:");
-  OD01.print(pressure);           //display the pressure on the OLED screen
+  OD01.print(SW01.getPressure()/100);  //display the pressure on the OLED screen
   OD01.println(" hPa");
 
   delay(2000);                    //pause for two seconds before displaying new reading
 }
 ```
 
-Verify the code and remedy any errors before uploading to your xSystem. The display should now look much better.
+Verify the code and remedy any errors before uploading to your xSystem. The display should fit on the screen now.
 
 >**FUN FACT:** Standard air pressure at sea level is 1013.25 hPa. How close to that number is your pressure value?
 
-## Adding in Altitude
+Pressure shouldn't vary by much on your xSystem because air pressure is relatively constant.
+
+## Measuring Altitude
 
 Awesome! We can now read our air pressure, so let's try reading something else--altitude. Go ahead and replace your *entire* code with the following:
 
@@ -114,9 +119,9 @@ Awesome! We can now read our air pressure, so let's try reading something else--
 // Written by J. Singh
 /////////////////////////////////////////////////////
 
-#include <xCore.h>                //This library allows us to use the CW01 processor
-#include <xOD01.h>                //This library allows us to use the OD01 screen
-#include <xSW01.h>                //This library allows us to use the weather sensor
+#include <xCore.h>    //This library allows us to use the CW01 processor
+#include <xOD01.h>    //This library allows us to use the OD01 screen
+#include <xSW01.h>    //This library allows us to use the weather sensor
 
 void setup() {
   // This setup code will prepare our xSystem for use. It will only run once.
@@ -130,10 +135,8 @@ void setup() {
   OD01.println(" Altitude  ");    //print opening message on OLED Screen
   OD01.println("===========");
 
-
-
   delay(5000);                    //allow SW01 sensor to normalize before starting loop
-  OD01.clear();
+
 }
 
 void loop() {
@@ -165,16 +168,13 @@ void loop() {
     OD01.println(" m");
   }
 
-
-
   delay(1000);                    //pause for one second then repeat
 
 }
 ```
 
-Verify the code and remedy any errors before uploading to your xSystem. We should now have our OLED telling us how many meters above sea level it currently is.
-
-When we were introduced to the SW01 xChip, we were told that it was just a humidity, pressure, and temperature sensor. So how does it know altitude? As it turns out, altitude is related to air pressure--the higher the air pressure, the lower the altitude. The SW01 uses this relation to calculate the altitude using a method in its library. Read the [Deeper Understanding](xhip-lab-3#deeper-understanding) section at the end of this lab to learn more!
+Verify the code and remedy any errors before uploading to your xSystem. We should now have our OLED displaying how many meters above sea level it believes it is.
+This value is *derived* which means it bases it's value on another. In this case altitude is derived from pressure, and when pressure is increased, altitude will decrease. Read the [Deeper Understanding](xhip-lab-3#deeper-understanding) section at the end of this lab to learn more!
 
 To prove that the altitude is just calculated from the pressure sensor, let's try something fun. Blow air onto the SW01 xChip and see what happens on the display!
 
@@ -255,7 +255,6 @@ For the rest of this lab, we will revert to the original method of displaying on
 
 ## Combining the Readings
 
-
 What if we want our OLED to display altitude *and* pressure simultaneously? Try to think of how you would change your code to do this before moving on.
 
 Replace your entire code with the following. Verify the code and remedy any errors before uploading to your xSystem.
@@ -279,10 +278,10 @@ void setup() {
 
   OD01.set2X();
   OD01.println("===========");    
-  OD01.println("  Weather  ");    //print opening message on OLED Screen
+  OD01.println("  Weather  ");    //Print opening message on OLED Screen
   OD01.println("===========");
 
-  delay(5000);                    //allow SW01 sensor to normalize before starting loop
+  delay(5000);                    //Allow SW01 sensor to normalize before starting loop
 }
 
 void loop() {
@@ -290,13 +289,13 @@ void loop() {
 
   //Display Pressure
   OD01.clear();                         //Clear the OLED display
-  float pressure = 0;                   //declare pressure variable and initialize as zero
+  float pressure = 0;                   //Declare pressure variable and initialize as zero
   SW01.poll();                          //Tell the SW01 sensor to read and store data
-  pressure = (SW01.getPressure()/100);  //set pressure variable equal to the current pressure and convert to hPa
+  pressure = (SW01.getPressure()/100);  //Set pressure variable equal to the current pressure and convert to hPa
   OD01.println("Pressure:");
-  OD01.print(pressure);                 //display the pressure on the OLED screen
+  OD01.print(pressure);                 //Display the pressure on the OLED screen
   OD01.println(" hPa");
-  delay(2000);                    //pause for two seconds before displaying new reading
+  delay(2000);                    //Pause for two seconds before displaying new reading
 
 
  //Display Altitude
@@ -317,6 +316,20 @@ Nice! Our OLED should now be alternating between the current pressure and altitu
 
 # Deeper Understanding
 
+### For Loops
+
+Another key component of programming in any coding language is the use of conditional loops. Conditional loops are pieces of code that repeat for a certain amount of time based on a condition. These pieces of code are very useful to us when making repetitive calculations or controlling a system. Let's look at the "for" loop, one of the most common conditional loops in programming and the fundamental tool behind our moving average code.
+
+`for(initialized variable; condition; increment){instructions}`
+
+This loop essentially sets a timer for how long it is going to run.
+
+* "initialized variable" may be something like `int counter = 0`. This means the loop declares a variable that will continuously be evaluated as the "condition."
+* "condition" may be something like `counter<50`. This means the for loop will run as long as this condition is true.
+* "increment" creates a change in the initialized variable after running the loop. Often you will see something like `counter++` which adds 1 to the value of `counter` after each iteration.
+
+
+
 ### How an Altimeter Works
 
 An altimeter is any device that can measure height above a reference point (sea level is the common reference for measuring altitude). That means that the SW01 xChip is technically an altimeter. The most common means by which altimeters calculate altitude is pressure measurement, although some actually use GPS, sonar, or radar. For the pressure measurement method, an altimeter is usually calibrated in the following way:
@@ -336,14 +349,7 @@ float xSW01::getAltitude(void){
 ```
 The code above is what our SL01 xChip uses to give us meters above sea level.
 
-### For Loops
 
-Another key component of programming in any coding language is the use of conditional loops. Conditional loops are pieces of code that repeat for a certain amount of time based on a condition. These pieces of code are very useful to us when making repetitive calculations or controlling a system. Let's look at the "for" loop, one of the most common conditional loops in programming and the fundamental tool behind our moving average code.
+### Technical information
 
-`for(initialized variable; condition; increment){instructions}`
-
-This loop essentially sets a timer for how long it is going to run.
-
-* "initialized variable" may be something like `int counter = 0`. This means the loop declares a variable that will continuously be evaluated as the "condition."
-* "condition" may be something like `counter<50`. This means the for loop will run as long as this condition is true.
-* "increment" creates a change in the initialized variable after running the loop. Often you will see something like `counter++` which adds 1 to the value of `counter` after each iteration.
+The SW01 xChip makes use of the Bosch BME280 Environmental Sensor (the metal square in the middle of the chip). The datasheet can be found [here](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf).
