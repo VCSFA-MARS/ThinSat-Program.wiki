@@ -1,11 +1,13 @@
 # Lab 4: Serial Monitor
 
 To perform this lab you will need:
+
 1. IP01 xChip- USB module
 2. CW01 xChip- WiFi module and processor
 3. OD01 xChip- OLED display module
 4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
 5. 3 Connector pieces
+
 ***
 
 The goal of this lab is to familiarize you with serial monitor connections and basic troubleshooting for said connection. The serial monitor connection is tricky to establish and easy to break, so care should be taken.
@@ -20,11 +22,11 @@ Click your pieces together using the connector pieces. Again, the xChips can be 
 
 We've mentioned this in pervious labs that in order to upload code to your xSystem you have to have your switches in a specific configuration. This sends information *to* the xSystem *from* the Arduino IDE.
 
-> Upload mode: Switches B and DCE
+> **Upload mode**: Switches B and DCE
 
 Communication mode is new to us, and is used to send information *from* the xSystem *to* the Arduino IDE.
 
-> Communication mode: Switches A and DCE
+> **Communication mode**: Switches A and DCE
 
 ## Establish a Connection
 
@@ -123,14 +125,17 @@ void loop() {
 }
 
 ```
+
 Once the code is uploaded, you will notice a red blinking light on the CW01 xChip and some instructions on the OLED screen. This is a kind of "waiting mode".
 
 Follow these instructions to establish a serial connection:
+
 1. Flick the switch from B to A
 2. Open the Serial Monitor
 3. Type `go` into the serial monitor.
 
 An established connection in this lab will have the following characteristics:
+
 * The OLED displays "Connection Established"
 * The CW01 has a solid blue light
 * The IP01 has a solid blue light
@@ -144,6 +149,7 @@ If at any point the connection is broken (some of the TRY IT exercises will inte
 ##### Communication is Persistent
 While the blue light is on, the xSystem is connected to the serial monitor. You can close the serial monitor screen without disrupting the connection.
 > **TRY IT:**
+> 
 > 1. Establish the connection to your xSystem
 > 2. Open and close the serial monitor.
 
@@ -154,7 +160,8 @@ While the blue light is on, the xSystem is connected to the serial monitor. You 
 Serial connections are unfortunately easy to break. When your xSystem encounters a problem with the connection it will
 
 >**TRY IT:**
-> 1. Establish a connection
+>
+> 1. Establish a connection with the Serial Monitor window open
 > 2. Put your device in 'upload mode' (switch B) without closing the serial monitor.
 >
 > This breaks the connection. The CW01 LED will turn green notifying you of a problem, no more data will be sent to the serial monitor.
@@ -162,38 +169,27 @@ Serial connections are unfortunately easy to break. When your xSystem encounters
 > If you close the serial monitor it will reset the xSystem.
 
 ***
-#### Rebooting the Chips
+##### Rebooting the Chips
 
 Whenever the CW01 light is green, you need to reboot the chip.
 
-1. Put the chip in 'upload mode' (switch B)
-2. Open a serial window, don't type anything.
-3. Close the serial monitor to trigger an xChip reboot. (With this program it will make the CW01 LED blink red.)
+Practice resetting your xSystem a few times. It's an important skill that we will be using throughout this lab and in future labs.
 
-> **TRY IT:** Practice resetting your xSystem a few times. It's an important skill that we will be using throughout this lab and in future labs.
+> **TRY IT:**
+> 
+> 1. Put the chip in 'upload mode' (switch B)
+> 2. Open a serial window, don't type anything.
+> 3. Close the serial monitor to trigger an xChip reboot. (With this program it will make the CW01 LED blink red.)
 
 ***
 ##### Order Matters
 It is important that the serial monitor is opened AFTER the switch is flicked from B to A, If you open the monitor first you will get gibberish on the monitor.
 
 > **TRY IT:**
+> 
 > 1. Reboot the xSystem and wait for the blinking red light. Keep the device in 'upload mode' (switch B).
 > 2. Open the serial monitor.
 > 3. Switch to 'communicate mode' (switch A).
 >
 > You will see gibberish on the screen. The connection was not established properly. Reboot your xSystem.
 
-***
-
-##### Mini Title
-If you switch to 'upload mode' (switch B) when the serial monitor is closed, the xSystem won't notice the connection is broken. It's a risky trick that may not always work, but as long as you switch back to 'communication mode' (switch A) before opening the serial monitor again, there shouldn't be a problem.
->**TRY IT:**
-> 1. Establish a connection
-> 2. Close the serial monitor
-> 2. Switch to 'upload mode' (switch B), wait for a few seconds
-> 3. Switch back to 'communication mode' (switch A)
-> 4. Reopen the serial monitor.
-
-If everything worked correctly, the serial monitor should display data from where it left off.
-
-***
