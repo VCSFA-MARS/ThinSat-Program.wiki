@@ -1,41 +1,192 @@
-serial Monitor
+# Lab 4: Serial Monitor
 
-upload code in B DCE mode
+To perform this lab you will need:
+1. IP01 xChip- USB module
+2. CW01 xChip- WiFi module and processor
+3. OD01 xChip- OLED display module
+4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
+5. 3 Connector pieces
+***
 
-Unplug
+The goal of this lab is to familiarize you with serial monitor connections and basic troubleshooting for said connection.
 
-flick switch to A DCE mode
+### Assembly
 
-plug back in
+Click your pieces together using the connector pieces. Again, the xChips can be plugged together in any configuration, and the xSystem will work no matter the configuration. This is the same setup as lab 3.
 
-open Serial monitor
+![Lab 3 Setup](tutorial-images/lab-3-setup.jpg)
 
-program starts after 10 seconds
+## What is the Serial Monitor?
+
+We've mentioned this in pervious labs that in order to upload code to your xSystem you have to have your switches in a specific configuration. This sends information *to* the xSystem *from* the Arduino IDE.
+
+> Upload mode: Switches B and DCE
+
+Communication mode is new to us, and is used to send information *from* the xSystem *to* the Arduino IDE.
+
+> Communication mode: Switches A and DCE
+
+## Establish a Connection
+
+Verify and upload the following code onto your xSystem.
+
+Notice the LED colors while the code uploads. During upload, IP01 will rapidly flicker blue, and CW01 will be solid green.
+
+```Arduino
+/////////////////////////////////////
+// Establish Serial Monitor Connections
+// Take Temperature Measurements and display on Serial Monitor
+// Uses SW01, CW01, OD01 and IP01 xChips
+// Written by E. Bujold
+/////////////////////////////////////
+
+  #include <xCore.h>     //This library allows us to use the CW01 processor
+  #include <xOD01.h>     //This library allows us to use the OD01 screen
+  #include <xSW01.h>     //This library allows us to use the weather sensor
+
+//Define hardware connections to the LED colors.
+  const int RED = 12;
+  const int GREEN = 13;
+  const int BLUE = 5;
+
+void setup() {
+  Wire.begin(2,14);     //Starts the xChips talking to each other
+  Serial.begin(9600);   //Define serial monitor connection parameters
+  SW01.begin();         //Turn on the weather sensor
+  OLED.begin();         //Turn on the OLED Screen
+
+//Define use of LED, output color
+  pinMode(RED, OUTPUT);
+  pinMode(GREEN, OUTPUT);
+  pinMode(BLUE, OUTPUT);
+
+//Initial state, Turn all LEDs off
+  digitalWrite(RED,   LOW);
+  digitalWrite(GREEN, LOW);
+  digitalWrite(BLUE, LOW);
+
+//These instructions will display on the OLED screen
+//Flick the switch from B to A and then open the Serial Monitor
+  OD01.println("Flick the switch");
+  OD01.println("from B to A");
+  OD01.println();
+  OD01.println("Open the Serial");
+  OD01.println("Monitor and type 'go'");
+
+ while (Serial.available() == 0) {
+ //Blink the red LED until connection is esablished
+    digitalWrite(RED, HIGH);  // Turn on
+    delay(500);               // Stay on for dwell time
+    digitalWrite(RED, LOW);   // Turn off
+    delay(500);               // Stay off for dwell time
+  }             
+
+// Type any message into the Serial Monitor to establish communication
+  Serial.readString();
+  digitalWrite(BLUE, HIGH);    //blue light will turn on after the connection is established
+  Serial.println("Connection Established");
+
+//These new instructions print to the LED screen
+  OD01.clear();                 //Clear LED screen
+  OD01.set2X();                 //Set font size
+  OD01.println("Connection");
+  OD01.println("Established");
+  OD01.set1X();                 //Set font size
+  OD01.println();               //Print a blank line
+  OD01.println("Flick the switch back");
+  OD01.println("to B to upload code");  
+
+//This prints to the serial monitor  
+  Serial.println("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
+  Serial.println("         XinaBox SW01         ");
+  Serial.println("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
+
+delay (1000);   //Dramatic pause
+}
+
+void loop() {
+// Measure Temperture and Humidity, then print results to Serial Monitor
+
+  SW01.poll(); //Read and calculate data from SWO1 sensor
+
+  Serial.print("Humidity: ");
+  Serial.print(SW01.getHumidity());
+  Serial.println("%");
+
+  Serial.print("Temperature: ");
+  Serial.print(SW01.getTemperature_F());
+  Serial.println(" Degrees");
+
+  Serial.println("~~~~~~~~~~~~~~~~~~~~~~~");    //Decorative divider  
+
+  delay(1000);
+}
 
 
+```
+Once the code is uploaded, you will notice a red blinking light on the CW01 xChip and some instructions on the OLED screen. This is a kind of "waiting mode".
+
+Follow these instructions to establish a serial connection:
+1. Flick the switch from B to A
+2. Open the Serial Monitor
+3. Type `go` into the serial monitor.
+
+An established connection in this lab will have the following characteristics:
+* The OLED displays "Connection Established"
+* The CW01 has a solid blue light
+* The IP01 has a solid blue light
+* The serial monitor will display fresh data
+
+If at any point the connection is broken (some of the TRY IT exercises will intentionally break the connection), follow the instructions in Rebooting the Chip.
+
+## Rebooting the Chips
+
+1.  With the chip in 'upload mode' (switch B) open a serial window, don't type anything. The CW01 LED will be green, and the IP01 LED will be blue.
+2.  Close the serial monitor to trigger an xChip reboot. (With this program it will make the CW01 LED blink red.)
+
+> **TRY IT:** Practice resetting your xSystem a few times. It's an important skill that we will be using throughout this lab and in future labs.
+
+## Try It Exercises
+
+##### Order Matters
+It is important that the serial monitor is opened AFTER the switch is flicked from B to A, If you open the monitor first you will get gibberish on the monitor.
+
+> **TRY IT:**
+> 1. Reboot the xSystem and wait for the blinking red light. Keep the device in 'upload mode' (switch B).
+> 2. Open the serial monitor.
+> 3. Switch to 'communicate mode' (switch A).
+>
+> You will see gibberish on the screen. The connection was not established properly. Reboot your xSystem.
 
 ***
-The chip runs whatever program is loaded when it is plugged into the USB slot.
+##### Connections Can Be Broken
 
-Programming opens the serial connection in the background, automatically
-
-The IDE opens a serial connection and sends the program.
-When the program has been received, the serial connection closes and the chip reboots.
-
-After the reboot, the chip runs the new setup()
-
-
-To keep from disconnecting the xChips, we can leverage this behavior:
-
-With the chip in programming mode (Switch B) open a serial window. This makes the chip think it's in programming mode. Close the serial window to trigger an xChip reboot.
+>**TRY IT:**
+> 1. Establish a connection
+> 2. Put your device in 'upload mode' (switch B) without closing the serial monitor.
+>
+> This breaks the connection. The CW01 LED will turn green Notifying you of a problem, no more data will be sent to the serial monitor.
+>
+> If you close the serial monitor it will reset the xSystem.
 
 ***
-Program in B
+##### Communication is Persistent
+While the blue light is on, the xSystem is connected to the serial monitor. You can close the serial monitor screen without disrupting the connection.
+> **TRY IT:**
+> 1. Establish the connection to your xSystem
+> 2. Open and close the serial monitor.
 
-switch to A.
+***
 
-OPen serial
+##### Mini Title
+If you switch to 'upload mode' (switch B) when the serial monitor is closed, the xSystem won't notice the connection is broken. It's a risky trick that may not always work, but as long as you switch back to 'communication mode' (switch A) before opening the serial monitor again, there shouldn't be a problem.
+>**TRY IT:**
+> 1. Establish a connection
+> 2. Close the serial monitor
+> 2. Switch to 'upload mode' (switch B), wait for a few seconds
+> 3. Switch back to 'communication mode' (switch A)
+> 4. Reopen the serial monitor.
 
-Send any message
+If everything worked correctly, the serial monitor should display data from where it left off.
 
- 
+***
