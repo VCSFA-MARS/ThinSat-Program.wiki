@@ -16,7 +16,7 @@ Click your pieces together using the connector pieces. Again, the xChips can be 
 
 ## SW01: The Weather xChip
 
-Our SW01 xChip has many different capabilities, it can measure temperature, humidity, altitude and pressure. In the first lab we will take a pressure measurement and altitude calculation. The SW01 can tell us the air pressure from a range of 30000 to 110000 Pascals (Pa).
+Our SW01 xChip has many different capabilities--it can measure temperature, humidity, altitude and pressure. In the first lab we will take a pressure measurement and altitude calculation. The SW01 can tell us the air pressure from a range of 30000 to 110000 Pascals (Pa).
 
 
 Air pressure is directly related to altitude. Air pressure decreases as altitude increases, and our sensor can use its own pressure reading to calculate altitude. Altitude is measured in meters above sea level.
