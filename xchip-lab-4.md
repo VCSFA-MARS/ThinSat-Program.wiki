@@ -18,11 +18,9 @@ Click your pieces together using the connector pieces. Again, the xChips can be 
 
 ## What is the Serial Monitor?
 
-
-
 To open the serial monitor select the microscope in the upper right corner of the Arduino IDE.
 
-![Serial Monitor](tutorial-images\serial-monitor-button.png)
+![Serial Monitor](tutorial-images/serial-monitor-button.png)
 
 This window is called the Serial Monitor and it is part of the Arduino IDE software. Its job is to allow you to both send messages from your computer to your xSystem (over USB) and also to receive messages from the xSystem.
 
@@ -33,7 +31,6 @@ We've mentioned this in pervious labs that in order to upload code to your xSyst
 > **Upload mode:** Switches B and DCE
 >
 >This sends information ***to*** the xSystem ***from*** the Arduino IDE
-
 
 
 > **Communication mode:** Switches A and DCE
