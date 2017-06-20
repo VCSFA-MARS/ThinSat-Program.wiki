@@ -18,19 +18,34 @@ Click your pieces together using the connector pieces. Again, the xChips can be 
 
 ## What is the Serial Monitor?
 
-We've mentioned this in pervious labs that in order to upload code to your xSystem you have to have your switches in a specific configuration. This sends information *to* the xSystem *from* the Arduino IDE.
 
-> Upload mode: Switches B and DCE
 
-Communication mode is new to us, and is used to send information *from* the xSystem *to* the Arduino IDE.
+To open the serial monitor select the microscope in the upper right corner of the Arduino IDE.
 
-> Communication mode: Switches A and DCE
+![Serial Monitor](tutorial-images\serial-monitor-button.png)
+
+This window is called the Serial Monitor and it is part of the Arduino IDE software. Its job is to allow you to both send messages from your computer to your xSystem (over USB) and also to receive messages from the xSystem.
+
+The xSystem can listen and talk to the Arduino IDE, but not at the same time.
+
+We've mentioned this in pervious labs that in order to upload code to your xSystem you have to have your switches in a specific configuration.
+
+> **Upload mode:** Switches B and DCE
+>
+>This sends information ***to*** the xSystem ***from*** the Arduino IDE
+
+
+
+> **Communication mode:** Switches A and DCE
+>
+>Communication mode is new to us, and is used to send information ***from*** the xSystem ***to*** the Arduino IDE.
+
 
 ## Establish a Connection
 
-Verify and upload the following code onto your xSystem.
-
 Notice the LED colors while the code uploads. During upload, IP01 will rapidly flicker blue, and CW01 will be solid green.
+
+Verify and upload the following code onto your xSystem.
 
 ```Arduino
 /////////////////////////////////////
@@ -154,7 +169,8 @@ While the blue light is on, the xSystem is connected to the serial monitor. You 
 Serial connections are unfortunately easy to break. When your xSystem encounters a problem with the connection it will
 
 >**TRY IT:**
-> 1. Establish a connection
+
+> 1. Establish a connection and open the serial monitor
 > 2. Put your device in 'upload mode' (switch B) without closing the serial monitor.
 >
 > This breaks the connection. The CW01 LED will turn green notifying you of a problem, no more data will be sent to the serial monitor.
@@ -166,11 +182,15 @@ Serial connections are unfortunately easy to break. When your xSystem encounters
 
 Whenever the CW01 light is green, you need to reboot the chip.
 
-1. Put the chip in 'upload mode' (switch B)
-2. Open a serial window, don't type anything.
-3. Close the serial monitor to trigger an xChip reboot. (With this program it will make the CW01 LED blink red.)
+Practice resetting your xSystem a few times. It's an important skill that we will be using throughout this lab and in future labs.
 
-> **TRY IT:** Practice resetting your xSystem a few times. It's an important skill that we will be using throughout this lab and in future labs.
+> **TRY IT:**
+
+> 1. Put the chip in 'upload mode' (switch B)
+> 2. Open a serial window, don't type anything.
+> 3. Close the serial monitor to trigger an xChip reboot. (With this program it will make the CW01 LED blink red.)
+
+
 
 ***
 ##### Order Matters
@@ -189,6 +209,7 @@ It is important that the serial monitor is opened AFTER the switch is flicked fr
 If you switch to 'upload mode' (switch B) when the serial monitor is closed, the xSystem won't notice the connection is broken, because it isn't communicating with the IDE. It's a risky trick that may not always work, but as long as you switch back to 'communication mode' (switch A) before attempting to communicate, there shouldn't be a problem.
 
 >**TRY IT:**
+
 > 1. Establish a connection
 > 2. Close the serial monitor
 > 2. Switch to 'upload mode' (switch B), wait for a few seconds
