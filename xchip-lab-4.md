@@ -10,17 +10,17 @@ To perform this lab you will need:
 
 ***
 
-The goal of this lab is to familiarize you with serial monitor connections and basic troubleshooting for said connection. The serial monitor connection is tricky to establish and easy to break, so care should be taken.
+>**NOTE:** The goal of this lab is to familiarize you with serial monitor connections and basic troubleshooting for said connection. The serial monitor connection is tricky to establish and easy to break, so care should be taken.
 
 ## Assembly
 
-Click your pieces together using the connector pieces. Again, the xChips can be plugged together in any configuration, and the xSystem will work no matter the configuration. This is the same setup as lab 3.
+Click your pieces together using the connector pieces. Again, the xChips can be plugged together in any configuration, and the xSystem will work no matter the configuration. This is the same setup as Lab 3.
 
 ![Lab 3 Setup](tutorial-images/lab-3-setup.jpg)
 
 ## What is the Serial Monitor?
 
-We've mentioned this in pervious labs that in order to upload code to your xSystem you have to have your switches in a specific configuration. This sends information *to* the xSystem *from* the Arduino IDE.
+We've mentioned in previous labs that in order to upload code to your xSystem, you have to have your switches in a specific configuration. This sends information *to* the xSystem *from* the Arduino IDE.
 
 > **Upload mode**: Switches B and DCE
 
