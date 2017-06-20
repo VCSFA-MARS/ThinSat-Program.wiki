@@ -159,6 +159,7 @@ If at any point the connection is broken (some of the TRY IT exercises will inte
 ##### Communication is Persistent
 While the blue light is on, the xSystem is connected to the serial monitor. You can close the serial monitor screen without disrupting the connection.
 > **TRY IT:**
+>
 > 1. Establish the connection to your xSystem
 > 2. Open and close the serial monitor screen.
 
@@ -169,7 +170,7 @@ While the blue light is on, the xSystem is connected to the serial monitor. You 
 Serial connections are unfortunately easy to break. When your xSystem encounters a problem with the connection it will
 
 >**TRY IT:**
-
+>
 > 1. Establish a connection and open the serial monitor
 > 2. Put your device in 'upload mode' (switch B) without closing the serial monitor.
 >
@@ -185,7 +186,7 @@ Whenever the CW01 light is green, you need to reboot the chip.
 Practice resetting your xSystem a few times. It's an important skill that we will be using throughout this lab and in future labs.
 
 > **TRY IT:**
-
+>
 > 1. Put the chip in 'upload mode' (switch B)
 > 2. Open a serial window, don't type anything.
 > 3. Close the serial monitor to trigger an xChip reboot. (With this program it will make the CW01 LED blink red.)
@@ -197,6 +198,7 @@ Practice resetting your xSystem a few times. It's an important skill that we wil
 It is important that the serial monitor is opened AFTER the switch is flicked from B to A, If you open the monitor first you will get gibberish on the monitor.
 
 > **TRY IT:**
+>
 > 1. Reboot the xSystem and wait for the blinking red light. Keep the device in 'upload mode' (switch B).
 > 2. Open the serial monitor.
 > 3. Switch to 'communicate mode' (switch A).
@@ -209,7 +211,7 @@ It is important that the serial monitor is opened AFTER the switch is flicked fr
 If you switch to 'upload mode' (switch B) when the serial monitor is closed, the xSystem won't notice the connection is broken, because it isn't communicating with the IDE. It's a risky trick that may not always work, but as long as you switch back to 'communication mode' (switch A) before attempting to communicate, there shouldn't be a problem.
 
 >**TRY IT:**
-
+>
 > 1. Establish a connection
 > 2. Close the serial monitor
 > 2. Switch to 'upload mode' (switch B), wait for a few seconds
