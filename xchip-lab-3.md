@@ -18,9 +18,8 @@ Click your pieces together using the connector pieces. Again, the xChips can be 
 
 Our SW01 xChip has many different capabilities, it can measure temperature, humidity, altitude and pressure. In the first lab we will take a pressure measurement and altitude calculation. The SW01 can tell us the air pressure from a range of 30000 to 110000 Pascals (Pa).
 
-> 101000 Pa is the air pressure at sea level
 
-Air pressure is directly related to altitude, air pressure decreases as altitude increases, and our sensor can use its own pressure reading to calculate altitude. Altitude is measured in meters above sea level.
+Air pressure is directly related to altitude. Air pressure decreases as altitude increases, and our sensor can use its own pressure reading to calculate altitude. Altitude is measured in meters above sea level.
 
 ![SW01 Chip](xinabox-images/SW01.png)
 
@@ -83,7 +82,7 @@ void loop() {
 
   The goal is to reduce the amount of room on the screen our pressure value takes up. 1 hPa (hectoPascal) is equal to 100 Pa (Pascal), so converting our reading to an hPa value will make it a more compact number, with the same value.
 
-  > This is like converting feet to miles, 1 mile is a smaller number than 5280 feet even though they are the same amount of distance.
+  > This is like converting feet to miles. 1 mile is a smaller number than 5280 feet even though they are the same distance.
 
   Try making this unit conversion of "Pa" to "hPa" by dividing the pressure by 100. Don't forget to change your unit display to "hPa". The `void loop(){}` in your code should now look something like this:
 
@@ -161,11 +160,11 @@ OD01.println("Altitude:");  //Print header on LED
 
 Verify the code and remedy any errors before uploading to your xSystem. We should now have our OLED displaying how many meters above sea level it believes it is.
 
-This value is *derived* which means it bases it's value on another. In this case altitude is derived from pressure, and when pressure is increased, altitude will decrease. Read the [Deeper Understanding](xhip-lab-3#deeper-understanding) section at the end of this lab to learn more!
+This value is *derived* which means it bases its value on that of another. In this case altitude is derived from pressure, and when pressure is increased, altitude will decrease. Read the [Deeper Understanding](xhip-lab-3#deeper-understanding) section at the end of this lab to learn more!
 
-To prove that the altitude is just calculated from the pressure sensor, let's try something fun. Blow air onto the SW01 xChip and see what happens on the display. The altitude changes dramatically when the xSystem didn't move up or down. The increased air pressure from you blowing on the sensor was enough to alter the calculation.
+To prove that the altitude is just calculated from the pressure sensor, let's try something fun. Blow air onto the SW01 xChip and see what happens on the display. The altitude changes dramatically even though the xSystem didn't move up or down. The increased air pressure from you blowing on the sensor was enough to alter the calculation.
 
-Another really cool thing about this code is the use of a "For Loop". A 'for loop' is another kind of logic statement that is used to repeat a set of instructions a certain number of times. This is covered in [Deeper Understanding](xhip-lab-3#deeper-understanding) as well.
+Another cool part of this code is the use of a "for loop". A "for loop" is another kind of logic statement that is used to repeat a set of instructions a certain number of times. In the code, the loop is used to print six new readings to the OLED before pausing and clearing the display. The use of this loop is covered in [Deeper Understanding](xhip-lab-3#deeper-understanding) as well.
 
 ## Combining the Readings
 
