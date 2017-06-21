@@ -40,7 +40,7 @@ To write these sketches, we must follow some rules in the code language, just li
 
  The Arduino IDE has some tools built in that help you catch most mistakes. And once you've made the mistake once or twice, you'll know to prevent the issue and how to fix it.
 
-## Basic Program Elements and Structure:
+## Basic Program Structure:
 
 Let's take a look at what happens when you open a new sketch in the IDE.
 
