@@ -14,13 +14,16 @@
 ## xChips
 
 * [Introduction](xchip-introduction)
-* The xChips
 * [Setup and Install Arduino IDE](xchip-setup)
 * [Installing Libraries](Installing-xchip-libraries)
 * [xChip Programming Basics](xChip-Programming-Basics)
+* [Lab 0: Blink!](xchip-lab-0)
 * [Lab 1: Hello World!](xchip-lab-1)
 * [Lab 2: Light Sensor](xchip-lab-2)
 * [Lab 3: Altitude and Pressure](xchip-lab-3)
 * [Lab 4: Serial Monitor](xchip-lab-4)
-* Lab 5: UV Rays
+* [Lab 5: UV Rays](xchip-lab-5)
+* [Lab 6]()
+* [Lab 7]()
+* [Lab 8]()
 * [Troubleshooting](troubleshooting)
