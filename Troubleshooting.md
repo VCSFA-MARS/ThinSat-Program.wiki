@@ -8,6 +8,8 @@ Solution 1: Make sure the IP01 (USB Module) switches are in the proper configura
 
 Solution 2: Unplug your xSystem and plug it back in. ReUpload.
 
+Solution 3: Make sure the correct port is selected under `tools`.
+
 Problem: Scrolling Jibberish on Serial monitor
 
 Cause: Baud rate does not match (expand)
@@ -25,3 +27,8 @@ something about how the USB switches need to be in the correct position (B and D
 **Cause 1:** The switch was flipped while the program was running.
 
 **Cause 2:** The baud rate of the serial monitor doesn't match the `Serial.begin();` statement.
+
+***
+**Problem:** I established a connection properly and there is no data on the serial monitor.
+
+**Solution:** Check that your baud rate matches. 
