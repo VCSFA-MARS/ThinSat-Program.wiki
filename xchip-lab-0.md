@@ -94,7 +94,7 @@ The fundamental connection between hardware and software here is that the Arduin
 
 ### Variables, Methods, and Functions
 
-Variables, methods, and functions are three important elements of any code. A variable can be thought of as a box where a computer stores information. Variables are of different types and store characters and numbers of different storage sizes. An important part of writing our Arduino sketches is creating variables to store information. For example, we may create an `int` variable to store an analog value that a sensor reads and later display it to a screen.
+Variables, methods, and functions are three important elements of any code. A variable can be thought of as a box where a computer stores information. Variables are of different types and store characters and numbers of different storage sizes. An important part of writing our Arduino sketches is creating variables to store information. For example, we may create an `int` variable to store a value that a sensor reads and later display it to a screen.
 
 Some common Arduino variable types are listed below:
 
@@ -108,11 +108,17 @@ Some common Arduino variable types are listed below:
 Variables are *initialized* before being used so the computer knows the new variable's name and type. They can then be set to a value or operated on. The example below demonstrates some uses of a variable.
 
 ```
-
+float pressure;           //initialize "pressure"
+float altitude=0;         //initialize "altitude"
+pressure = 50.5;          //set value
+altitude = altitude + 5;  //add 5 to previous value, save as new value
 ```
 
 A method is a command that is performed either by itself or on an object. The Arduino IDE has many built-in methods and also contains many libraries for different pieces of hardware, each of which contain methods that the programmer can use. Methods will usually begin with a lowercase letter and be followed by a `()` that is either empty or filled with an input parameter. Methods can also return a value once complete. In this case, a method call can be used as a value for a variable. The example below clarifies some uses of methods.
 
 ```
+Serial.print("Here are some methods.");   //use print method from Serial library
+int uva = SW01.getUVA();                  //use value returned from SW01's getUVA() method to set "uva" variable
+delay(1000);                              //use built-in Arduino method to delay the microcontroller for 1 second
 ```
 A function is a chunk of code that returns a value (or `void`) and is defined so that it can be "called" anywhere in the code. In the [xChip Programming Basics](xChip-programming-basics) page, we learned that our Arduino programs will always have two functions called `void setup()` and `void loop()`. These are just two large standalone functions that directly affect the hardware microcontroller/processor. A programmer can write his own function and call on it anywhere in the rest of the code so that the function's instructions do not have to all be listed out each time. For example, defining a function called `myFunction()` that contains 5 lines of instructions will eliminate the need to write 5 lines every time the result of `myFunction()` is desired. When writing a function, it must be defined somewhere outside of `void setup()` and `void loop()`.
