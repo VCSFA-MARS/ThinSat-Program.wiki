@@ -1,1 +1,1 @@
-## Lab 7: Weather Station
+# Lab 7: Weather Station
