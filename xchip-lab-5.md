@@ -16,7 +16,7 @@ Click your pieces together using the connector pieces.
 
 The sun heats our solar system by emitting electromagnetic radiation. On Earth, we humans are directly affected by two types of this kind of radiation: UVA (Ultraviolet A) and UVB (Ultraviolet B). Sunblock is made to absorb these types of radiation so that our skin doesn't have to. Similarly, our light-sensing SL01 xChip has a second sensor that absorbs UVA/UVB light and converts it to a measurement.
 ## Detecting UVA/UVB with the SW01 xChip
-In this code you will need to connect to the serial monitor like we did in [lab 4](xchip-lab-4). Once you are connected, you will be able to query the xSystem and get UV data!
+In this code, you will need to connect to the serial monitor like we did in [Lab 4](xchip-lab-4). Once you are connected, you will be able to query the xSystem and get UV data!
 
 Verify and upload the following code:
 
@@ -103,7 +103,7 @@ void loop() {
 
 ### Switch Statements
 
-A `switch` statement is a piece of code that allow you to choose between a few options easily. It differs from `if` statements because you can evaluate statements that are more complex than true/false.
+A `switch` statement is another type of conditional statement that allows you to choose between a few options easily. It differs from `if` statements because you can evaluate statements that are more complex than true/false.
 
 The `break;` line tells the code to not execute any other case.
 
@@ -124,12 +124,13 @@ switch (variable)
     break;
 ```
 
+## Bonus: UV Index
+
 ## Deeper Understanding
 
 ### The Sun and Radiation
+
 
-### The Serial Monitor and Baud Rate
-
+### Inside the Serial Monitor
 ### Technical Information
-
-[vishay datasheet](http://www.vishay.com/docs/84304/veml6075.pdf)
+The datasheet for the SL01's UVA/UVB sensor can be found[here.](http://www.vishay.com/docs/84304/veml6075.pdf)
