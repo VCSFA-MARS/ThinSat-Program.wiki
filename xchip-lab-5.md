@@ -17,7 +17,7 @@ Click your pieces together using the connector pieces.
 The Sun emits a lot of energy in the form of heat, light and ultraviolet (UV) radiation. Our light sensor xChip, SL01, absorbs UVA/UVB light and converts it to an electric measurement.
 
 ## Detecting UVA/UVB with the SW01 xChip
-In this code, you will need to connect to the serial monitor like we did in [Lab 4](xchip-lab-4). Once you are connected, you will be able to query the xSystem and get UV data!
+In this code, you will need to connect to the serial monitor like we did in [Lab 4](xchip-lab-4), please review this lab for Serial Monitor troubleshooting. Once you are connected, you will be able to query the xSystem and get UV data!
 
 Verify and upload the following code:
 
@@ -102,6 +102,10 @@ void loop() {
 
 ```
 
+> **TRY IT:** Type `a` into the serial monitor and review the OLED and Serial Monitor display
+
+> **TRY IT:** Type `b` into the serial monitor and review the OLED and Serial Monitor display
+
 ### Switch Statements
 
 A `switch` statement is another type of conditional statement that allows you to choose between a few options easily. It differs from `if` statements because you can evaluate statements that are more complex than true/false.
@@ -115,13 +119,13 @@ The `break;` line tells the code to not execute any other case.
 switch (variable)
 
   case '1':
-    (if variable matches 1, do these things)
+    (if variable equals 1, do these things)
     break;
   case '2':
-    (if variable matches 2, do these things)
+    (if variable equals 2, do these things)
     break;
   default:
-    (if variable does not match any other options, do this)
+    (if variable does not equal any other option, do this)
     break;
 ```
 
