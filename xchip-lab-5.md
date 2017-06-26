@@ -14,7 +14,8 @@ Click your pieces together using the connector pieces.
 ![Lab 5 Setup](tutorial-images/lab-2-setup.jpg)
 ### The Sun's Rays
 
-The sun heats our solar system by emitting electromagnetic radiation. On Earth, we humans are directly affected by two types of this kind of radiation: UVA (Ultraviolet A) and UVB (Ultraviolet B). Sunblock is made to absorb these types of radiation so that our skin doesn't have to. Similarly, our light-sensing SL01 xChip has a second sensor that absorbs UVA/UVB light and converts it to a measurement.
+The Sun emits a lot of energy in the form of heat, light and ultraviolet (UV) radiation. Our light sensor xChip, SL01, absorbs UVA/UVB light and converts it to an electric measurement.
+
 ## Detecting UVA/UVB with the SW01 xChip
 In this code, you will need to connect to the serial monitor like we did in [Lab 4](xchip-lab-4). Once you are connected, you will be able to query the xSystem and get UV data!
 
@@ -124,13 +125,7 @@ switch (variable)
     break;
 ```
 
-## Bonus: UV Index
 
 ## Deeper Understanding
-
-### The Sun and Radiation
-
-
-### Inside the Serial Monitor
 ### Technical Information
 The datasheet for the SL01's UVA/UVB sensor can be found[here.](http://www.vishay.com/docs/84304/veml6075.pdf)

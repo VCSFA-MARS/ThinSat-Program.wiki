@@ -19,7 +19,7 @@ Every xSystem will require the IP01, which connects the xSystem to our computer,
 
 Take the IP01 and CW01 and click them together using the connectors.
 
-  > **NOTE:** Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." Some versions of the module will have the switches on the back side of the chip. We will learn more about this later.
+  > **NOTE:** Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." .
 
 It should look something like this:
 
@@ -76,6 +76,7 @@ Press the Upload button to send the code to the xSystem. Once it has finished up
 
 This simple lab shows us how we can command electronics using a software program. Check out the Deeper Understanding section below to get some important explanations behind what we are doing. Continue to [Lab 1](xchip-lab-1) to see how to build off of this basic xSystem.
 
+
 ## Deeper Understanding
 
 ### Variables
@@ -96,6 +97,16 @@ We can tell our program what kind of variable we want by *initiallizing* or defi
 tells our computer that our box will be labelled 'variable', it will hold an 'int' (small number), and we want to put '5' in that box.
 
 Later we can say something like `variable + 10` and get `15` for an answer.
+
+> **TRY IT:** Change one of your `pin` variables to equal `RED`.
+```Arduino
+int pin = RED;
+```
+
+> **TRY IT:** Change your `DWELL` variable to equal `1000`.
+```Arduino
+int DWELL = 1000;
+```
 
 ### Hardware vs. Software
 

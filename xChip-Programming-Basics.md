@@ -81,17 +81,3 @@ When we have a program ready, we will take our xSystem and plug in its IP01 into
 > **Careful**: Make sure you select "Generic ESP8266 Module" not "Generic ESP8265 Module"
 
 In our [first xChip lab](xchip-lab-1), we will write our first program and learn more about xChip libraries, functions, and integration.
-
-## Deeper Understanding
-
-### Functions
-
-
-
-A function is a chunk of code that returns a value (or `void`) and is defined so that it can be "called" anywhere in the code.
-
-Arduino programs will always have two functions called `void setup()` and `void loop()`.
-
-A programmer can write their own function and call on it anywhere in the rest of the code so that the function's instructions do not have to all be listed out each time.
-
-For example, defining a function called `myFunction()` that contains 5 lines of instructions will eliminate the need to write 5 lines every time the result of `myFunction()` is desired.
