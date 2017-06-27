@@ -31,7 +31,7 @@ Plug it into your USB port, which will power your circuit. The LEDs should flash
 
 In the Arduino IDE, replace everything in the sketch with the following code.
 
-```
+```Arduino
 /////////////////////////////
 // This lab blinks and changes colors on the CW01 xChip
 // IP01, CW01 xChips used
@@ -68,7 +68,6 @@ pin = BLUE;     // Redefine this pin a different color than the one above
   delay(DWELL);             // Stay on for dwell time
   digitalWrite(pin, LOW);   // Turn off
   delay(DWELL);             // Stay off for dwell time
-
 }
 ```
 
