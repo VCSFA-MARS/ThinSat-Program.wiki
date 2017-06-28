@@ -46,4 +46,6 @@ By following these lessons, you will gain a foundation in Arduino programming.
 
 [Lab 4: Serial Monitor](xchip-lab-4)
 
+[Lab 5: UV Rays](xchip-lab-4)
+
 [Troubleshooting](troubleshooting)
