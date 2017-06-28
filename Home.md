@@ -33,7 +33,7 @@ Bonus codes are for users who want to try more advanced programming and are pres
 [Lab 4: Serial Monitor](xchip-lab-4)
 > [Bonus Code 4: Serial to OLED](xchip-bonus-4)
 
-[Lab 5: UV Rays](xchip-lab-4)
+[Lab 5: UV Rays](xchip-lab-5)
 > Bonus Code 5: UV Index
 
 [Troubleshooting](troubleshooting)

@@ -1,22 +1,31 @@
 # Lab 5: UVA and UVB
 
-To perform this lab you will need:
-1. IP01 xChip- USB module
-2. CW01 xChip- WiFi module and processor
-3. OD01 xChip- OLED display module
-4. SL01 xChip- Visible light and UVA/UVB sensor
-5. 3 Connector pieces
+To perform this lab you will need:
+
+1. IP01 xChip- USB module
+
+2. CW01 xChip- WiFi module and processor
+
+3. OD01 xChip- OLED display module
+
+4. SL01 xChip- Visible light and UVA/UVB sensor
+
+5. 3 Connector pieces
+
 ***
 
-## Assembly
+## Assembly
+
 Click your pieces together using the connector pieces.
 
-![Lab 5 Setup](tutorial-images/lab-2-setup.jpg)
+![Lab 5 Setup](tutorial-images/lab-2-setup.JPG)
+
 ### The Sun's Rays
 
 The Sun emits a lot of energy in the form of heat, light and ultraviolet (UV) radiation. Our light sensor xChip, SL01, absorbs UVA/UVB light and converts it to an electric measurement.
 
-## Detecting UVA/UVB with the SW01 xChip
+## Detecting UVA/UVB with the SW01 xChip
+
 In this code, you will need to connect to the serial monitor like we did in [Lab 4](xchip-lab-4), please review this lab for Serial Monitor troubleshooting. Once you are connected, you will be able to query the xSystem and get UV data!
 
 Verify and upload the following code:
@@ -116,8 +125,7 @@ The `break;` line tells the code to not execute any other case.
 //Here is an example of how the logic works for a switch statement
 //Compare it to the switch statement in our uploaded code
 
-switch (variable)
-
+switch (variable){
   case '1':
     (if variable equals 1, do these things)
     break;
@@ -127,8 +135,12 @@ switch (variable)
   default:
     (if variable does not equal any other option, do this)
     break;
+}
 ```
 
-## Deeper Understanding
-### Technical Information
-The datasheet for the SL01's UVA/UVB sensor can be found[here.](http://www.vishay.com/docs/84304/veml6075.pdf)
+## Deeper Understanding
+
+### Technical Information
+
+The datasheet for the SL01's UVA/UVB sensor can be found
+[here.](http://www.vishay.com/docs/84304/veml6075.pdf)
