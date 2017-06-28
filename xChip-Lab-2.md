@@ -30,8 +30,6 @@ Can you think of an application where a light sensor would be useful?
 
 Sensors like these are practical for automatic lighting applications, such as street lights that automatically turn on at night and your cell phone's 'auto-brightness' feature.
 
-The SL01 xChip uses the TSL4531 visible light sensor to read data and uses additional circuitry to  deliver the information to other xChips. The datasheet for the TSL4531 can be found [here](http://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf).
-
 ## Upload Your Code
 
 Copy and paste the code from below into your Arduino IDE. Verify and upload the program onto your xSystem.
@@ -41,7 +39,8 @@ Copy and paste the code from below into your Arduino IDE. Verify and upload the 
 ```Arduino
 //////////////////////////////////////////////
 // This code reads LUX and displays the data on the OLED
-// // Uses OD01, CW01, IP01, SL01 xChips
+// Uses OD01, CW01, IP01, SL01 xChips
+// Written by E. Bujold
 /////////////////////////////////////////////
 
 #include <xCore.h>  //This library makes the processor usable
@@ -87,7 +86,6 @@ delay(2000);                    // Two second delay before restarting the loop
 You will see the "Title Screen" display for a few seconds on the OLED and then the real-time light sensor levels will print to screen repeatedly.
 
 
-
 ## Conditional Statements
 
 >**TRY IT:** Try varying the amount of light that the sensor receives by shining a light on it or shadowing. How does this affect the value of lux?
@@ -114,8 +112,6 @@ if (SL01.getLUX() < 150){       // If the lux level is less than 150
   ```
 
 Using the language of the code, the conditional statement is *"If the lux level is less than 150, then print "It's dark!""*. The question is *"Is the lux less than 150?"*, if *true* print *"It's dark!"*.
-
-Now that we've learned to read data from the light sensor, let's try working with another xChip in [Lab 3](xchip-lab-3).
 
 # Deeper Understanding
 
@@ -149,8 +145,6 @@ Earlier in this lab, we mentioned how whether to execute a conditional statement
 
 *Evaluating a Boolean:*
 * `if(myBool==false)`, if the boolean variable called "myBool" is set as false
-
-
 
 
 ### Datasheets
