@@ -18,7 +18,7 @@ Click your pieces together using the connector pieces. Again, the xChips can be 
 
 ## Arduino IDE: Serial Monitor
 
-To open the serial monitor select the microscope in the upper right corner of the Arduino IDE.
+To open the serial monitor select the magnifying glass icon in the upper right corner of the Arduino IDE.
 
 ![Serial Monitor](tutorial-images/serial-monitor-button-circle.png)
 
