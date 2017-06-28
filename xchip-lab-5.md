@@ -119,7 +119,7 @@ void loop() {
 
 A `switch` statement is another type of conditional statement that allows you to choose between a few options easily. It differs from `if` statements because you can evaluate statements that are more complex than true/false.
 
-The `break;` line tells the code to not execute any other case.
+The `break;` line tells the code to "break out" of the switch statement, or jump outside the `{ }`. This statement is used keep the other cases from being executed.
 
 ```
 //Here is an example of how the logic works for a switch statement
