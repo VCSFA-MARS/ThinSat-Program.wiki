@@ -16,8 +16,9 @@ Click your pieces together using the connector pieces. Again, the xChips can be 
 
 ## SW01: The Weather xChip
 
-Our SW01 xChip has many different capabilities--it can measure temperature, humidity, altitude and pressure. In the first lab we will take a pressure measurement and altitude calculation. The SW01 can tell us the air pressure from a range of 30000 to 110000 Pascals (Pa).
+Our SW01 xChip has many different capabilities--it can measure temperature, humidity, altitude and pressure. In the first lab we will take a pressure measurement and altitude calculation. 
 
+>The SW01 can tell us the air pressure from a range of 30000 to 110000 Pascals (Pa).
 
 Air pressure is directly related to altitude. Air pressure decreases as altitude increases, and our sensor can use its own pressure reading to calculate altitude. Altitude is measured in meters above sea level.
 
@@ -164,7 +165,7 @@ This value is *derived* which means it bases its value on that of another. In th
 
 To prove that the altitude is just calculated from the pressure sensor, let's try something fun. Blow air onto the SW01 xChip and see what happens on the display. The altitude changes dramatically even though the xSystem didn't move up or down. The increased air pressure from you blowing on the sensor was enough to alter the calculation.
 
-Another cool part of this code is the use of a "for loop". A "for loop" is another kind of logic statement that is used to repeat a set of instructions a certain number of times. In the code, the loop is used to print six new readings to the OLED before pausing and clearing the display. The use of this loop is covered in [Deeper Understanding](xhip-lab-3#deeper-understanding) as well.
+Another cool part of this code is the use of a "for loop". A "for loop" is another kind of logic statement that is used to repeat a set of instructions a specific number of times. In the code, the loop is used to print six new readings to the OLED before pausing and clearing the display. The use of this loop is covered in [Deeper Understanding](xhip-lab-3#deeper-understanding) as well.
 
 ## Combining the Readings
 
@@ -227,7 +228,7 @@ Nice! Our OLED should now be simultaneously displaying pressure and altitude.
 
 ## For Loops
 
-Another key component of programming in any coding language is the use of conditional loops. Conditional loops are pieces of code that repeat for a certain amount of time based on a condition. These pieces of code are very useful to us when making repetitive calculations or controlling a system. Let's look at the "for" loop, one of the most common conditional loops in programming and the fundamental tool behind our moving average code.
+A key component of programming in any coding language is the use of conditional loops. Conditional loops are pieces of code that execute based on a condition. These pieces of code are very useful to us when making repetitive calculations or controlling a system. Let's look at the "for" loop, one of the most common conditional loops in programming.
 
 In our second program for altitude, we used this 'for loop':
 
