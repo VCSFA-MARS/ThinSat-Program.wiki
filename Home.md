@@ -6,6 +6,8 @@ Here you will find self-paced lessons and tutorials that serve as an introductio
 
 By following these lessons, you will gain a foundation in Arduino programming.
 
+Bonus codes are for users who want to try more advanced programming. The bonus lessons are presented with minimal support.
+
 ## Arduino Contents:
 
 [Introduction: Arduino](introduction)
@@ -41,12 +43,15 @@ By following these lessons, you will gain a foundation in Arduino programming.
 [Lab 0: Blink!](xchip-lab-0)
 
 [Lab 1: Hello World!](xchip-lab-1)
+> Bonus Code 1: Timer
 
 [Lab 2: Light Sensor](xchip-lab-2)
 
 [Lab 3: Altitude and Pressure](xchip-lab-3)
+> Bonus Code 2: Average Altitude
 
 [Lab 4: Serial Monitor](xchip-lab-4)
+> Bonus Code 4: Serial to OLED
 
 [Lab 5: UV Rays](xchip-lab-4)
 
