@@ -41,6 +41,7 @@ Bonus codes are for users who want to try more advanced programming. The bonus l
 [xChip Programming Basics](xChip-Programming-Basics)
 
 [Lab 0: Blink!](xchip-lab-0)
+> [Bonus Code 0: Blue Fade](xchip-bonus-0)
 
 [Lab 1: Hello World!](xchip-lab-1)
 > [Bonus Code 1: Timer](xchip-bonus-1)
