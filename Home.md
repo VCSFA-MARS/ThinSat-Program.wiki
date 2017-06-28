@@ -43,15 +43,15 @@ Bonus codes are for users who want to try more advanced programming. The bonus l
 [Lab 0: Blink!](xchip-lab-0)
 
 [Lab 1: Hello World!](xchip-lab-1)
-> Bonus Code 1: Timer
+> [Bonus Code 1: Timer](xchip-bonus-1)
 
 [Lab 2: Light Sensor](xchip-lab-2)
 
 [Lab 3: Altitude and Pressure](xchip-lab-3)
-> Bonus Code 2: Average Altitude
+> [Bonus Code 3: Average Altitude](xchip-bonus-3)
 
 [Lab 4: Serial Monitor](xchip-lab-4)
-> Bonus Code 4: Serial to OLED
+> [Bonus Code 4: Serial to OLED](xchip-bonus-4)
 
 [Lab 5: UV Rays](xchip-lab-4)
 > Bonus Code 5: UV Index
