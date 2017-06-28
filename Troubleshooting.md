@@ -1,4 +1,4 @@
-## Error Codes
+## ARDUINO Error Codes
 
 Problem: error: espcomm_upload_mem failed
 
@@ -19,6 +19,11 @@ Solution: Fix it
 ## All Labs
 something about how the USB switches need to be in the correct position (B and DCE) BEFORE even sticking the USB in the port and uploading. Sometimes, after uploading a new program, you need to remove the xSystem then put it back into the port to get it to run the new code. Also, a lot of times you will upload a program, change it, re-upload, a get a port error. Just press upload again and it should go away
 
+### Rebooting the Chips
+
+ 1. Put the chip in 'upload mode' (switch B).
+ 2. Open a serial window.
+ 3. Close the serial monitor.
 
 ## Lab 2
 
@@ -26,9 +31,9 @@ something about how the USB switches need to be in the correct position (B and D
 
 **Cause 1:** The switch was flipped while the program was running.
 
-**Cause 2:** The baud rate of the serial monitor doesn't match the `Serial.begin();` statement.
+**Cause 2:** The baud rate of the serial monitor doesn't match the `Serial.begin();` statement. Double check.
 
 ***
 **Problem:** I established a connection properly and there is no data on the serial monitor.
 
-**Solution:** Check that your baud rate matches. 
+**Solution:** Check that your baud rate matches.

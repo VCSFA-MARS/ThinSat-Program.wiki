@@ -19,7 +19,7 @@ It should look something like this:
 
 ![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
 
-Plug it into your USB port, which will power your circuit. The LEDs should flash momentarily while it boots up. The processor is preinstalled with a "Hello World" program, so the display module should be display `Hello World` as well!
+Plug it into your USB port, which will power your circuit. The LEDs should flash momentarily while it boots up.
 
 ## Configuring the Arduino IDE
 1. Open Arduino IDE.
