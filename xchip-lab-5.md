@@ -96,14 +96,14 @@ void loop() {
         OD01.print("    UVA");
         Serial.print("UVA Intensity: ");
         Serial.print(SL01.getUVA());
-        Serial.println(" μW/cm^2");
+        Serial.println(" microWatts/cm^2");
         break;
       case 'b':
         OD01.clear();
         OD01.print("    UVB");
         Serial.print("UVB Intensity: ");
         Serial.print(SL01.getUVB());
-        Serial.println(" μW/cm^2");
+        Serial.println(" microWatts/cm^2");
         break;
     }
   }
