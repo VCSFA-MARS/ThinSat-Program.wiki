@@ -80,3 +80,4 @@ void loop() {
   }
 }
 ```
+Follow the instructions on the OLED. You should then be able to display any message you want!

@@ -72,3 +72,5 @@ OD01.print(" S: "); OD01.println(second);
 delay(1000);   // count one second before repeating from the top of void loop()
 }
 ```
+
+Once the code is uploaded, the OLED screen will begin displaying how much time has passed. "H" stands for hours, "M" stands for minutes, and "S" stands for seconds.

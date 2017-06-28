@@ -90,3 +90,5 @@ digitalWrite (GREEN, LOW);            // Turn off any LEDs that are on
 digitalWrite (RED, LOW);
 }
 ```
+
+This code will make the OLED screen tell you the current light level and the maximum level reached since the code was uploaded. It will also tell you when it gets dark!

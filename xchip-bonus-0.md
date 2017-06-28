@@ -56,3 +56,5 @@ void loop() {
    }
  }
 ```
+
+When uploaded, this code will make the blue LED fade in and out!

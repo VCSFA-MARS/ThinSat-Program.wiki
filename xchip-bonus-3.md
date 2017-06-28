@@ -81,3 +81,5 @@ for (counter=1; counter>0; counter++){
 
 }
 ```
+
+The OLED Screen will now display a continuous average value of the measured altitude. "Count" signifies the amount of data points collected, "alt" signifies the current altitude, and "avg" signifies the average value.
