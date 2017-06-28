@@ -15,6 +15,11 @@ Click your pieces together using the connector pieces.
 ![Lab 3 Setup](tutorial-images/lab-3-setup.jpg)
 
 ## The Code
+
+Copy and paste the code from below into your Arduino IDE. Verify and upload the program onto your xSystem.
+
+>NOTE: Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." The xChip will not be able to receive code if it is in any other configuration.
+
 ```Arduino
 /////////////////////////////////////////////////////
 // This code displays altitude and its moving average
