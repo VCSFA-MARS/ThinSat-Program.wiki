@@ -47,6 +47,7 @@ Bonus codes are for users who want to try more advanced programming. The bonus l
 > [Bonus Code 1: Timer](xchip-bonus-1)
 
 [Lab 2: Light Sensor](xchip-lab-2)
+> [Bonus Code 2: Lux Logic](xchip-bonus-2)
 
 [Lab 3: Altitude and Pressure](xchip-lab-3)
 > [Bonus Code 3: Average Altitude](xchip-bonus-3)
