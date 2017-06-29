@@ -15,9 +15,9 @@ Bonus codes are for users who want to try more advanced programming and are pres
 
 [Install xChip Libraries](installing-xchip-libraries)
 
-***
 [xChip Programming Basics](xChip-Programming-Basics)
 
+***
 [Lab 0: Blink!](xchip-lab-0)
 > [Bonus Code 0: Blue Fade](xchip-bonus-0)
 
