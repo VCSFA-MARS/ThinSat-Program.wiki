@@ -8,9 +8,7 @@ The CW01 xChip is the brains of the xSystem. This is where programs are uploaded
 
 ![CW01 Chip](xinabox-images/CW01.png)
 
-We are able to upload codes to the CW01 through the Arduino IDE that was installed in the [last lesson](xChip-Setup.md).
-
-In the Arduino IDE programs are referred to as "sketches" and are written in a variant of the C++ language. Sketches are essentially a list of specific instructions for our xSystem to follow--we can use sketches to display information on the LED, measure weather, detect light and much more!
+In the Arduino IDE programs are referred to as "sketches" or codes and are written in a variant of the C++ language. Sketches are essentially a list of specific instructions for our xSystem to follow--we can use sketches to display information on the LED, measure weather, detect light and much more!
 
 To write these sketches, we must follow some rules in the code language, just like you need to follow rules in the English language. The Arduino IDE can read, understand, and upload these instructions to the xSystem.
 
