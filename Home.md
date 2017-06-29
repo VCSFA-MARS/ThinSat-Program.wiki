@@ -13,7 +13,7 @@ Bonus codes are for users who want to try more advanced programming and are pres
 
 [Set Up and Install Arduino IDE for xChips](xchip-setup)
 
-[Install xChip Libraries](installing-chip-libraries)
+[Install xChip Libraries](installing-xchip-libraries)
 
 ***
 [xChip Programming Basics](xChip-Programming-Basics)
