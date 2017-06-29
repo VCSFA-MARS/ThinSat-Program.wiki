@@ -5,13 +5,14 @@ To perform this lab you will need:
 2. CW01 xChip- WiFi module and processor
 3. OD01 xChip- OLED display module
 4. SL01 xChip- Visible light and UVA/UVB sensor
-5. 3 Connector pieces
+5. SW01 xChip- Weather sensor
+6. 5 Connector pieces
 ***
 ## Assembly
 
 Click your pieces together using the connector pieces.
 
-![Lab 5 Bonus Setup](tutorial-images/lab-2-setup.JPG)
+![Lab 5 Bonus Setup](picture of all the chips goes here)
 
 ## The Code
 
