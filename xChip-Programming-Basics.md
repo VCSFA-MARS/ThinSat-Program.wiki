@@ -6,7 +6,7 @@ Now that we've installed the necessary drivers and libraries for the xChips, we 
 
 The CW01 xChip is the brains of the xSystem. This is where programs are uploaded to and ran from. You will always need to include the CW01 xChip in your assembly.
 
-![CW01 Chip](xinabox-images\CW01.png)
+![CW01 Chip](xinabox-images/CW01.png)
 
 We are able to upload codes to the CW01 through the Arduino IDE that was installed in the [last lesson](xChip-Setup.md).
 
