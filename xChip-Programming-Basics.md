@@ -78,4 +78,3 @@ When we have a program ready, we will take our xSystem and plug in its IP01 into
 
 > **Careful**: Make sure you select "Generic ESP8266 Module" not "Generic ESP8265 Module"
 
-In our [first xChip lab](xchip-lab-1), we will write our first program and learn more about xChip libraries, functions, and integration.
