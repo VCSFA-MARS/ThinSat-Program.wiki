@@ -1,4 +1,4 @@
-# Welcome to the Arduino-Lessons wiki!
+# Welcome to the ThinSat-Lessons wiki!
 
 This is the homepage for the VCSFA/MARS XinaBox and Arduino educational resources.
 
