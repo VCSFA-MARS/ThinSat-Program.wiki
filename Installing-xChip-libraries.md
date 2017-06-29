@@ -6,7 +6,7 @@ The first library we will install is called xCore and it contains all the code t
 
 ## Step 1
 
-We will install the xCore library first. Download the library file by opening the xCore library link in the table below. The file `xCore-master.zip` will be saved to your computer.
+Download the library file by opening the xCore library link in the table below. The file `xCore-master.zip` will be saved to your computer.
 
 For Mac users, your default Safari settings may cause downloaded .ZIP files to be automatically unzipped. In that case, your .ZIP file was moved to your Trash Can, and you will need to retrieve it.
 
