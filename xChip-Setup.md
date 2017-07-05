@@ -16,11 +16,11 @@ The Arduino IDE is an open-source software for programming various electronic de
 
   The main features we will be using have toolbar buttons on the IDE.
 
-  * **Verify** - This button will check our program for errors and make it ready to be uploaded to the Arduino.
-  * **Upload** - This will upload your program to the Arduino. Once the upload is completed, the Arduino will reset and automatically start running your code!
-  * **Serial Monitor** - Allows you to interact with your Arduino from your computer over a USB cable.
+  * **Verify** - This button will check our program for errors and prepare the code for uploading.
+  * **Upload** - This will upload your program. Once the upload is completed, the xChips will reset and automatically start running your code!
+  * **Serial Monitor** - Allows you to interact with your xChips from your computer over a USB cable.
   * **Program Editor Area** - Where you write your code.
-  * **Arduino Message Area** - Error messages and success messages from program verification and uploading are displayed here.
+  * **Message Area** - Error messages and success messages from program verification and uploading are displayed here.
 
   ![](arduino-ide-layout.png)
 
@@ -31,7 +31,7 @@ XinaBox is not supported "out of the box" by the Arduino IDE. So we will have to
 
 ### Step 1:
 
-Ensure that Arduino IDE is open. On Windows computers click on `File > Preferences` or `Arduino > Preferences` for Mac users.
+Ensure that Arduino IDE is open. On Windows computers click on `File > Preferences`. For Mac users `Arduino > Preferences`.
 
 This will bring up the preferences pane:
 
