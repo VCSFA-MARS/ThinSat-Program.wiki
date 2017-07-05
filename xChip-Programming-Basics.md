@@ -32,7 +32,7 @@ To write these sketches, we must follow some rules in the code language, just li
 
 	* Every instruction ends with a `;` just like how sentences end in a period.
 
-	* Every parentheses `()`, curly bracket `{}`, square bracket `[]`, and quote `""` must be closed. For example, every `{` needs eventually needs to be followed by a `}`.
+	* Every parentheses `()`, curly bracket `{}`, square bracket `[]`, and quote `""` must be closed. For example, every `{` needs eventually needs to be followed by a `}`. These symbols work to group lines of code together.
 
 	* Any text following `//` is ignored by the program, and is called a "comment". Comments are important for clarity, you can leave notes for yourself and others to better understand the code. You can also use the comment to temporarily hide parts of code without erasing them completely, which is great for testing. You will see more examples of this.  
 
