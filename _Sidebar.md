@@ -13,7 +13,7 @@
 * [Troubleshooting](troubleshooting)
 
 ### xChip Bonus Labs
-* [Bonus 0: Blink!](xchip-bonus-0)
+* [Bonus 0: Blue Fade](xchip-bonus-0)
 * [Bonus 1: Timer](xchip-bonus-1)
 * [Bonus 2: Lux Logic](xchip-bonus-2)
 * [Bonus 3: Average Altitude](xchip-bonus-3)
