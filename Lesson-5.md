@@ -82,3 +82,10 @@ Do you have any ideas how to make this happen? There are many approaches, but we
 All we need to do is add one `Serial.print()` statement to our `if() { } ` statement.
 
 Why don't you give it a shot on your own and we will look at the solution and and write a small calculator program in the [next section](lesson-6).
+
+
+***
+
+Bujold notes:
+
+https://github.com/adafruit/Adafruit_SSD1306/archive/master.zip

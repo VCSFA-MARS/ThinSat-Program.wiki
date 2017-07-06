@@ -1,43 +1,47 @@
-# Lab 6: Connecting to WiFi
+# Lab 6: Using the FlashTool
 
 To perform this lab you will need:
 
 1. IP01 xChip- USB module
 2. CW01 xChip- WiFi module and processor
-3. OD01 xChip- OLED display module
-4. 3 Connector pieces
+3. SL01 xChip- Visible light and UVA/UVB sensor
+4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
+5. 3 Connector pieces
 
 ***
 
+The FlashTool is developed by XinaBox Inc. Please review their website for full support. LINK
+
 ## Assembly
 
-Connect ☒IP01 and ☒CW01 together
+Click your pieces together using the connector pieces.
 
-Insert ☒IP01 and ☒CW01 into an available USB port
+![Lab 6 Setup](tutorial-images/lab-6-setup.jpg)
 
-Connect ☒IP01, ☒SW01, ☒SL01 and ☒CW01 together
+## Install the XinaBox FlashTool
+> Currently the FlashTool only works on Windows Machines
 
-## Download XinaBox FlashTool
+1. Download [xinaboxFlashTool.exe](https://github.com/xinabox/FlashTool/releases/latest).
+2. Install the program and any drivers required.
+
+## Flash
+Flashing is a way to upload premade software and instructions directly to the 'brain' of your xChips. The FlashTool sets up a
+
+![FlashTool Screencap](tutorial-images/flashtool-cap.jpg)
+
+1. Open the FlashTool program.
+2. Plug your xSystem in to any USB port.
+3. Select the port that your xSystem is connected to.
+4. Click `Flash` and wait for the green status bar 
+
 
 ## Connect to the Internet
 
-Microsoft Windows Tool for Flashing ☒CW01 using ☒IP01
-
-No tools available at this point for other Operating Systems!
-Watch this YouTube video
-
-Flashing Steps:
-
-Video 0m-4m12s
-
-Download xinaboxFlashTool.exe file.
 
 
 
-Wait for eventual drivers to be installed, if driver installation fail, goto USB Driver
-Execute the xinaboxFlashTool.exe file
 
-Choose your COM port. If no COM port is available, goto USB Driver
+
 
 Click Flash
 
