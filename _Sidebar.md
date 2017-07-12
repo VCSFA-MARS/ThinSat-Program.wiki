@@ -18,7 +18,6 @@
 * [Bonus 2: Lux Logic](xchip-bonus-2)
 * [Bonus 3: Average Altitude](xchip-bonus-3)
 * [Bonus 4: Serial to OLED](xchip-bonus-4)
-* [Bonus 5: UV Index](xchip-bonus-5)
 
 ## Arduino 
 
