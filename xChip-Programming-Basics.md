@@ -2,8 +2,6 @@
 
 Now that we've installed the necessary drivers and libraries for the xChips, we will move into the basics of programming the chips.
 
-> NOTE: For reference, this material is also covered in Arduino [Lesson 2](Lesson-2).
-
 The CW01 xChip is the brains of the xSystem. This is where programs are uploaded to and ran from. You will always need to include the CW01 xChip in your assembly.
 
 ![CW01 Chip](xinabox-images/CW01.png)
