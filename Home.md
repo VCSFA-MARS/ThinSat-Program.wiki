@@ -39,6 +39,10 @@ Lab 6: FlashTool
 
 Lab 7: Data Dashboard
 
+Lab 8: Radio Modules and Ground Station
+
+
+
 [Troubleshooting](troubleshooting)
 
 
