@@ -1,12 +1,10 @@
-# Welcome to the ThinSat-Lessons wiki!
+# Welcome to the ThinSat Lessons wiki!
 
-This is the homepage for the VCSFA/MARS XinaBox and Arduino educational resources.
+This is the homepage for the VCSFA/MARS XinaBox and ThinSat educational resources.
 
-Here you will find self-paced lessons and tutorials that serve as an introduction and basic training for using Arduino and the ThinSat program's xChips.
+Here you will find self-paced lessons and tutorials that serve as an introduction and basic training for using the ThinSat program's xChips.
 
-By following these lessons, you will gain a foundation in XinaBox and Arduino programming.
-
-Bonus codes are for users who want to try more advanced programming and are presented as is.
+Bonus codes are for those who want to try more advanced programming and are presented as is.
 
 ## xChips Contents:
 [Introduction](xchip-introduction)
