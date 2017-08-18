@@ -41,25 +41,5 @@ Lab 7: Data Dashboard
 
 [Troubleshooting](troubleshooting)
 
-## Arduino Contents:
 
-[Introduction: Arduino](introduction)
-
-[Lesson 1: Installing Arduino Software](lesson-1)
-
-[Lesson 2: Understanding Basic Program Elements and Structure](lesson-2)
-
-[Lesson 3: Your First Program - Hello, World!](lesson-3)
-
-[Lesson 4: Working with the Serial Monitor Window](lesson-4)
-
-[Lesson 5: Sending messages to Arduino with the Serial Monitor window](lesson-5)
-
-[Lesson 6: How to do math and writing a simple calculator](lesson-6)
-
-[Lesson 7: Introduction to Data Types](lesson-7)
-
-[Lesson 8: String Theory and Variables](lesson-8)
-
-[Lesson 9: Writing a Simple Calculator](lesson-9)
 
