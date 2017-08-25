@@ -1,20 +1,26 @@
+WIP
+
 ## ARDUINO Error Codes
 
 Problem: error: espcomm_upload_mem failed
 
 Cause: The Arduino IDE cannot upload to the xChip, because the xSystem is in the wrong configuration.
 
-Solution 1: Make sure the IP01 (USB Module) switches are in the proper configuration for uploading. The top switch should be on `B` the bottom switch should be on `DCE`. ReUpload.
+Solution 1: Make sure the IP01 (USB Module) switches are in the proper configuration for uploading. The top switch should be on `B` the bottom switch should be on `DCE`. 
 
-Solution 2: Unplug your xSystem and plug it back in. ReUpload.
+Solution 2: Make sure the correct port is selected under `tools`.
 
-Solution 3: Make sure the correct port is selected under `tools`.
+Solution 3: Try a hard reset. Unplug your xSystem, wait a second and plug it back in. 
+
+***
 
 Problem: Scrolling Jibberish on Serial monitor
 
-Cause: Baud rate does not match (expand)
+Cause: Baud rate does not match. The machines are communicating at different speeds. 
 
-Solution: Fix it
+Solution 1: Make the baud rates match, in the Arduino serial monitor.
+
+Solution 2: Make the baud rates match, in the code.
 
 ## All Labs
 something about how the USB switches need to be in the correct position (B and DCE) BEFORE even sticking the USB in the port and uploading. Sometimes, after uploading a new program, you need to remove the xSystem then put it back into the port to get it to run the new code. Also, a lot of times you will upload a program, change it, re-upload, a get a port error. Just press upload again and it should go away
