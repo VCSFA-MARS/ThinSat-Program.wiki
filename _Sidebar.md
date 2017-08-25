@@ -5,6 +5,7 @@
 * [Chip Glossary](chip-glossary)
 * [Installing Libraries](Installing-xchip-libraries)
 * [xChip Programming Basics](xChip-Programming-Basics)
+***
 * [Lab 0: Blink!](xchip-lab-0)
 * [Lab 1: Hello World!](xchip-lab-1)
 * [Lab 2: Light Sensor](xchip-lab-2)
