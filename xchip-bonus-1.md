@@ -24,6 +24,8 @@ Copy and paste the code from below into your Arduino IDE. Verify and upload the 
 
 >NOTE: Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." The xChip will not be able to receive code if it is in any other configuration.
 
+>NOTE: This program does not keep very accurate time. If you know exactly why, please let me know.
+
 ```Arduino
 ///////////////////////////////////////////////
 // This program counts and displays how long it has been running on the OD01 OLED
