@@ -63,6 +63,12 @@ Type into the search bar `ESP8266` and you will find the ```esp8266 by ESP8266 C
 
 ![](xinabox-images/arduino-board-manager-installing.png)
 
+Under `Tools > Board`, select "Generic ESP8266 Module". If this option is not listed, go to "Board Manager" instead, search for ESP8266, and install.
+
+Under `Tools > Port`, make sure the correct port is selected.
+
+> **Careful**: Make sure you select "Generic ESP8266 Module" not "Generic ESP8265 Module"
+
 ### Step 3 (Only for Windows 7 and Earlier)
 
 If you are a using Windows 7 or earlier, you will likely need FTDI drivers. These drivers allow the USB control chip in the xChip USB interface to talk to your computer.
