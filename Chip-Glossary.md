@@ -5,7 +5,7 @@ To be filled
 ## Controllers
 
 * [CR01 CR02 CR03](#chip-cr01cr02cr03)
-* [CW01](##chip-cw01)
+* [CW01](#chip-cw01)
 
 ## Sensors
 ## Output
@@ -13,9 +13,10 @@ To be filled
 
 ***
 
-# Controllers
+# [Controllers](#controllers-1)
 
-[CR01 CR02 CR03](#chip-cr01cr02cr03)
+* [CR01 CR02 CR03](#chip-cr01cr02cr03)
+* [CW01](#chip-cw01)
 
 ## ☒CHIP CR01/CR02/CR03
 
