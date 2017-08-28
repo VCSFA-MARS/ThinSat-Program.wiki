@@ -20,6 +20,8 @@ To be filled
 
 ## ☒CHIP CR01/CR02/CR03
 
+![CW01 Chip](xinabox-images/CW01.png)
+
 > CR01 = 433.92 MHz
 > CR02 = 868 MHz
 > CR03 = 915 MHz
