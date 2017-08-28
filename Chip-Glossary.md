@@ -2,7 +2,7 @@ To be filled
 
 # Table of Contents
 
-## Controllers
+## [Controllers](#controllers-1)
 
 * [CR01 CR02 CR03](#chip-cr01cr02cr03)
 * [CW01](#chip-cw01)
@@ -13,7 +13,7 @@ To be filled
 
 ***
 
-# [Controllers](#controllers-1)
+# Controllers
 
 * [CR01 CR02 CR03](#chip-cr01cr02cr03)
 * [CW01](#chip-cw01)
