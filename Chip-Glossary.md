@@ -2,6 +2,15 @@ To be filled
 
 # Table of Contents
 
+## Controllers
+[CR01 CR02 CR03](#chip-cr01cr02cr03)
+
+## Sensors
+## Output
+## Power
+
+***
+
 # Controllers
 
 [CR01 CR02 CR03](#chip-cr01cr02cr03)
@@ -69,8 +78,14 @@ You will need the [xLoader](https://github.com/xinabox/xLoader) to program your 
 ### Installation Guide
 To install the libraries please followed the guide provided on the [Arduino Website](https://www.arduino.cc/en/Guide/Libraries) under "**Importing a .zip Library**".
 
+***
+
 # Sensors
 
+***
+
 # Output
+
+***
 
 # Power
