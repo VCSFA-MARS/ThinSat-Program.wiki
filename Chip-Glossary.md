@@ -7,9 +7,9 @@ To be filled
 * [CR01 CR02 CR03](#chip-cr01cr02cr03)
 * [CW01](#chip-cw01)
 
-## Sensors
-## Output
-## Power
+## [Sensors](#sensors-1)
+## [Output](#output-1)
+## [Power](#power-1)
 
 ***
 
