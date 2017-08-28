@@ -95,7 +95,6 @@ The CW01 ☒CHIP is housed in an extremely compact 2U×2U ☒CHIP with three con
 - IEEE802.11 b / g / n
 - Complete TCP / IP protocol stack
 - WiFi @ 2.4 GHz supports WPA / WPA2 security modes
-
 - Based on ESP-12-F
 - Built-board PCB antenna
 - 4M bytes SPI Flash for programming.
