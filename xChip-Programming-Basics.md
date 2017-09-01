@@ -1,16 +1,26 @@
-# xChip Programming Using Arduino IDE
+# Programming Basics with xChips
 
 Now that we've installed the necessary drivers and libraries for the xChips, we will move into the basics of programming the chips.
 
-The CW01 xChip is the brains of the xSystem. This is where programs are uploaded to and ran from. You will always need to include the CW01 xChip in your assembly.
+## Take a Tour of Arduino IDE
 
-![CW01 Chip](xinabox-images/CW01.png)
+  The main features we will be using have toolbar buttons on the IDE.
 
-In the Arduino IDE programs are referred to as "sketches" or codes and are written in a variant of the C++ language. Sketches are essentially a list of specific instructions for our xSystem to follow--we can use sketches to display information on the LED, measure weather, detect light and much more!
+  * **Verify** - This button will check our program for errors and prepare the code for uploading.
+  * **Upload** - This will upload your program. Once the upload is completed, the xChips will reset and automatically start running your code!
+  * **Serial Monitor** - Allows you to interact with your xChips from your computer over a USB cable.
+  * **Program Editor Area** - Where you write your code.
+  * **Message Area** - Error messages and success messages from program verification and uploading are displayed here.
+
+  ![](arduino-ide-layout.png)
+
+***
+
+In the Arduino IDE programs are referred to as "sketches" or codes and are written in a variant of the C language. Sketches are essentially a list of specific instructions for our xSystem to follow--we can use sketches to display information on the LED, measure weather, detect light and much more!
 
 To write these sketches, we must follow some rules in the code language, just like you need to follow rules in the English language. The Arduino IDE can read, understand, and upload these instructions to the xSystem.
 
-## The Basic Rules of Arduino Language:
+## The Basic Rules of C Language:
 
 1. Read from Top to Bottom
 
@@ -44,7 +54,7 @@ Let's take a look at what happens when you open a new sketch in the IDE.
 
 You should see a window like the one above, where we have two empty *functions* called `setup()` and `loop()`. Functions are essentially mini programs within the entire sketch that we can call on. For now, you just need to know that every Arduino sketch must have the two functions `void setup()` and `void loop()`.
 
-The `void loop()` will contain everything you want to happen immediately when your Arduino first turns on, and this function will only run once.
+The `void setup()` will contain everything you want to happen immediately when your Arduino first turns on, and this function will only run once.
 
 ```Arduino
 void setup() {
@@ -70,9 +80,6 @@ After writing a sketch, we must upload the finished code to our xSystem in order
 
 ![USB Plug](xinabox-images/IP01.png)
 
-When we have a program ready, we will take our xSystem and plug in its IP01 into our USB port. We then have to check two things in our our IDE toolbar:
-1. Under Tools>Board, select "Generic ESP8266 Module". If this option is not listed, go to "Board Manager" instead, search for ESP8266, and install.
-2. Under Tools>Port, make sure the correct port is selected.
+The CW01 xChip is the brains of the xSystem. This is where programs are uploaded to and ran from. You will always need to include the CW01 xChip in your assembly.
 
-> **Careful**: Make sure you select "Generic ESP8266 Module" not "Generic ESP8265 Module"
-
+![CW01 Chip](xinabox-images/CW01.png)

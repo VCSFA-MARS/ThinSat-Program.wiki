@@ -1,8 +1,8 @@
-## Installing Arduino IDE
+# Installing Arduino IDE
 
 The Arduino IDE is an open-source software for programming various electronic devices. IDE stands for "Integrated Development Environment", which means you can  write, test and upload your code all from the same place.
 
-1. Download and install from [Arduino.cc](https://www.arduino.cc/en/Main/Software)
+1. Download and install from [Arduino.cc](https://www.arduino.cc/en/Main/Software). Use the "Windows Installer" version.
 2. Follow the installer prompts. It may ask you for permission to install some drivers. Select 'Yes'.
 3. Launch Arduino after install.
 
@@ -12,19 +12,9 @@ The Arduino IDE is an open-source software for programming various electronic de
 
   If you have already used the Arduino IDE, your window may have different text. Arduino IDE starts up with the last program file open when you launch the program.
 
-# Take a Tour of Arduino IDE
 
-  The main features we will be using have toolbar buttons on the IDE.
 
-  * **Verify** - This button will check our program for errors and prepare the code for uploading.
-  * **Upload** - This will upload your program. Once the upload is completed, the xChips will reset and automatically start running your code!
-  * **Serial Monitor** - Allows you to interact with your xChips from your computer over a USB cable.
-  * **Program Editor Area** - Where you write your code.
-  * **Message Area** - Error messages and success messages from program verification and uploading are displayed here.
-
-  ![](arduino-ide-layout.png)
-
-## Setting up Arduino IDE for xChips
+# Install xChip Drivers
 
 XinaBox is not supported "out of the box" by the Arduino IDE. So we will have to install the drivers. Fortunately, it's easy to get up and running.
 
@@ -63,11 +53,11 @@ Type into the search bar `ESP8266` and you will find the ```esp8266 by ESP8266 C
 
 ![](xinabox-images/arduino-board-manager-installing.png)
 
-Under `Tools > Board`, select "Generic ESP8266 Module". If this option is not listed, go to "Board Manager" instead, search for ESP8266, and install.
-
-Under `Tools > Port`, make sure the correct port is selected.
+Start using the new drivers by going to `Tools > Board`, and selecting "Generic ESP8266 Module".
 
 > **Careful**: Make sure you select "Generic ESP8266 Module" not "Generic ESP8265 Module"
+
+When the time comes, select the port that your xChip is connected to under `Tools > Port`.
 
 ### Step 3 (Only for Windows 7 and Earlier)
 
@@ -77,4 +67,34 @@ Download the latest [FTDI drivers](https://github.com/xinabox/xIP01/blob/master/
 
 Once installation is complete, your computer should recognize the xChips when you connect by USB.
 
-That's it! Now it's time to install the [XinaBox libraries](Installing-xchip-libraries).
+# Install xChip Libraries
+
+To use XinaBox, we need to install a library for xChip module. A library is a toolkit for programmers, that includes a set of premade commands to make programming easier and more functional. You only need to install libraries once.
+
+The first library we will install is called xCore and it contains all the code that ties the xChip system together.
+
+## Step 1
+
+Download the library files below. Do not unzip them. 
+
+For Mac users, your default Safari settings may cause downloaded .ZIP files to be automatically unzipped. In that case, your .ZIP file was moved to your Trash Can, and you will need to retrieve it.
+
+[xCore Library](xinabox-libraries/xCore-master.zip)
+
+[xOD01 Library](xinabox-libraries/xOD01-master.zip)
+
+[xSW01 Library](xinabox-libraries/xSW01-master.zip)
+
+[xSL01 Library](xinabox-libraries/xSL01-master.zip)
+
+## Step 2
+
+In the Arduino IDE, select `Sketch > Include Library > Add .ZIP Library...`
+
+It will bring up a window that lets you browse your files. Browse to the location of your `xCore-master.zip` file. Select the file and click "Choose".
+
+![](xinabox-images/arduino-add-library-zip.png)
+
+Arduino will then import the library. To verify installation select `Sketch > Include Library` in the Arduino IDE toolbar and scroll to the bottom of the list. You should now see xCore listed.
+
+Repeat for all of the library files.
