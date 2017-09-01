@@ -1,10 +1,9 @@
-## xChips
+## xChip Labs
 
 * [Introduction](xchip-introduction)
-* [Setup and Install Arduino IDE](xchip-setup)
-* [Chip Glossary](chip-glossary)
-* [Installing Libraries](Installing-xchip-libraries)
+* [Installation and Set-Up](xchip-setup)
 * [xChip Programming Basics](xChip-Programming-Basics)
+* [Chip Glossary](chip-glossary)
 ***
 * [Lab 0: Blink!](xchip-lab-0)
 * [Lab 1: Hello World!](xchip-lab-1)
