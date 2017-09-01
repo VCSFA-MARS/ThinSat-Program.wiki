@@ -2,7 +2,7 @@
 
 
 
-| xChip |  Description    | XinaBox Links | Technical Datasheet |
+| xChip | Description | XinaBox Links | Technical Datasheet |
 |-------|------|-------------------|---------|
 | <img src="tutorial-images/CW01.png" width="300" align="center"> |**CW01**: WiFi module and processor| [Wiki](https://wiki.xinabox.cc/CW01) - [GitHub](https://github.com/xinabox/xCW01)| [None]   |
 | <img src="tutorial-images/OD01.png" width="300" align="center"> |**OD01**: OLED display  |[Wiki](https://wiki.xinabox.cc/OD01) - [GitHub](https://github.com/xinabox/xOD01) |  [None]  |
@@ -13,8 +13,13 @@
 | <img src="tutorial-images/SI01.jpg" width="300" align="center"> |**SI01**: Accelerometer    |[Wiki](https://wiki.xinabox.cc/SI01) - [GitHub](https://github.com/xinabox/xSI01)|  [None]    |
 | <img src="tutorial-images/SN01.jpg" width="300" align="center"> |**SN01**: GPS       | [Wiki](https://wiki.xinabox.cc/SN01) - [GitHub](https://github.com/xinabox/xSN01) | [None]    |
 | <img src="tutorial-images/CR03.jpg" width="300" align="center"> |**CR03**: Radio     | [Wiki](https://wiki.xinabox.cc/CR01) - [GitHub](https://github.com/xinabox/xCR01) |  [None]    |
-| <img src="tutorial-images/CR03.jpg" width="300" align="center"> |**NAME**: Battery      |Wiki - [GitHub]() |  [None]    |
+| <img src="tutorial-images/CR03.jpg" width="300" align="center"> |**PB04**: Battery   |[Wiki](https://wiki.xinabox.cc/PB04) - [GitHub](https://github.com/xinabox/xPB01) |  [None]    |
+
 
 ### Datasheets
 
 When working with electronics, the *datasheet* of the device becomes one of our most useful tools. A datasheet is a document that provides technical specifications and other key details for a product. In the case of our SL01 xChip, a datasheet may tell us the range of measurements, power requirements, or how it communicates with other devices. You don't need to know everything on a datasheet to use the component, but they can be helpful if you run into problems.
+
+### XinaBox Links
+
+Xinabox has created an assortment of resources for their hardware. They are not created or maintained by Virginia Space.
