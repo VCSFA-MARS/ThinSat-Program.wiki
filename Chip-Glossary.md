@@ -2,18 +2,18 @@
 
 
 
-| xChip | Description | XinaBox Links | Technical Datasheet |
-|-------|------|-------------------|---------|
-| <img src="tutorial-images/CW01.png" width="300" align="center"> |**CW01**: WiFi module and processor| [Wiki](https://wiki.xinabox.cc/CW01) - [GitHub](https://github.com/xinabox/xCW01)| [None]   |
-| <img src="tutorial-images/OD01.png" width="300" align="center"> |**OD01**: OLED display  |[Wiki](https://wiki.xinabox.cc/OD01) - [GitHub](https://github.com/xinabox/xOD01) |  [None]  |
-| <img src="tutorial-images/SW01.png" width="300" align="center"> |**SW01**: Weather sensor|[Wiki](https://wiki.xinabox.cc/SW01) - [GitHub](https://github.com/xinabox/xSW01) |  [BME280 Environmental Sensor](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf)  |
-| <img src="tutorial-images/SL01.png" width="300" align="center"> |**SL01**: Light sensor       |[Wiki](https://wiki.xinabox.cc/SL01) - [GitHub](https://github.com/xinabox/xSL01) | [Lux Sensor](https://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf) - [UV Sensor](http://www.vishay.com/docs/84304/veml6075.pdf) |
-| <img src="tutorial-images/IP01.png" width="300" align="center"> |**IP01**: USB Interface      |[Wiki](https://wiki.xinabox.cc/IP01) - [GitHub](https://github.com/xinabox/xIP01)  |  [None]    |
-| <img src="tutorial-images/OC01.jpg" width="300" align="center"> |**OC01**: Burn Wire     |[Wiki](https://wiki.xinabox.cc/OC01) - [GitHub](https://github.com/xinabox/xOC01) |  [PCA9536](http://www.ti.com/lit/ds/symlink/pca9536.pdf)    |
-| <img src="tutorial-images/SI01.jpg" width="300" align="center"> |**SI01**: Accelerometer    |[Wiki](https://wiki.xinabox.cc/SI01) - [GitHub](https://github.com/xinabox/xSI01)|  [None]    |
-| <img src="tutorial-images/SN01.jpg" width="300" align="center"> |**SN01**: GPS       | [Wiki](https://wiki.xinabox.cc/SN01) - [GitHub](https://github.com/xinabox/xSN01) | [None]    |
-| <img src="tutorial-images/CR03.jpg" width="300" align="center"> |**CR03**: Radio     | [Wiki](https://wiki.xinabox.cc/CR01) - [GitHub](https://github.com/xinabox/xCR01) |  [None]    |
-| <img src="tutorial-images/CR03.jpg" width="300" align="center"> |**PB04**: Battery   |[Wiki](https://wiki.xinabox.cc/PB04) - [GitHub](https://github.com/xinabox/xPB01) |  [None]    |
+xChip | Description | XinaBox Links | Technical Datasheet |
+------|-------------|---------------|---------------------|
+<img src="tutorial-images/CW01.png" width="300" align="center"> |**CW01**: WiFi module and processor| [Wiki (https://wiki.xinabox.cc/CW01) - [GitHub](https://github.com/xinabox/xCW01)| [None]  |
+<img src="tutorial-images/OD01.png" width="300" align="center"> |**OD01**: OLED display             |[Wiki](https://wiki.xinabox.cc/OD01) - [GitHub](https://github.com/xinabox/xOD01) | [None]  |
+<img src="tutorial-images/SW01.png" width="300" align="center"> |**SW01**: Weather sensor           |[Wiki](https://wiki.xinabox.cc/SW01) - [GitHub](https://github.com/xinabox/xSW01) |  BME280 Environmental Sensor](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf)  |
+<img src="tutorial-images/SL01.png" width="300" align="center"> |**SL01**: Light sensor             |[Wiki](https://wiki.xinabox.cc/SL01) - [GitHub](https://github.com/xinabox/xSL01) | [Lux Sensor](https://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf) - [UV Sensor](http://www.vishay.com/docs/84304/veml6075.pdf) |
+<img src="tutorial-images/IP01.png" width="300" align="center"> |**IP01**: USB Interface            |[Wiki](https://wiki.xinabox.cc/IP01) - [GitHub](https://github.com/xinabox/xIP01) | [None]  |
+<img src="tutorial-images/OC01.jpg" width="300" align="center"> |**OC01**: Burn Wire                |[Wiki](https://wiki.xinabox.cc/OC01) - [GitHub](https://github.com/xinabox/xOC01) | [PCA9536](http://www.ti.com/lit/ds/symlink/pca9536.pdf)    |
+<img src="tutorial-images/SI01.jpg" width="300" align="center"> |**SI01**: Accelerometer            |[Wiki](https://wiki.xinabox.cc/SI01) - [GitHub](https://github.com/xinabox/xSI01) | [None]  |
+<img src="tutorial-images/SN01.jpg" width="300" align="center"> |**SN01**: GPS                      | [Wiki](https://wiki.xinabox.cc/SN01) - [GitHub](https://github.com/xinabox/xSN01)| [None]  |
+<img src="tutorial-images/CR03.jpg" width="300" align="center"> |**CR03**: Radio                    | [Wiki](https://wiki.xinabox.cc/CR01) - [GitHub](https://github.com/xinabox/xCR01)| [None]  |
+<img src="tutorial-images/CR03.jpg" width="300" align="center"> |**PB04**: Battery                  |[Wiki](https://wiki.xinabox.cc/PB04) - [GitHub](https://github.com/xinabox/xPB01) | [None]  |
 
 
 ### Datasheets
