@@ -141,4 +141,6 @@ switch (variable){
 
 *UV Index*
 
-It is not possible to accurately calculate UV Index with the XinaBox chips. You can make estimations but the light sensor does not differentiate between different wavelengths so you will never have a true calculation. 
+It is not possible to accurately calculate UV Index with the XinaBox chips. You can make estimations but the light sensor does not differentiate between light intensities so you will never have a true calculation. 
+
+https://users.cs.jmu.edu/bernstdh/Web/CS159/pa1/Background_UltravioletIndex.pdf 
