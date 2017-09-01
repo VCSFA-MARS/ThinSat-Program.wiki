@@ -1,6 +1,23 @@
 To be filled
 
-# Table of Contents
+
+
+| xChip | Name | Description          | Technical Datasheet |
+|-------|------|-------------------|---------|
+| <img src="xinabox-images/CW01.png" width="300" align="center"> |CW01  | WiFi module and processor. | [xCore]   |
+| <img src="xinabox-images/OD01.png" width="300" align="center"> |OD01  | OLED display module.       | [xOD01]  |
+| <img src="xinabox-images/SW01.png" width="300" align="center"> |SW01  | Weather sensor module.     | [BME280 Environmental Sensor](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf)  |
+| <img src="xinabox-images/SL01.png" width="300" align="center"> |SL01  | Light sensor module.       | [Lux Sensor](https://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf) [UV Sensor](http://www.vishay.com/docs/84304/veml6075.pdf) |
+| <img src="xinabox-images/IP01.png" width="300" align="center"> |IP01  | USB Interface Module.      | [None]    |
+| <img src="xinabox-images/OC01.jpg" width="300" align="center"> |OC01 | Burn Wire     | [None]    |
+| <img src="xinabox-images/SI01.jpg" width="300" align="center"> |SI01 | USB Interface Module.      | [None]    |
+| <img src="xinabox-images/SN01.jpg" width="300" align="center"> |SN01 | USB Interface Module.      | [None]    |
+| <img src="xinabox-images/CR03.jpg" width="300" align="center"> |CR03 | USB Interface Module.      | [None]    |
+
+### Datasheets
+
+When working with electronics, the *datasheet* of the device becomes one of our most useful tools. A datasheet is a document that provides technical specifications and other key details for a product. In the case of our SL01 xChip, a datasheet may tell us the range of measurements, power requirements, or how it communicates with other devices. You don't need to know everything on a datasheet to use the component, but they can be helpful if you run into problems.
+
 
 ## [Controllers](#controllers-1)
 
@@ -52,7 +69,7 @@ current consumption than competing devices.
 
 ### Setup Tips
 
-You will need the [xLoader](https://github.com/xinabox/xLoader) to program your CR0x radio module. Be sure to download the appropriate [binary file for the specific frequency](https://github.com/xinabox/xLoader/releases/latest) you plan to use. 
+You will need the [xLoader](https://github.com/xinabox/xLoader) to program your CR0x radio module. Be sure to download the appropriate [binary file for the specific frequency](https://github.com/xinabox/xLoader/releases/latest) you plan to use.
 > Both the remote and ground station radio module will need to be flashed with the same binary file or they will not be able to communicate with each other.
 
 ### Key Features
@@ -88,9 +105,9 @@ To install the libraries please followed the guide provided on the [Arduino Webs
 
 ### General Description
 
-This ☒CHIP forms part of the core modules and is equipped with WiFi. 
+This ☒CHIP forms part of the core modules and is equipped with WiFi.
 
-The CW01 ☒CHIP is housed in an extremely compact 2U×2U ☒CHIP with three connection ports. 
+The CW01 ☒CHIP is housed in an extremely compact 2U×2U ☒CHIP with three connection ports.
 
 ## Key  Features
 
@@ -115,7 +132,7 @@ To install the ☒CHIP libraries please followed the guide provided on the [Ardu
 - Installation of the Arduino IDE 1.8.1 from the [Arduino Website](https://www.arduino.cc/en/main/software)
 - Installation of the [ESP8266 Arduino Core](https://github.com/esp8266/Arduino)
 - ☒CHIP [Core Library](https://github.com/xinabox/xCore)
-- ☒CHIP CW01 
+- ☒CHIP CW01
 
 
 

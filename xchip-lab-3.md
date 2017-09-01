@@ -16,7 +16,7 @@ Click your pieces together using the connector pieces. Again, the xChips can be 
 
 ## SW01: The Weather xChip
 
-Our SW01 xChip has many different capabilities--it can measure temperature, humidity, altitude and pressure. In the first lab we will take a pressure measurement and altitude calculation. 
+Our SW01 xChip has many different capabilities--it can measure temperature, humidity, altitude and pressure. In the first lab we will take a pressure measurement and altitude calculation.
 
 >The SW01 can tell us the air pressure from a range of 30000 to 110000 Pascals (Pa).
 
@@ -257,8 +257,3 @@ float xSW01::getAltitude(void){
 
 ```
 The code above is what our SL01 xChip uses to give us meters above sea level.
-
-
-### Technical Information
-
-The SW01 xChip makes use of the Bosch BME280 Environmental Sensor (the metal square in the middle of the chip). The datasheet can be found [here](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf).

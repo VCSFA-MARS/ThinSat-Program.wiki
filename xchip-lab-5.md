@@ -137,10 +137,3 @@ switch (variable){
     break;
 }
 ```
-
-## Deeper Understanding
-
-### Technical Information
-
-The datasheet for the SL01's UVA/UVB sensor can be found
-[here.](http://www.vishay.com/docs/84304/veml6075.pdf)

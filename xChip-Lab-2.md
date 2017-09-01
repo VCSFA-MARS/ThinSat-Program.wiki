@@ -145,10 +145,3 @@ Earlier in this lab, we mentioned how whether to execute a conditional statement
 
 *Evaluating a Boolean:*
 * `if(myBool==false)`, if the boolean variable called "myBool" is set as false
-
-
-### Datasheets
-
-When working with electronics, the *datasheet* of the device becomes one of our most useful tools. A datasheet is a document that provides technical specifications and other key details for a product. In the case of our SL01 xChip, a datasheet for its embedded light sensor may tell us the range of lux it can measure, its power requirements, or how it communicates with other devices. Take a look at the link below to familiarize yourself with datasheets. The sensors and components on our other xChips will have their own datasheets that we can view and use as well.
-
-[SL01 Lux Sensor Datasheet](http://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf)
