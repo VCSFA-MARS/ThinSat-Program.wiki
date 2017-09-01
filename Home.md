@@ -9,11 +9,12 @@ Bonus codes are for those who want to try more advanced programming and are pres
 ## xChips Contents:
 [Introduction](xchip-introduction)
 
-[Set Up and Install Arduino IDE for xChips](xchip-setup)
-
-[Install xChip Libraries](installing-xchip-libraries)
+[Installation and Set-Up](xchip-setup)
 
 [xChip Programming Basics](xChip-Programming-Basics)
+
+[xChip Glossary](chip-glossary)
+
 
 ***
 [Lab 0: Blink!](xchip-lab-0)
