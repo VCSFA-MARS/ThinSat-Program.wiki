@@ -20,6 +20,12 @@ xChip | Description | XinaBox Links | Technical Datasheet |
 
 When working with electronics, the *datasheet* of the device becomes one of our most useful tools. A datasheet is a document that provides technical specifications and other key details for a product. In the case of our SL01 xChip, a datasheet may tell us the range of measurements, power requirements, or how it communicates with other devices. You don't need to know everything on a datasheet to use the component, but they can be helpful if you run into problems.
 
+### Programmable Chips
+
+Both the WiFi ☒CHIP (CW01) and the LoRa radio ☒CHIP (CR03) are programmable. 
+* The CW01 is based on the ESP8266. The chip will be used and programmed with extensively in these tutorials. 
+* The CR03 is based on the ATmega328P, similar to Arduino Uno, program it by choosing “Arduino Pro or Pro Mini” -> "ATmega328 (5V, 16 MHz)”.
+
 ### XinaBox Links
 
 Xinabox has created an assortment of resources for their hardware. They are not created or maintained by Virginia Space.
