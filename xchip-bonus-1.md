@@ -16,7 +16,7 @@ Take IP01, CW01, and OD01 and click them together using the connectors.
 
 It should look something like this:
 
-![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
+![x-chip test assembly](tutorial-images/first-xchip-test.jpg)
 
 ## The Code
 
