@@ -17,7 +17,7 @@ Take IP01, CW01, and OD01 and click them together using the connectors.
 
 It should look something like this:
 
-![x-chip test assembly](xinabox-images/first-xchip-test.jpg)
+![x-chip test assembly](tutorial-images/first-xchip-test.jpg)
 
 Plug it into your USB port, which will power your circuit. The LEDs should flash momentarily while it boots up.
 
