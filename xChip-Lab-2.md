@@ -26,7 +26,7 @@ The SL01 visible light sensor can detect light from 3 lux to 220,000 lux.
 
 Can you think of an application where a light sensor would be useful?
 
-![SL01 Chip](xinabox-images/SL01.png)
+![SL01 Chip](tutorial-images/SL01.png)
 
 Sensors like these are practical for automatic lighting applications, such as street lights that automatically turn on at night and your cell phone's 'auto-brightness' feature.
 
