@@ -73,9 +73,9 @@ pin = BLUE;     // Redefine this pin a different color than the one above
 
 Press the Upload button to send the code to the xSystem. Once it has finished uploading, the CW01 should be flashing its LED green, and blue.
 
-This simple lab shows us how we can command electronics using a software program. Check out the Deeper Understanding section below to get some important explanations behind what we are doing. 
+This simple lab shows us how we can command electronics using a software program. Check out the Deeper Understanding section below to get some important explanations behind what we are doing.
 
-Continue to [Lab 1](xchip-lab-1) !
+Continue to [Lab 1](xchip-lab-1)!
 
 
 ## Deeper Understanding
@@ -101,7 +101,7 @@ Later we can say something like:
 
 ```Arduino
 int variable = 5;
-variable + 10; 
+variable + 10;
 ```
 
 and get `15` for an answer.

@@ -113,6 +113,8 @@ if (SL01.getLUX() < 150){       // If the lux level is less than 150
 
 Using the language of the code, the conditional statement is *"If the lux level is less than 150, then print "It's dark!""*. The question is *"Is the lux less than 150?"*, if *true* print *"It's dark!"*.
 
+Continue to [Lab 3](xchip-lab-3)!
+
 # Deeper Understanding
 
 ### Conditional Statements in Coding

@@ -220,3 +220,5 @@ If you switch to 'upload mode' (switch B) when the serial monitor is closed, the
 > 4. Reopen the serial monitor. IP01 blue LED will turn on.
 
 ***
+
+Continue to [Lab 5](xchip-lab-5)!

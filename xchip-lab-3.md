@@ -224,6 +224,8 @@ void loop() {
 ```
 Nice! Our OLED should now be simultaneously displaying pressure and altitude.
 
+Continue to [Lab 4](xchip-lab-4)!
+
 # Deeper Understanding
 
 ## For Loops
