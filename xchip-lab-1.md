@@ -77,7 +77,7 @@ OD01.clear();  // Sends a command to the OD01 to clear the display
 
 Next you will verify the code by pressing the blue arrow in the upper left corner of the Arduino IDE. After all of your errors (if any) are remedied, go ahead and upload the code to your xSystem.
 
-If you need a reminder about coding fundamentals, go back to [xChip Programming Basics](xChip-Programing-Basics.md).
+If you need a reminder about coding fundamentals, go back to [xChip Programming Basics](xChip-Programming-Basics.md).
 
 Great! If everything worked out you should see this and every 2 seconds the words should flicker:
 ![Hello World](tutorial-images/hello-world.png)
