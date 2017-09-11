@@ -17,6 +17,8 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 
 ***
+# Phase 1 xChip Coding
+
 [Lab 0: Blink!](xchip-lab-0)
 > [Bonus Code 0: Blue Fade](xchip-bonus-0)
 
@@ -34,15 +36,26 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 [Lab 5: UV Rays](xchip-lab-5)
 
-Lab 6: FlashTool
+[Lab Troubleshooting](troubleshooting)
 
-Lab 7: Data Dashboard
+*** 
+# Phase 1 Balloon Launch
 
-Lab 8: Radio Modules and Ground Station
+Launch Day Checklist
+
+FlashTool
+
+Blynk App
+
+Data Dashboard
+
+Radio Modules and Ground Station
+
+Launch Troubleshooting
 
 
 
-[Troubleshooting](troubleshooting)
+
 
 
 
