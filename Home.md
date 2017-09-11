@@ -1,22 +1,19 @@
 # Welcome to the ThinSat Lessons wiki!
 
-This is the homepage for the VCSFA/MARS XinaBox and ThinSat educational resources.
-
-Here you will find self-paced lessons and tutorials that serve as an introduction and basic training for using the ThinSat program's xChips.
-
-Bonus codes are for those who want to try more advanced programming and are presented as is.
-
-## Contents:
 [Introduction](xchip-introduction)
 
 [xChip Glossary](chip-glossary)
 
-***
 # Phase 1 xChip Coding
+
+Here you will find self-paced lessons and tutorials that serve as an introduction to programming using the xChips.
+Bonus codes are for those who want to try more advanced programming and are presented as is.
 
 [Installation and Set-Up](xchip-setup)
 
 [xChip Programming Basics](xChip-Programming-Basics)
+
+***
 
 [Lab 0: Blink!](xchip-lab-0)
 > [Bonus Code 0: Blue Fade](xchip-bonus-0)
@@ -42,19 +39,12 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 Launch Day Checklist
 
+Radio Modules and Ground Station
+
 FlashTool
 
 Blynk App
 
 Data Dashboard
 
-Radio Modules and Ground Station
-
 Launch Troubleshooting
-
-
-
-
-
-
-
