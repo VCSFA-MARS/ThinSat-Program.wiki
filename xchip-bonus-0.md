@@ -1,4 +1,4 @@
-# Bonus Lab 0: Blink!
+# Bonus Lab 0: Blue Fade!
 
 To perform this lab you will need:
 1. IP01 xChip- USB module
