@@ -53,15 +53,18 @@ Type into the search bar `ESP8266` and you will find the ```esp8266 by ESP8266 C
 
 ![](tutorial-images/arduino-board-manager-installing.png)
 
-Start using the new drivers by going to `Tools > Board`, and selecting "Generic ESP8266 Module".
+
+### Step 3
+Select the board we are working with by clicking `Tools` then `Board`
+
+This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Generic ESP8266`. Do not change any default settings.
 
 > **Careful**: Make sure you select "Generic ESP8266 Module" not "Generic ESP8265 Module"
 
-When the time comes, select the port that your xChip is connected to under `Tools > Port`.
 
-### Step 3 (Only for Windows 7 and Earlier)
+### Step 4 (Only for Windows 7 and Old Macs)
 
-If you are a using Windows 7 or earlier, you will likely need FTDI drivers. These drivers allow the USB control chip in the xChip USB interface to talk to your computer.
+If you are a using Windows 7 or earlier or an older Mac, you will likely need FTDI drivers. These drivers allow the USB control chip in the xChip USB interface to talk to your computer.
 
 Download the latest [FTDI drivers](https://github.com/xinabox/xIP01/blob/master/drivers/FTDI%20Driver%20(CDM_v2.12.00_WHQL_Certified).exe) and install them. Windows 7 users may need to "Run as Administrator"
 
@@ -101,7 +104,7 @@ Repeat for all of the library files.
 
 
 ## Configuring Ports
-1. Open Arduino IDE.
+1. Open Arduino IDE and plug your IP01 xChip in.
 
 2. Select the port the xChip is connected to by clicking the `Tools` menu and selecting `Port`.
   This will bring up a list of available connections.
@@ -111,7 +114,3 @@ Repeat for all of the library files.
   Click the port so that your Arduino IDE knows at which USB port to look for your xSystem. Now we need to tell it what kind of board it's going to see.
 
   > **NOTE:** If you plug your Arduino into a different USB Port later, the IDE may not know where your xSystem is anymore and you will have to redo this step. This is a common troubleshooting problem.
-
-3. Select the board we are working with by clicking `Tools` then `Board`
-
-  This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Generic ESP8266`. Do not change any default settings.
