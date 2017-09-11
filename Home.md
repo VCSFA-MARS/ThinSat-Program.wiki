@@ -6,18 +6,17 @@ Here you will find self-paced lessons and tutorials that serve as an introductio
 
 Bonus codes are for those who want to try more advanced programming and are presented as is.
 
-## xChips Contents:
+## Contents:
 [Introduction](xchip-introduction)
+
+[xChip Glossary](chip-glossary)
+
+***
+# Phase 1 xChip Coding
 
 [Installation and Set-Up](xchip-setup)
 
 [xChip Programming Basics](xChip-Programming-Basics)
-
-[xChip Glossary](chip-glossary)
-
-
-***
-# Phase 1 xChip Coding
 
 [Lab 0: Blink!](xchip-lab-0)
 > [Bonus Code 0: Blue Fade](xchip-bonus-0)
