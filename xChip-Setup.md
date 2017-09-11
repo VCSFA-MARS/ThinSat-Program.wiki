@@ -8,7 +8,7 @@ The Arduino IDE is an open-source software for programming various electronic de
 
   You will see a programming window with an empty program template. This is the basic required structure of the Arduino language.
 
-  ![Arduino IDE with a new program in the editor window](new-program-window.png)
+  ![Arduino IDE with a new program in the editor window](tutorial-images/new-program-window.png)
 
   If you have already used the Arduino IDE, your window may have different text. Arduino IDE starts up with the last program file open when you launch the program.
 
@@ -25,7 +25,7 @@ Ensure that Arduino IDE is open. On Windows computers click on `File > Preferenc
 
 This will bring up the preferences pane:
 
-![](xinabox-images/arduino-preferences.png)
+![](tutorial-images/arduino-preferences.png)
 
 Now click on the "Additional Board Manager URLs" item, which will bring up a small editing window. Add the following URL to the list.
 
@@ -33,7 +33,7 @@ Now click on the "Additional Board Manager URLs" item, which will bring up a sma
 
 Your window should look something like this:
 
-![](xinabox-images/arduino-preferences-board-manager.png)
+![](tutorial-images/arduino-preferences-board-manager.png)
 
 Click OK to add the URL and click OK to accept the changes to your Arduino IDE's preferences.
 
@@ -43,15 +43,15 @@ Now that the Arduino IDE knows where to look for the xChip drivers, it's time to
 
 Click on ```Tools > Board```
 
-![](xinabox-images/arduino-tools-board.png)
+![](tutorial-images/arduino-tools-board.png)
 
 Select the `Boards Manager...` from the top of the list.
 
-![](xinabox-images/arduino-board-manager.png)
+![](tutorial-images/arduino-board-manager.png)
 
 Type into the search bar `ESP8266` and you will find the ```esp8266 by ESP8266 Community``` item, select `Install` to install the driver.
 
-![](xinabox-images/arduino-board-manager-installing.png)
+![](tutorial-images/arduino-board-manager-installing.png)
 
 Start using the new drivers by going to `Tools > Board`, and selecting "Generic ESP8266 Module".
 
@@ -75,7 +75,7 @@ The first library we will install is called xCore and it contains all the code t
 
 ## Step 1
 
-Download the library files below. Do not unzip them. 
+Download the library files below. Do not unzip them.
 
 For Mac users, your default Safari settings may cause downloaded .ZIP files to be automatically unzipped. In that case, your .ZIP file was moved to your Trash Can, and you will need to retrieve it.
 
@@ -93,8 +93,25 @@ In the Arduino IDE, select `Sketch > Include Library > Add .ZIP Library...`
 
 It will bring up a window that lets you browse your files. Browse to the location of your `xCore-master.zip` file. Select the file and click "Choose".
 
-![](xinabox-images/arduino-add-library-zip.png)
+![](tutorial-images/arduino-add-library-zip.png)
 
 Arduino will then import the library. To verify installation select `Sketch > Include Library` in the Arduino IDE toolbar and scroll to the bottom of the list. You should now see xCore listed.
 
 Repeat for all of the library files.
+
+
+## Configuring Ports
+1. Open Arduino IDE.
+
+2. Select the port the xChip is connected to by clicking the `Tools` menu and selecting `Port`.
+  This will bring up a list of available connections.
+    * Windows users are looking for something like `COM4`
+    * Mac users should have something like `/dev/cu.usbmodem1411411`
+
+  Click the port so that your Arduino IDE knows at which USB port to look for your xSystem. Now we need to tell it what kind of board it's going to see.
+
+  > **NOTE:** If you plug your Arduino into a different USB Port later, the IDE may not know where your xSystem is anymore and you will have to redo this step. This is a common troubleshooting problem.
+
+3. Select the board we are working with by clicking `Tools` then `Board`
+
+  This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Generic ESP8266`. Do not change any default settings.

@@ -13,29 +13,17 @@ Let's put together our first xSystem!
 
 Take IP01, CW01, and OD01 and click them together using the connectors.
 
-  > **NOTE:** Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." Some versions of the module will have the switches on the back side of the chip. We will learn more about this later.
-
 It should look something like this:
 
 ![x-chip test assembly](tutorial-images/first-xchip-test.jpg)
 
 Plug it into your USB port, which will power your circuit. The LEDs should flash momentarily while it boots up.
 
-## Configuring the Arduino IDE
-1. Open Arduino IDE.
+## Switches
+Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." Some versions of the module will have the switches on the back side of the chip. Having the switches incorrectly configured is a common troubleshooting issue. 
 
-2. Select the port the xChip is connected to by clicking the `Tools` menu and selecting `Port`.
-  This will bring up a list of available connections.
-    * Windows users are looking for something like `COM4`
-    * Mac users should have something like `/dev/cu.usbmodem1411411`
+![Switchy switches](tutorial-images/banddce.jpg)
 
-  Click the port so that your Arduino IDE knows at which USB port to look for your xSystem. Now we need to tell it what kind of board it's going to see.
-
-  > **NOTE:** If you plug your Arduino into a different USB Port later, the IDE may not know where your xSystem is anymore and you will have to redo this step.
-
-3. Select the board we are working with by clicking `Tools` then `Board`
-
-  This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Generic ESP8266`. Do not change any default settings.
 
 ## Our First Code
 
