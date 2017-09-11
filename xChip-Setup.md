@@ -41,26 +41,24 @@ Click OK to add the URL and click OK to accept the changes to your Arduino IDE's
 
 Now that the Arduino IDE knows where to look for the xChip drivers, it's time to add them.
 
-Click on ```Tools > Board```
+Click on ```Tools > Board > Boards Manger... ```
 
-![](tutorial-images/arduino-tools-board.png)
 
-Select the `Boards Manager...` from the top of the list.
+![](tutorial-images/board-selection.png)
 
-![](tutorial-images/arduino-board-manager.png)
-
-Type into the search bar `ESP8266` and you will find the ```esp8266 by ESP8266 Community``` item, select `Install` to install the driver.
+The Boards Manager window will pop up. Type into the search bar `ESP8266` and you will find the ```esp8266 by ESP8266 Community``` item, select `Install` to install the driver.
 
 ![](tutorial-images/arduino-board-manager-installing.png)
 
 
 ### Step 3
-Select the board we are working with by clicking `Tools` then `Board`
+Select the board we are working with by clicking `Tools > Board`
 
 This will bring up  a list of all the different Arduino boards the IDE supports. In our case, we want `Generic ESP8266`. Do not change any default settings.
 
 > **Careful**: Make sure you select "Generic ESP8266 Module" not "Generic ESP8265 Module"
 
+![](tutorial-images/board-selection.png)
 
 ### Step 4 (Only for Windows 7 and Old Macs)
 
@@ -80,7 +78,7 @@ The first library we will install is called xCore and it contains all the code t
 
 Download the library files below. Do not unzip them.
 
-For Mac users, your default Safari settings may cause downloaded .ZIP files to be automatically unzipped. In that case, your .ZIP file was moved to your Trash Can, and you will need to retrieve it.
+> For Mac users, your default Safari settings may cause downloaded .ZIP files to be automatically unzipped. In that case, your .ZIP file was moved to your Trash Can, and you will need to retrieve it.
 
 [xCore Library](xinabox-libraries/xCore-master.zip)
 
@@ -92,9 +90,11 @@ For Mac users, your default Safari settings may cause downloaded .ZIP files to b
 
 ## Step 2
 
-In the Arduino IDE, select `Sketch > Include Library > Add .ZIP Library...`
+1. In the Arduino IDE, select `Sketch > Include Library > Add .ZIP Library...` Browse to the location of your `xCore-master.zip` file.
+2. Select the file and click "Choose". This will add the Zip file to your library.
 
-It will bring up a window that lets you browse your files. Browse to the location of your `xCore-master.zip` file. Select the file and click "Choose".
+Repeat for the other three “master” files. 
+
 
 ![](tutorial-images/arduino-add-library-zip.png)
 
