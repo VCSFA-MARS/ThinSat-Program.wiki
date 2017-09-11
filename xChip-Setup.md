@@ -98,10 +98,7 @@ Repeat for the other three “master” files.
 
 ![](tutorial-images/arduino-add-library-zip.png)
 
-Arduino will then import the library. To verify installation select `Sketch > Include Library` in the Arduino IDE toolbar and scroll to the bottom of the list. You should now see xCore listed.
-
-Repeat for all of the library files.
-
+Arduino will then import the library. To verify installation select `Sketch > Include Library` in the Arduino IDE toolbar and scroll to the bottom of the list. 
 
 ## Configuring Ports
 1. Open Arduino IDE and plug your IP01 xChip in.
