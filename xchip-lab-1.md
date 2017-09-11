@@ -148,7 +148,7 @@ The text looks about the same, but now a new line is printed every one second in
 
 > **TRY IT:** Try changing the delay time to larger numbers and smaller numbers to see how it affects the xChip.
 
->***THINK ABOUT IT:*** When do you think it would be advantageous to have a scrolling text output? When you think we would only want line of text at a time?
+>***THINK ABOUT IT:*** When do you think it would be advantageous to have a scrolling text output? When do you think we would only want one line of text at a time?
 
 ### Display Your Name
 
