@@ -60,11 +60,15 @@ This will bring up  a list of all the different Arduino boards the IDE supports.
 
 ![](tutorial-images/board-selection.png)
 
-### Step 4 (Only for Windows 7 and Old Macs)
+### Step 4
 
-If you are a using Windows 7 or earlier or an older Mac, you will likely need FTDI drivers. These drivers allow the USB control chip in the xChip USB interface to talk to your computer.
+Now we will install drivers that allow the USB interface chip in the xChip USB interface to talk to your computer.
 
-Download the latest [FTDI drivers](https://github.com/xinabox/xIP01/blob/master/drivers/FTDI%20Driver%20(CDM_v2.12.00_WHQL_Certified).exe) and install them. Windows 7 users may need to "Run as Administrator"
+Download the latest [FTDI Virtual COM Port Drivers](http://www.ftdichip.com/Drivers/VCP.htm) and install them.
+
+Select the appropriate driver package for your combination of operating system and hardware. Download the driver installer, open it, and follow the installation prompts.
+
+Windows 7 users may need to right click the installer and select "Run as Administrator" to allow the installer to run. 
 
 Once installation is complete, your computer should recognize the xChips when you connect by USB.
 
