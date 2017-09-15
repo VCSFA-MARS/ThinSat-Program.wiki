@@ -4,13 +4,21 @@ WIP
 
 Problem: error: espcomm_upload_mem failed
 
-Cause: The Arduino IDE cannot upload to the xChip, because the xSystem is in the wrong configuration.
+Cause: The Arduino IDE cannot upload to the xChip.
 
 Solution 1: Make sure the IP01 (USB Module) switches are in the proper configuration for uploading. The top switch should be on `B` the bottom switch should be on `DCE`. 
 
 Solution 2: Make sure the correct port is selected under `tools`.
 
-Solution 3: Try a hard reset. Unplug your xSystem, wait a second and plug it back in. 
+Solution 3: Try a different USB port. 
+
+Solution 4: Restart Arduino IDE.
+
+Solution 5: Restart your computer.
+
+Solution 6: Try a different IP01 xChip that is known to work. If this works, you may have a faulty IP01 xChip.
+
+Solution 7: Try a different CW01 xChip that is known to work. If this works, you may have a faulty CW01 xChip.
 
 ***
 
