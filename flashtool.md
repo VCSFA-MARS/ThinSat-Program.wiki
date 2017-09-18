@@ -52,3 +52,5 @@ Jump to [Configure the CW01 for Data Upload](Configure-the-CW01) to learn how to
 ## Troubleshooting
 
 The most common issue after drivers is incorrect switch settings on the IP01. Not to worry, if you clicked Flash and the process didn’t start, you can simply flip the IP01 switches while it is plugged in. As soon as the switches are in “B” and “DCE” the flash process will begin.
+
+![](tutorial-images/flashtool-fix-switch-live.gif)
