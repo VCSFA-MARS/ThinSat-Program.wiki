@@ -43,6 +43,8 @@ Radio Modules and Ground Station
 
 [FlashTool](flashtool)
 
+[Configure CW01 for Data Upload](configure-the-CW01)
+
 Blynk App
 
 Data Dashboard
