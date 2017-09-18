@@ -52,6 +52,8 @@ While the blue LED is on, your CW01 is creating its own WiFi hotspot for you. Yo
 2. Select the XINABOX WiFi network.
 
    Your device will connect to the CW01. After connection is established, you will be prompted for a password.
+
+   If your CW01's blue LED went out (left Configuration Mode) before you were able to connect, don't worry. Just power cycle your xChips and try again.
    
 3. Enter `password` in the Password field and join the network. 
 
@@ -171,5 +173,4 @@ Congratulations! You have an active connection to the Data Dashboard.
 Creating a ground station with your CW01 and your CR03
 
 Viewing your data on the Data Dashboard
-
 
