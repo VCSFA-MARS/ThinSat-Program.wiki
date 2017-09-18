@@ -1,83 +1,52 @@
-To perform this lab you will need:
+# Flashing Your xChips to Work With the Data Dashboard
 
-1. IP01 xChip- USB module
-2. CW01 xChip- WiFi module and processor
-3. SL01 xChip- Visible light and UVA/UVB sensor
-4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
-5. 3 Connector pieces
+To connect your XinaBox kit to the Data Dashboard, you will need to load a special program, or “firmware,” onto your CW01. This program automatically gathers readings from any connected xChips and attempts to upload them to the server over a WiFi connection. 
 
-***
+The process of loading firmware onto the CW01 module is called “Flashing” the chip, a term that comes from the old days of microprocessors and ICs. With the tools provided, this is a simple, painless process. Let’s get started!
 
-The FlashTool is developed by XinaBox Inc. Please review their website for full support. LINK
+## Preparing to Flash your xChips
 
-## Assembly
+First, it is important you followed all the steps in “Setting up your xChips,” especially the installation of the FTDI drivers. The most common and frustrating errors are usually driver related.
 
-Click your pieces together using the connector pieces.
+Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
 
-![Lab 6 Setup](tutorial-images/lab-6-setup.jpg)
+## Assemble your XinaBox xChips for Flashing:
 
-## Install the XinaBox FlashTool
-> Currently the FlashTool only works on Windows Machines
+Only two xChips are needed for flashing:
 
-1. Download [xinaboxFlashTool.exe](https://github.com/xinabox/FlashTool/releases/latest).
-2. Install the program and any drivers required.
+* IP01
+* CW01
 
-## Flash
-Flashing is a way to upload premade software and instructions directly to the 'brain' of your xChips. The FlashTool sets up a
+Click them together securely. Since we are programming the CW01, we need to put the switches on the IP01 into “programming mode,” which means “B” and “DCE.” This is the same setup we used for Lab 0.
 
-![FlashTool Screencap](tutorial-images/flashtool-cap.jpg)
+![IP01 and CW01 connected with switches in B and DCE](tutorial-images/flashtool-hardware.jpg)
 
-1. Open the FlashTool program.
-2. Plug your xSystem in to any USB port.
-3. Select the port that your xSystem is connected to.
-4. Click `Flash` and wait for the green status bar
+## Flashing your xChip
 
+![Animation of the FlashTool](tutorial-images/FlashTool-Start-Flash.gif)
 
-## Connect to the Internet
+1. Launch xinaboxFlashTool.exe
 
+   Your computer may ask you if you trust the application. Proceed to the tool. 
 
+1. Plug your IP01 into a USB port on your computer
 
+   The FlashTool will detect the xChip and populate the COM port dropdown.
 
+1. Select “XINABOX” from the dropdown.
 
+   This is the firmware for sending data to the Data Dashboard servers. The other options are for another lesson.
 
+1. With the COM port selected and the XINABOX firmware selected, click the “Flash” button.
 
-Click Flash
+   If everything worked, you will see your CW01’s MAC address populate the field in the FlashTool and the progress bar should begin to animate. Flashing the chip may take up to 2 minutes.
 
-Wait for the green bar to complete
+1. Once complete, you will see a green checkmark in the lower left-hand corner of the FlashTool window.
 
-Unplug ☒IP01 and ☒CW01
+   That’s it, you’re done! Now your CW01 is set up for lab work or to be a ground station for a balloon mission.
 
-Configuration Steps:
+Jump to “Configuring your CW01 for Data Upload” to learn how to connect your xChips to WiFi and start uploading your data to the Data Dashboard!
 
-Video 4m12s-8m33s
+## Troubleshooting
 
-These steps can also be used to reconfigure the ☒CW01 to - for example - new coordinates or new WiFi
-
-Insert into USB power source
-Within 3 minutes, connect to the ☒CW01, connect a device to WiFi AP: XINABOX_<number>. Password is password
-On some devices a captive portal will show up, but if doesn’t, simply browse to http://192.168.4.1
-Follow the configuration screens and for better usage, complete all fields as accurate as possible
-Note: You must fill in DeviceName and Index, otherwise you will not see any data
-
-Dashboard Steps:
-
-Video 8m33s-
-
-Watch the video at least the first 1-2 min
-Notes:
-LEDs:
-
-Solid 🔵 means hotspot active, waiting for your connection to XINABOX_<number>. Timeout after 3 min.
-Solid 🍏 means that the WiFi is connected
-Flashing 🔴 means lost WiFi connectivity
-Flashing 🔵 means conectivity to our MQTT server is lost
-USB Driver
-
-If you have issues with USB drivers for the ☒IP01, then go here ☒IP01, and install the driver from the drivers folder.
-
-WiFi Connection
-
-Since the ☒CW01 doesn't have a keyboard and a screen, and still needs to be configured, the ☒CW01 will initiate an access point or hotspot allowing you to configure the unit.
-Certain devices doesn't like to connect to a hotspot without a password, so we have given a simple password. Since the ☒CW01 doesn't connect to the internet during this process, there are no security risk in this phase.
-The ☒CW01 only supports WPA/WPA2 Personal, which means just a Password. We are working on WPA/WPA2 Enterprise, where both Username and Password is used.
-While every effort has been made to avoid security issues, such as disabling Over The Air update (for now), no warranty can be given.
+The most common issue after drivers is incorrect switch settings on the IP01. Not to worry, if you clicked Flash and the process didn’t start, you can simply flip the IP01 switches while it is plugged in. As soon as the switches are in “B” and “DCE” the flash process will begin.
