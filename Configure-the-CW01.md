@@ -110,6 +110,9 @@ The other fields are not required, but it is nice to fill them in.  Note that al
 
 Fill out the fields and click "Save" at the bottom of the page. You may have to scroll down to see the "Save" option.
 
+![CW01 Configured for Morehead State University with GPS coordinates for the Space Science Center](tutorial-images/cw01-config-device-config.png)
+
+
 ### Configure Blynk
 
 Once you save Device Configuration, you will come to a menu with fewer options.
