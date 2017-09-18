@@ -47,7 +47,7 @@ Click them together securely. Since we are programming the CW01, we need to put 
 
    That’s it, you’re done! Now your CW01 is set up for lab work or to be a ground station for a balloon mission.
 
-Jump to “Configuring your CW01 for Data Upload” to learn how to connect your xChips to WiFi and start uploading your data to the Data Dashboard!
+Jump to [Configure the CW01 for Data Upload](Configure-the-CW01) to learn how to connect your xChips to WiFi and start uploading your data to the Data Dashboard!
 
 ## Troubleshooting
 
