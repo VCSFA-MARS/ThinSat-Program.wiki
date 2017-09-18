@@ -39,7 +39,7 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 Launch Day Checklist
 
-[Radio Modules and Ground Station]
+[[Radio Modules and Ground Station]]
 
 [FlashTool](flashtool)
 
