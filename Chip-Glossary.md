@@ -13,7 +13,7 @@ xChip | Description | XinaBox Links | Technical Datasheet |
 <img src="tutorial-images/SI01.jpg" width="300" align="center"> |**SI01**: Accelerometer, Gyroscope and Magnetometer. aka 9 degrees of freedom| [Wiki](https://wiki.xinabox.cc/SI01) - [GitHub](https://github.com/xinabox/xSI01) | [LMS9DS1](http://www.st.com/content/ccc/resource/technical/document/datasheet/1e/3f/2a/d6/25/eb/48/46/DM00103319.pdf/files/DM00103319.pdf/jcr:content/translations/en.DM00103319.pdf)  |
 <img src="tutorial-images/SN01.jpg" width="300" align="center"> |**SN01**: GPS                      | [Wiki](https://wiki.xinabox.cc/SN01) - [GitHub](https://github.com/xinabox/xSN01) | [L80](https://store.comet.bg/download-file.php?id=7292)  |
 <img src="tutorial-images/CR03.jpg" width="300" align="center"> |**CR03**: Radio                    | [Wiki](https://wiki.xinabox.cc/CR01) - [GitHub](https://github.com/xinabox/xCR03) | [RFM95](http://www.hoperf.com/upload/rf/RFM95_96_97_98W.pdf)  |
-<img src="tutorial-images/CR03.jpg" width="300" align="center"> |**PB04**: Battery                  | [Wiki](https://wiki.xinabox.cc/PB04) - [GitHub](https://github.com/xinabox/xPB01) | [None]  |
+<img src="tutorial-images/PB04.jpg" width="300" align="center"> |**PB04**: Battery                  | [Wiki](https://wiki.xinabox.cc/PB04) - [GitHub](https://github.com/xinabox/xPB01) | [INA199](http://www.ti.com/lit/ds/symlink/ina199.pdf)  |
 
 
 ### Datasheets
