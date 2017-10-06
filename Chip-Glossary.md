@@ -5,7 +5,7 @@
 xChip | Description | XinaBox Links | Technical Datasheet |
 ------|-------------|---------------|---------------------|
 <img src="tutorial-images/CW01.png" width="300" align="center"> |**CW01**: WiFi module and processor| [Wiki](https://wiki.xinabox.cc/CW01) - [GitHub](https://github.com/xinabox/xCW01) | [ESP8266](https://cdn-shop.adafruit.com/product-files/2471/0A-ESP8266__Datasheet__EN_v4.3.pdf)  |
-<img src="tutorial-images/OD01.png" width="300" align="center"> |**OD01**: OLED display             | [Wiki](https://wiki.xinabox.cc/OD01) - [GitHub](https://github.com/xinabox/xOD01) | [None]  |
+<img src="tutorial-images/OD01.png" width="300" align="center"> |**OD01**: OLED display             | [Wiki](https://wiki.xinabox.cc/OD01) - [GitHub](https://github.com/xinabox/xOD01) | [SSD1780](https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf)  |
 <img src="tutorial-images/SW01.png" width="300" align="center"> |**SW01**: Weather sensor           | [Wiki](https://wiki.xinabox.cc/SW01) - [GitHub](https://github.com/xinabox/xSW01) | [BME280 Environmental Sensor](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf)  |
 <img src="tutorial-images/SL01.png" width="300" align="center"> |**SL01**: Light sensor             | [Wiki](https://wiki.xinabox.cc/SL01) - [GitHub](https://github.com/xinabox/xSL01) | [Lux Sensor](https://media.digikey.com/pdf/Data%20Sheets/Austriamicrosystems%20PDFs/TSL4531.pdf) - [UV Sensor](http://www.vishay.com/docs/84304/veml6075.pdf) |
 <img src="tutorial-images/IP01.png" width="300" align="center"> |**IP01**: USB Interface            | [Wiki](https://wiki.xinabox.cc/IP01) - [GitHub](https://github.com/xinabox/xIP01) | [None]  |
