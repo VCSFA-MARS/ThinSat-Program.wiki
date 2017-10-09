@@ -3,9 +3,9 @@
 This tutorial will show you how to download the drivers, tools, and firmware you will need to get up and running. If that sounds like a lot, don't worry. We only need these few things:
 
 1. [USB Drivers](#usb-drivers), to let you program your XinaBox chips
-2. [Firmware Updater for the XinaBox Wi-Fi chip (called FlashTool)](#download-flashtool)
-3. Firmware Updater for the XinaBox Radio Module (called XLoader)
-4. Firmware files for the Radio Modules (lets you select the frequency you use)
+2. [Firmware Updater for the XinaBox Wi-Fi chip](#download-flashtool) (called FlashTool)
+3. [Firmware Updater for the XinaBox Radio Module](#download-xloader) (called XLoader)
+4. [Firmware files for the Radio Modules](download-firmware-files) (lets you select the frequency you use)
 
 # USB Drivers
 
@@ -19,13 +19,12 @@ The XinaBox kit uses a special USB interface chip called the IP01 for power and 
 
 That's it for drivers!
 
-
 # Download FlashTool
 
 Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
 
 
-# xLoader - Firmware Updater for the XinaBox Radio Module (called XLoader)
+# Download xLoader
 
 
-# Firmware files for the Radio Modules (lets you select the frequency you use)
+# Download Firmware Files
