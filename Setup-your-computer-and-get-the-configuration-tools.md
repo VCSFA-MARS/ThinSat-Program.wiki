@@ -23,3 +23,10 @@ That's it for drivers!
 # FlashTool - Firmware Updater for the XinaBox Wi-Fi chip
 
 Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
+
+
+
+
+# xLoader - Firmware Updater for the XinaBox Radio Module (called XLoader)
+# Firmware files for the Radio Modules (lets you select the frequency you use)
+
