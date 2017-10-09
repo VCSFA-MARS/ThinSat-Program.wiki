@@ -1,4 +1,4 @@
-# Getting the tools you need 
+# Getting the Tools You Need 
  
 This tutorial will show you how to download the drivers, tools, and firmware you will need to get up and running. If that sounds like a lot, don't worry. We only need these few things: 
  
