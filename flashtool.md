@@ -1,6 +1,8 @@
 # What is the FlashTool?
 
-The FlashTool is a premade program loaded onto your XSystem, that once loaded and configured, will automatically gather data and send it over WiFi to the Data Dashboard.
+The FlashTool programs the CW01 xChip to gather data from all of the sensors and send it over WiFi to the Data Dashboard.
+
+The process of using the FlashTool is called 'Flashing'.
 
 ## Assemble your XinaBox xChips for Flashing:
 
@@ -42,7 +44,7 @@ Now we need to download the [latest version of the FlashTool](https://github.com
 
 1. Select “XINABOX” from the dropdown.
 
-   This is the firmware for sending data to the Data Dashboard servers. The other options are not relevant. 
+   This is the firmware for sending data to the Data Dashboard servers. The other options are not relevant.
 
 1. With the COM port selected and the XINABOX firmware selected, click the “Flash” button.
 
