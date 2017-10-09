@@ -32,6 +32,11 @@ XinaBox has made a special tool for flashing the radio modules that makes this a
 
 1. Download the latest version of the `xLoader.zip` programming tool from the [XinaBox GitHub Repository](https://github.com/xinabox/xLoader/releases/latest) .
 
+2. Download the file `xLoader.zip` 
+
+3. Unzip xLoader.zip. You will now have a folder called xLoader
+# Download Firmware Files
+
    When you follow the link above, you will notice that there are many files listed with names like `CR03_BootCamp_Firmware_V1.200_20170813_913.0MHz.hex`
    
    These are the firmware files that let you select which frequency your CR03 Radio Module will use. If you are going to fly more than one balloon mission at once, you can flash each pair of CR03s with a different firmware file to make sure they can run at the same time without confusing each other.
@@ -44,4 +49,3 @@ XinaBox has made a special tool for flashing the radio modules that makes this a
 
 
 
-# Download Firmware Files
