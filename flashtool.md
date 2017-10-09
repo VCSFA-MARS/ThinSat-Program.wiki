@@ -10,12 +10,12 @@ To perform the setup you will need:
 1. IP01 xChip- USB module
 2. CW01 xChip- WiFi module and processor
 3. OD01 xChip- OLED display module
-4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
-5. SL01 xChip- Light Sensor
-5. 5 Connector pieces
+5. 2 Connector pieces
+
+After flashing, you can add sensors, and the CW01 will automatically pull data from them!
 ***
 
-![Total Setup](tutorial-images/5-chips.jpg)
+![Flash Setup](tutorial-images/hello-world.png)
 
 Click these chips together securely and you're ready to get going!
 
@@ -34,15 +34,16 @@ Now we need to download the [latest version of the FlashTool](https://github.com
 
 ![Animation of the FlashTool](tutorial-images/FlashTool-Start-Flash.gif)
 
-1. Launch xinaboxFlashTool.exe
+1. Launch `xinaboxFlashTool.exe`
 
    Your computer may ask you if you trust the application. Say yes and proceed to the tool.
 
-1. Plug your IP01 into a USB port on your computer
+1. Plug your xSystem into a USB port on your computer
 
-   The FlashTool will detect the xChip and populate the COM port dropdown.
+   The FlashTool will detect the xChips and populate the COM port dropdown.
+   > If this doesn't work, try other USB ports
 
-1. Select “XINABOX” from the dropdown.
+1. Select `XINABOX` from the dropdown.
 
    This is the firmware for sending data to the Data Dashboard servers. The other options are not relevant.
 
