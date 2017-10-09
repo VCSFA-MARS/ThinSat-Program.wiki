@@ -31,26 +31,15 @@ Your IP01 switches need to be in a different position than the CW01 for programm
 
 ![A and DCE](tutorial-images/aanddce.jpeg)
 
-
 ## Programming the CR03
 
-Your CR03 radio modules come with no program loaded. Before you can use them, you will need to "flash" them with a program that tells them what frequency to use and how to communicate with the xChips. Both of your CR03 xChips need the same frequency to work together.
-
-XinaBox has made a special tool for flashing the radio modules that makes this an easy process.
-
-1. Download the latest version of the [xLoader.zip ](https://github.com/xinabox/xLoader/releases/latest) programming tool from the XinaBox GitHub Repository.
-
-   When you follow the link above, you will notice that there are many files listed with names like `CR03_BootCamp_Firmware_V1.200_20170813_913.0MHz.hex`
-
-   These are the firmware files that let you select which frequency your CR03 Radio Module will use. If you are going to fly more than one balloon mission at once, you can flash each pair of CR03s with a different firmware file to make sure they can run at the same time without confusing each other.
-
-2. Download a firmware file for the frequency you want to use and XLoader.zip.
+[Download xLoader](https://github.com/VCSFA-MARS/ThinSat-Program/wiki/configuration-tools#download-xloader) and the [firmware files](https://github.com/VCSFA-MARS/ThinSat-Program/wiki/configuration-tools#download-firmware-files) you are using if you haven't already done so.
+  
+1. Unzip XLoader.zip and open the XLoader folder you extracted.
 
   ![](tutorial-images/xloader-demo.gif)
 
-3. Unzip XLoader.zip and open the XLoader folder you extracted.
-
-4. Run XLoader.exe
+1. Run XLoader.exe
 
    A small application will open with a few fields.
 
