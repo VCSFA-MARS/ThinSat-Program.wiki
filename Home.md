@@ -41,9 +41,7 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 Launch Day Checklist
 
-
-
-
+[Configuration Tools](configuration-tools)
 
 [[Build your Ground Station]]
 > [Use xLoader to flash your radio chips](xloader)
