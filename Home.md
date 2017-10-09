@@ -41,12 +41,12 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 Launch Day Checklist
 
-[Radio Modules and Ground Station](Radio-Modules-and-Ground-Station)
+
 
 
 
 [[Build your Ground Station]]
-> XLoader
+> [Use xLoader to flash your radio chips](xloader)
 
 [[Build your WeatherSat]]
 > [FlashTool](flashtool)
