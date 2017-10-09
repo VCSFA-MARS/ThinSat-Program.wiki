@@ -14,6 +14,8 @@ The XinaBox kit uses a special USB interface chip called the IP01 for power and 
 1. Download the latest [FTDI Virtual COM Port Drivers Installer](http://www.ftdichip.com/Drivers/CDM/CDM21228_Setup.zip). 
  
 2. Unzip the driver installer, open it, and follow the installation prompts. 
+
+![](startup-guide-images/ftdi-driver-install.gif)
  
     Windows 7 users may need to right click the installer and select "Run as Administrator" to allow the installer to run. If your computer says you don't have correct privileges, you may need to speak to your IT department to have them install the drivers. 
  
