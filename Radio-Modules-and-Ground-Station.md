@@ -11,6 +11,8 @@ There are only a few basic pieces required:
 * 2 x **CR03 Radio Modules** (one for the balloon and one for the ground station)
 * 1 x **CW01 WiFi Module** for the ground station
 
+![](startup-guide-images/xloader-radio-modules.jpg)
+
 When you build your weather science payload, you will need to add a CR03 Radio Module to your collection of sensors, along with a battery power module and a burn wire module. More on that later.
 
 The radio module on your science payload needs to be able to communicate with the radio module on your ground station. To do that, we will need to program both CR03 Radio Modules to use the same frequency.
