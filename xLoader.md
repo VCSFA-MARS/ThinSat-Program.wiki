@@ -1,8 +1,10 @@
-# Flashing the CR-03 Radio Modules with xLoader
+# Flashing the CR03 Radio Modules with xLoader
 
 When it is time to fly your balloon mission, you will need a way to get the data from your xChips on the balloon to the Data Dashboard servers. How will we do it?
 
 You will make a ground station that talks to the xChips on your balloon over radio, and connects to the data servers over a WiFi internet connection. Pretty slick, right? Ok, so what do we need to do to get up and running?
+
+
 
 ## Materials
 
@@ -15,11 +17,11 @@ To perform the setup you will need:
 
 Take one IP01 and one CR03 and click them together securely.
 
-We will prgram both Radio Modules and later, when you build your WeatherSat, you will add one of these CR03 Radio Modules to the science payload.
+We will program both Radio Modules and later, when you build your WeatherSat, you will add one of these CR03 Radio Modules to the science payload.
 
 ![](startup-guide-images/xloader-radio-modules.jpg)
 
-The radio module on your science payload needs to be able to communicate with the radio module on your ground station. To do that, we will need to program both CR03 Radio Modules to use the same frequency.
+
 
 ## Setup
 
@@ -27,10 +29,12 @@ Take one IP01 and one CR03 and click them together securely.
 
 Your IP01 switches need to be in a different position than the CW01 for programming. Set the switches to "B" and "DTE"
 
+![B and DTE](tutorial-images/banddte.jpg)
+
 
 ## Programming the CR03
 
-Your CR03 radio modules come with no program loaded. Before you can use them, you will need to "flash" them with a program that tells them what frequency to use and how to communicate with the xChips.
+Your CR03 radio modules come with no program loaded. Before you can use them, you will need to "flash" them with a program that tells them what frequency to use and how to communicate with the xChips. Both of your CR03 xChips need the same frequency to work together.
 
 XinaBox has made a special tool for flashing the radio modules that makes this an easy process.
 
@@ -40,15 +44,11 @@ XinaBox has made a special tool for flashing the radio modules that makes this a
 
    These are the firmware files that let you select which frequency your CR03 Radio Module will use. If you are going to fly more than one balloon mission at once, you can flash each pair of CR03s with a different firmware file to make sure they can run at the same time without confusing each other.
 
-2. Download a firmware file for the frequency you want to use.
+2. Download a firmware file for the frequency you want to use and XLoader.zip.
 
-![](tutorial-images/xloader-demo.gif)
+  ![](tutorial-images/xloader-demo.gif)
 
 3. Unzip XLoader.zip and open the XLoader folder you extracted.
-
-   You will see several files and folders. If you see a .DS_Store or any other odd looking folders, don't worry, you can ignore them.
-
-   The file we care about is XLoader.exe, inside the XLoader folder.
 
 4. Run XLoader.exe
 
