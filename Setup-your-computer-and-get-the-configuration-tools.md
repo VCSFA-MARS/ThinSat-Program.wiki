@@ -26,5 +26,22 @@ Now we need to download the [latest version of the FlashTool](https://github.com
 
 # Download xLoader
 
+Your CR03 radio modules come with no program loaded. Before you can use them, you will need to "flash" them with a program that tells them what frequency to use and how to communicate with the xChips.
+
+XinaBox has made a special tool for flashing the radio modules that makes this an easy process.
+
+1. Download the latest version of the [xLoader.zip ](https://github.com/xinabox/xLoader/releases/latest) programming tool from the XinaBox GitHub Repository.
+
+   When you follow the link above, you will notice that there are many files listed with names like `CR03_BootCamp_Firmware_V1.200_20170813_913.0MHz.hex`
+   
+   These are the firmware files that let you select which frequency your CR03 Radio Module will use. If you are going to fly more than one balloon mission at once, you can flash each pair of CR03s with a different firmware file to make sure they can run at the same time without confusing each other.
+
+2. Download all the firmware files for the different frequencies and put them in a folder you can find later. We will use these files to set the radio frequency for our balloon missions!
+
+![](startup-guide-images/xloader-download.png)
+
+> Download all the files indicated in the image above
+
+
 
 # Download Firmware Files
