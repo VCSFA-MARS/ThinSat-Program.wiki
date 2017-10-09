@@ -27,9 +27,9 @@ We will program both Radio Modules and later, when you build your WeatherSat, yo
 
 Take one IP01 and one CR03 and click them together securely.
 
-Your IP01 switches need to be in a different position than the CW01 for programming. Set the switches to "B" and "DTE"
+Your IP01 switches need to be in a different position than the CW01 for programming. Set the switches to "A" and "DCE"
 
-![B and DTE](tutorial-images/banddte.jpg)
+![A and DCE](tutorial-images/aanddce.jpeg)
 
 
 ## Programming the CR03
@@ -66,7 +66,7 @@ XinaBox has made a special tool for flashing the radio modules that makes this a
 
 8. Click "Upload"
 
-   This may take a minute or two to complete. The animation above has been edited for brevity. Once the upload completes, the status bar in the bottom left will switch from "Uploading..." to something like "27731 bytes uploaded."
+   This may take over a minute or two to complete. The animation above has been edited for brevity. Once the upload completes, the status bar in the bottom left will switch from "Uploading..." to something like "27731 bytes uploaded."
 
 9. Repeat these steps with your second CR03 module.
 
