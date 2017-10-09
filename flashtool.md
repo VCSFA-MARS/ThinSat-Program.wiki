@@ -25,10 +25,9 @@ Since we are programming the CW01, we need to put the switches on the IP01 into 
 
 ## Preparing to Flash your xChips
 
-First, it is important you ensure that [FTDI drivers are installed](https://github.com/VCSFA-MARS/ThinSat-Program/wiki/xchip-setup#install-xchip-drivers). The most common and frustrating errors are usually driver related.
+First, it is important you ensure that [FTDI drivers are installed](configuration-tools#usb-drivers). The most common and frustrating errors are usually driver related.
 
-Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
-
+You will also need the FlashTool. Use the Configuration Tools page for help installing your [FTDI USB Drivers](configuration-tools#usb-drivers) and downloading the latest version of the [FlashTool](configuration-tools#download-flashtool).
 
 ## Flashing your xChip
 
