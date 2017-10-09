@@ -1,33 +1,38 @@
-# Configuring the CW01 To Upload Data to the Dashboard
+# Configuring the CW01
 
-Your CW01 is the gateway between your xChips and the Data Dashboard. Measurements from your sensors are gathered in the CW01, bundled into data packets, and uploaded to the Data Servers over a WiFi internet connection.
+The CW01 xChip is the processor and WiFi module for your xSystem. Measurements from your sensors are gathered, bundled into data packets, and uploaded to the Data Servers over a WiFi internet connection.
 
 This page will take you through configuring your CW01 to connect to the internet and upload data successfully.
 
-## Setup
+## FlashTool Setup
 
-Your CW01 needs to be flashed with the XINABOX firmware as detailed in the [flashtool] page.
+If you haven't already flashed your xChips, please go back to the [FlashTool Tutorial](flashtool.md) and come right back!
 
-While it is not technically required, we recommend that you use an OD01 LCD display with your CW01.
+To perform the setup you will need:
+1. IP01 xChip- USB module
+2. CW01 xChip- WiFi module and processor
+3. OD01 xChip- OLED display module
+4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
+5. SL01 xChip- Light Sensor
+5. 5 Connector pieces
+***
 
-Recommended Setup:
-
-* CW01 - flashed with XINABOX firmware
-* OD01 - for reading status messages
-* IP01 - for power only. Switches do not matter
+![Total Setup](tutorial-images/5-chips.jpg)
 
 Click these chips together securely and you're ready to get going!
+
+
 
 ## Configuring your CW01
 
 ### Step 1: Powering your CW01
 
-Power your xChips by plugging them into a computer's USB port or a USB charging brick. 
- 
+Power your xChips by plugging them into a computer's USB port or a USB charging brick.
+
 As soon as it is powered, the CW01 will standby to be configured. If your CW01 has been configured previously it will wait for 30 seconds and then resume with its last settings.
-   
+
 While it is waiting to be configured, the CW01 will illuminate a solid blue LED and the OD01 screen will show a message like this:
-   
+
 ```   
     MAC:5C:CF:7F:A4:0E
     ------------------
@@ -44,7 +49,7 @@ While it is waiting to be configured, the CW01 will illuminate a solid blue LED 
 ### Step 2: Connect to your CW01's configuration hotspot
 
 While the blue LED is on, your CW01 is creating its own WiFi hotspot for you. You may use any WiFi enabled device, including your phone or a tablet. This demonstration will be with a laptop, but the steps are the same.
-   
+
 1.   Open your computer or phone's WiFi manager and look for a network that starts with `XINABOX` - it should match the name on your OD01 Display.
 
 ![WiFi menu with XINABOX_10755086 listed](tutorial-images/cw01-config-wifi-menu.png)
@@ -54,8 +59,8 @@ While the blue LED is on, your CW01 is creating its own WiFi hotspot for you. Yo
    Your device will connect to the CW01. After connection is established, you will be prompted for a password.
 
    If your CW01's blue LED went out (left Configuration Mode) before you were able to connect, don't worry. Just power cycle your xChips and try again.
-   
-3. Enter `password` in the Password field and join the network. 
+
+3. Enter `password` in the Password field and join the network.
 
 ![WiFi connection screen password entry. The Password is "password"](tutorial-images/cw01-config-password-entry.png)
 
@@ -65,13 +70,13 @@ Once you join your CW01's the XINABOX WiFi network, most devices will automatica
 
 ![](tutorial-images/cw01-config-web-interface-main.png)
 
-If this doesn't pop up automatically, have no fear! 
+If this doesn't pop up automatically, have no fear!
 
-   1.  Open a browser 
+   1.  Open a browser
    2.  `192.168.4.1` in the address bar
    3.  Go to the address. It will open the same page.
 
-   
+
 You will be presented with 5 menu options:
 
 * Configure Device
@@ -92,13 +97,13 @@ This page sets the identification information for your CW01. The *most important
 
 #### Index*
 
-`Index*` is used by the Data Dashboard to identify what data is coming from the ThinSat Program. 
+`Index*` is used by the Data Dashboard to identify what data is coming from the ThinSat Program.
 
 Set this field to `smallsat`
 
 #### Organization*
 
-This field identifies your school. Set it to the name provided to you in your getting started packet. 
+This field identifies your school. Set it to the name provided to you in your getting started packet.
 
 If you are testing, pick an appropriate descriptor, like `MARS`, or `MSU`.
 
@@ -173,4 +178,3 @@ Congratulations! You have an active connection to the Data Dashboard.
 Creating a ground station with your CW01 and your CR03
 
 Viewing your data on the Data Dashboard
-

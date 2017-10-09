@@ -1,6 +1,6 @@
 # Flashing Your xChips to Work With the Data Dashboard
 
-To connect your XinaBox kit to the Data Dashboard, you will need to load a special program, or “firmware,” onto your CW01. This program automatically gathers readings from any connected xChips and attempts to upload them to the server over a WiFi connection. 
+To connect your XinaBox kit to the Data Dashboard, you will need to load a special program, or “firmware,” onto your CW01. This program automatically gathers readings from any connected xChips and attempts to upload them to the server over a WiFi connection.
 
 The process of loading firmware onto the CW01 module is called “Flashing” the chip, a term that comes from the old days of microprocessors and ICs. With the tools provided, this is a simple, painless process. Let’s get started!
 
@@ -12,14 +12,22 @@ Now we need to download the [latest version of the FlashTool](https://github.com
 
 ## Assemble your XinaBox xChips for Flashing:
 
-Only two xChips are needed for flashing:
+To perform the setup you will need:
+1. IP01 xChip- USB module
+2. CW01 xChip- WiFi module and processor
+3. OD01 xChip- OLED display module
+4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
+5. SL01 xChip- Light Sensor
+5. 5 Connector pieces
+***
 
-* IP01
-* CW01
+![Total Setup](tutorial-images/5-chips.jpg)
 
-Click them together securely. Since we are programming the CW01, we need to put the switches on the IP01 into “programming mode,” which means “B” and “DCE.” This is the same setup we used for Lab 0.
+Click these chips together securely and you're ready to get going!
 
-![IP01 and CW01 connected with switches in B and DCE](tutorial-images/flashtool-hardware.jpg)
+Click them together securely. Since we are programming the CW01, we need to put the switches on the IP01 into “programming mode,” which means “B” and “DCE.” 
+
+![IP01 and CW01 connected with switches in B and DCE](tutorial-images/banddce.jpg)
 
 ## Flashing your xChip
 
@@ -27,7 +35,7 @@ Click them together securely. Since we are programming the CW01, we need to put 
 
 1. Launch xinaboxFlashTool.exe
 
-   Your computer may ask you if you trust the application. Proceed to the tool. 
+   Your computer may ask you if you trust the application. Proceed to the tool.
 
 1. Plug your IP01 into a USB port on your computer
 
