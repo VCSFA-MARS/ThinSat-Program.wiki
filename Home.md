@@ -43,13 +43,14 @@ Launch Day Checklist
 
 [Radio Modules and Ground Station](Radio-Modules-and-Ground-Station)
 
-[FlashTool](flashtool)
 
-[Configure CW01 for Data Upload](configure-the-CW01)
 
 [[Build your Ground Station]]
+> XLoader
 
 [[Build your WeatherSat]]
+> [FlashTool](flashtool)
+> [Configure CW01 for Data Upload](configure-the-CW01)
 
 Blynk App
 
