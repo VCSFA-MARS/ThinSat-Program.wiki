@@ -44,7 +44,7 @@ XinaBox has made a special tool for flashing the radio modules that makes this a
     
    These are the firmware files that let you select which frequency your CR03 Radio Module will use. If you are going to fly more than one balloon mission at once, you can flash each pair of CR03s with a different firmware file to make sure they can run at the same time without confusing each other. 
  
-2. Download all the firmware files for the different frequencies and put them in a folder you can find later. We will use these files to set the radio frequency for our balloon missions! 
+1. Download all the firmware files for the different frequencies and put them in a folder you can find later. We will use these files to set the radio frequency for our balloon missions! 
  
 ![](startup-guide-images/xloader-download.png) 
  
