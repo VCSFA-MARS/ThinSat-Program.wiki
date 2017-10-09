@@ -30,7 +30,7 @@ Your CR03 radio modules come with no program loaded. Before you can use them, yo
 
 XinaBox has made a special tool for flashing the radio modules that makes this an easy process.
 
-1. Download the latest version of the [xLoader.zip ](https://github.com/xinabox/xLoader/releases/latest) programming tool from the XinaBox GitHub Repository.
+1. Download the latest version of the `xLoader.zip` programming tool from the [XinaBox GitHub Repository](https://github.com/xinabox/xLoader/releases/latest) .
 
    When you follow the link above, you will notice that there are many files listed with names like `CR03_BootCamp_Firmware_V1.200_20170813_913.0MHz.hex`
    
