@@ -2,7 +2,7 @@
 
 Welcome to the ThinSat Program! If you're new to the program, chances are you're staring at a box full of electronics and wondering "how do I get this all working?"
 
-> ANIMATION OF KIT UNBOXING
+![](startup-guide-images/ThinSat-kit-unboxing.gif)
 
 Have no fear, we'll get you up and running in no time.
 
@@ -25,7 +25,6 @@ This guide will walk you through the NUMBER steps to getting up and running. Whe
 4. Log on to the Data Dashboard and see your data
 
    After the ThinSat kit chips have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard
-
 
 
 
