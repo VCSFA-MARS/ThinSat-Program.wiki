@@ -2,12 +2,6 @@
 
 The FlashTool is a premade program loaded onto your XSystem, that once loaded and configured, will automatically gather data and send it over WiFi to the Data Dashboard.
 
-## Preparing to Flash your xChips
-
-First, it is important you ensure that [FTDI drivers are installed](https://github.com/VCSFA-MARS/ThinSat-Program/wiki/xchip-setup#install-xchip-drivers). The most common and frustrating errors are usually driver related.
-
-Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
-
 ## Assemble your XinaBox xChips for Flashing:
 
 To perform the setup you will need:
@@ -27,13 +21,20 @@ Since we are programming the CW01, we need to put the switches on the IP01 into 
 
 ![IP01 and CW01 connected with switches in B and DCE](tutorial-images/banddce.jpg)
 
+## Preparing to Flash your xChips
+
+First, it is important you ensure that [FTDI drivers are installed](https://github.com/VCSFA-MARS/ThinSat-Program/wiki/xchip-setup#install-xchip-drivers). The most common and frustrating errors are usually driver related.
+
+Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
+
+
 ## Flashing your xChip
 
 ![Animation of the FlashTool](tutorial-images/FlashTool-Start-Flash.gif)
 
 1. Launch xinaboxFlashTool.exe
 
-   Your computer may ask you if you trust the application. Proceed to the tool.
+   Your computer may ask you if you trust the application. Say yes and proceed to the tool.
 
 1. Plug your IP01 into a USB port on your computer
 
@@ -41,7 +42,7 @@ Since we are programming the CW01, we need to put the switches on the IP01 into 
 
 1. Select “XINABOX” from the dropdown.
 
-   This is the firmware for sending data to the Data Dashboard servers. The other options are for another lesson.
+   This is the firmware for sending data to the Data Dashboard servers. The other options are not relevant. 
 
 1. With the COM port selected and the XINABOX firmware selected, click the “Flash” button.
 
