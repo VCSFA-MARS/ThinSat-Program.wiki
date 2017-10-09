@@ -47,6 +47,10 @@ Launch Day Checklist
 
 [Configure CW01 for Data Upload](configure-the-CW01)
 
+[[Build your Ground Station]]
+
+[[Build your WeatherSat]]
+
 Blynk App
 
 Data Dashboard
