@@ -38,7 +38,7 @@ XinaBox has made a special tool for flashing the radio modules that makes this a
 2. Download the file `xLoader.zip`  
  
 3. Unzip xLoader.zip. You will now have a folder called xLoader 
-# Download Firmware Files 
+## Download Firmware Files 
  
    When you follow the link above, you will notice that there are many files listed with names like `CR03_BootCamp_Firmware_V1.200_20170813_913.0MHz.hex` 
     
