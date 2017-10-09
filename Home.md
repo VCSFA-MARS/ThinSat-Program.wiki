@@ -1,6 +1,8 @@
 # Welcome to the ThinSat Lessons wiki!
 
-[Introduction](xchip-introduction)
+[Introduction](chip-introduction)
+
+[Start Here!](first-steps)
 
 [xChip Glossary](chip-glossary)
 
