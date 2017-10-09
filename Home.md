@@ -50,6 +50,7 @@ Launch Day Checklist
 
 [[Build your WeatherSat]]
 > [FlashTool](flashtool)
+>
 > [Configure CW01 for Data Upload](configure-the-CW01)
 
 Blynk App
