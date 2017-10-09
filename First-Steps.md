@@ -10,7 +10,7 @@ Have no fear, we'll get you up and running in no time.
 
 This guide will walk you through the NUMBER steps to getting up and running. When by the end of this guide, you will be on the Data Dashboard watching your sensor data updating live!
 
-1. Setup your computer and get the configuration tools
+1. [[Setup your computer and get the configuration tools]]
    
    In this section we will install some drivers and download a few programs. You will need a Windows based computer (or a Windows virtual machine).
    
