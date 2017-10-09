@@ -68,18 +68,6 @@ XinaBox has made a special tool for flashing the radio modules that makes this a
 
    Remember, you need a pair of CR03s that have been flashed with the same firmware file.
    
-## Assemble Your Ground Station
-
-If you have already flashed your CW01 and configured it to upload data to the dashboard, then you are ready to make your functioning ground station. You will need one each of the following:
-
-* CR03
-* CW01
-* OD01
-* IP01
-
-Click them together firmly. Pick an orientation for the OD01 that allows you to read the screen easily when the IP01 is plugged into your power source.
-
-This is your ground station. You may power it with a USB charging adapter or a computer's USB port. All data and communications are through WiFi and the Radio Modules.
 
 
 
