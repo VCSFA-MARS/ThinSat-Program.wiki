@@ -13,21 +13,26 @@ This guide will walk you through 4 basic steps to getting up and running. By the
 1. **Setup your computer and get the configuration tools**
    
    In this section we will [install some drivers and download a few programs](configuration-tools). You will need a Windows based computer (or a Windows virtual machine).
+
+[Jump to section 1](#computer-setup)
    
 2. **Update the XinaBox chips with the latest firmware**
 
-   We will use the Windows machine we set up in step 1. This part only needs to be done once and then the kits are good for the rest of the program! (Unless you are doing more advanced things, which we will discuss elsewhere)
+   We will use the Windows machine we set up in the previous section. This part only needs to be done once and then the kits are good for the rest of the program! (Unless you are doing more advanced things, which we will discuss elsewhere)
 
-   Follow this guide  
+   [Jump to section 2](#xchip-setup)
 
 3. **Configure your XinaBox chips to connect to the internet**
 
    You can configure your XinaBox chips with any WiFi enabled device. Use your cell phone, a tablet, or any computer!
 
+   [Jump to section 3](#xchip-configuration)
+
 4. **Log on to the Data Dashboard and see your data**
 
    After the ThinSat kit chips have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard
 
+  [Jump to section 4](#data-dashboard)
 
 # Computer Setup
 
@@ -76,7 +81,11 @@ Look at the different ways you can assemble them:
 
 ![](startup-guide-images/valid-assemblies.jpg)
 
+This is the assembly we will use to program the CW01 WiFi modules. 
 
+Now that you know how the xChips go together, follow our Firmware Upload tutorial to load the XinaBox firmware onto the CW01 WiFi modules. When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
+
+[Back to Table of Contents](#getting-started-steps)
 
 # xChip Configuration
 
