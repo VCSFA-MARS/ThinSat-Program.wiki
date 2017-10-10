@@ -52,6 +52,8 @@ Inside the box you should see bundles of chips, each in their own bag.
 
 ![](startup-guide-images/ThinSat-kit-contents.jpg)
 
+## What do you need to get started?
+
 | Bundle Label | Needed? | 
 ---------------|:-------:|
 | CW01         | **YES** |
@@ -67,29 +69,33 @@ Your desk should look something like this:
 
 ![](startup-guide-images/bundles-for-programming.jpg)
 
-Open one of the IP01 bags and one of the CW01 bags. You will also need a connector, so grab a few and let's get going.
+Open one of the IP01 bags, one of the OD01 bags, and one of the CW01 bags. You will also need connectors, so grab a few and let's get going.
 
 ![](startup-guide-images/parts-to-start.jpg)
 
+## How to assemble your xChips
+
 The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it. The only rule is that the xChips all have to be facing "up." So how can you tell?
 
-![](startup-guide-images/xchip-orientation.jpg)
+![](startup-guide-images/xchip-orientation.jpg )
 
 Each xChip has a name (like CW01) printed on the top side of the chip. If you can read the names on all of your xChips, then they're all right-side-up!
 
-Click together a CW01 WiFi module and an IP01 USB Adapter.
-
-![](startup-guide-images/assemble-xchips.gif)
-
-Look at the different ways you can assemble them:
+As long as you follow the rule above, xChips can be clicked together any way the edge connecters line up. Look at the different ways you can assemble the IP01 USB Module and the CW01 WiFi Module:
 
 ![](startup-guide-images/valid-assemblies.jpg)
 
-Not bad, right? Now add on an OD01 Display Module. This is the assembly we will use in the next tutorial. The first time we power the xChips, you won't see anything happening because they don't have any firmware. After we get them programmed, we will use the OD01 to confirm that everything worked!
+## Assemble your first xChips 
+
+Click together a CW01 WiFi module and an IP01 USB Adapter. Try to hold the xChips by the edges whenever possible. The first few times you click the connectors on they may feel a little tight. 
+
+![](startup-guide-images/assemble-xchips.gif)
+
+Not bad, right? Now add an OD01 Display Module. This is the assembly we will use in the next tutorial. The first time we power the xChips, you won't see anything happening because they don't have any firmware. After we get them programmed, we will use the OD01 to confirm that everything worked!
 
 ![](startup-guide-images/programming-assembly.jpg)
 
-Now that you know how the xChips go together, follow our Firmware Upload tutorial to load the XinaBox firmware onto the CW01 WiFi modules. It will use this assembly we just made and the computer we setup in the [previous section](#computer-setup). When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
+Now that you know how the xChips go together, follow our [Firmware Upload tutorial](flashtool) to load the XinaBox firmware onto the CW01 WiFi modules. It will use this assembly we just made and the computer we setup in the [previous section](#computer-setup). When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
 
 [Back to Table of Contents](#getting-started-steps)
 
