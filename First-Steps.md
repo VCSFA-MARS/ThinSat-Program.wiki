@@ -33,9 +33,48 @@ This guide will walk you through 4 basic steps to getting up and running. By the
 
 The tools needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows Virtual Machine. We recommend teachers have one machine that has all the setup tools and drivers.
 
+For this section you only need a Windows computer and an internet connection. You don't even have to open the XinaBox Kit!
+
 Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
 
 # xChip Setup
+
+This section will load the new firmware onto all the xChips WiFi and Radio modules. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
+
+Inside the box you should see bundles of chips, each in their own bag. 
+
+![](startup-guide-images/ThinSat-kit-contents.jpg)
+
+| Bundle Label | Needed? | 
+---------------|:-------:|
+| CW01         | **YES** |
+| IP01 (x2)    | **YES** |
+| OD01         | no      |
+| SW01         | no      |
+| SL01         | no      |
+| (mixed)      | **YES** |
+
+Take the bundles listed above. You will find one bundle that is a mix of many different xChips. This is the Balloon WeatherSat kit. Inside you will find CR03 Radio Modules and a CW01 WiFi module. Remove these chips, and return the WeatherSat bundle to the box. Grab the bag of connectors and we're ready to put together our first xChips! 
+
+Your desk should look something like this:
+
+![](startup-guide-images/bundles-for-programming.jpg)
+
+Open one of the IP01 bags and one of the CW01 bags. You will also need a connector, so grab a few and let's get going.
+
+The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it. The only rule is that the xChips all have to be facing "up." So how can you tell?
+
+![](startup-guide-images/xchip-orientation.jpg)
+
+Each xChip has a name (like CW01) printed on the top side of the chip. If you can read the names on all of your xChips, then they're all right-side-up!
+
+Click together a CW01 WiFi module and an IP01 USB Adapter.
+
+![](startup-guide-images/assemble-xchips.gif)
+
+Look at the different ways you can assemble them:
+
+![](startup-guide-images/valid-assemblies.jpg)
 
 
 
@@ -44,4 +83,3 @@ Follow the [Downloads and Drivers Guide](configuration-tools) to get your comput
 
 
 # Data Dashboard
-
