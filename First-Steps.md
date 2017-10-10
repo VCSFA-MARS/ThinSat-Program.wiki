@@ -20,19 +20,19 @@ This guide will walk you through 4 basic steps to getting up and running. By the
 
    We will use the Windows machine we set up in the previous section. This part only needs to be done once and then the kits are good for the rest of the program! (Unless you are doing more advanced things, which we will discuss elsewhere)
 
-   [Jump to section 2](#xchip-setup)
+    [Jump to section 2](#xchip-setup)
 
 3. **Configure your XinaBox chips to connect to the internet**
 
    You can configure your XinaBox chips with any WiFi enabled device. Use your cell phone, a tablet, or any computer!
 
-   [Jump to section 3](#xchip-configuration)
+    [Jump to section 3](#xchip-configuration)
 
 4. **Log on to the Data Dashboard and see your data**
 
    After the ThinSat kit chips have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard
 
-  [Jump to section 4](#data-dashboard)
+    [Jump to section 4](#data-dashboard)
 
 # Computer Setup
 
@@ -41,6 +41,8 @@ The tools needed to program the xChips for use with the ThinSat Data Dashboard a
 For this section you only need a Windows computer and an internet connection. You don't even have to open the XinaBox Kit!
 
 Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
+
+[Back to Table of Contents](#getting-started-steps)
 
 # xChip Setup
 
@@ -90,5 +92,8 @@ Now that you know how the xChips go together, follow our Firmware Upload tutoria
 # xChip Configuration
 
 
+[Back to Table of Contents](#getting-started-steps)
 
 # Data Dashboard
+
+[Back to Table of Contents](#getting-started-steps)
