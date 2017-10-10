@@ -15,7 +15,7 @@ To perform the setup you will need:
 After flashing, you can add sensors, and the CW01 will automatically pull data from them!
 ***
 
-![Flash Setup](tutorial-images/hello-world.png)
+![Flash Setup](startup-guide-images/programming-assembly.jpg)
 
 Click these chips together securely and you're ready to get going!
 
