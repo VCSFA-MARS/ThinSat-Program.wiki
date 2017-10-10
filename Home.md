@@ -1,8 +1,12 @@
 # Welcome to the ThinSat Lessons wiki!
 
-[Introduction](xchip-introduction)
+## What's this all about?
 
-[Start Here!](quick-start)
+What is the ThinSat Program? Learn the basics at our [introduction page](chip-introduction).
+
+## Getting Started with your ThinSat Kit
+
+Are you new to the ThinSat Program? Did you just get a Kit and you want to start using it? Check out our [Quick Start Guide](quick-start) and we'll have you up and running lickety-split.
 
 [xChip Glossary](chip-glossary)
 
