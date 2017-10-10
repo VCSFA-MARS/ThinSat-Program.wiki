@@ -69,6 +69,8 @@ Your desk should look something like this:
 
 Open one of the IP01 bags and one of the CW01 bags. You will also need a connector, so grab a few and let's get going.
 
+![](startup-guide-images/parts-to-start.jpg)
+
 The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it. The only rule is that the xChips all have to be facing "up." So how can you tell?
 
 ![](startup-guide-images/xchip-orientation.jpg)
