@@ -2,7 +2,7 @@
 
 [Introduction](xchip-introduction)
 
-[Start Here!](first-steps)
+[Start Here!](quick-start)
 
 [xChip Glossary](chip-glossary)
 
