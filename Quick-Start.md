@@ -87,6 +87,8 @@ Look at the different ways you can assemble them:
 
 Not bad, right? Now add on an OD01 Display Module. This is the assembly we will use in the next tutorial. The first time we power the xChips, you won't see anything happening because they don't have any firmware. After we get them programmed, we will use the OD01 to confirm that everything worked!
 
+![](startup-guide-images/programming-assembly.jpg)
+
 Now that you know how the xChips go together, follow our Firmware Upload tutorial to load the XinaBox firmware onto the CW01 WiFi modules. It will use this assembly we just made and the computer we setup in the [previous section](#computer-setup). When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
 
 [Back to Table of Contents](#getting-started-steps)
