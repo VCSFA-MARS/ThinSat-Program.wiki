@@ -2,7 +2,7 @@
 
 ## What's this all about?
 
-What is the ThinSat Program? Learn the basics at our [introduction page](chip-introduction).
+What is the ThinSat Program? Learn the basics at our [introduction page](xChip-introduction).
 
 ## Getting Started with your ThinSat Kit
 
