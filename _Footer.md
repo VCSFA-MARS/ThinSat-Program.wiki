@@ -1,5 +1,5 @@
 ***
-[[Home]]  |  Getting Started  |  Code Tutorials
+[[Home]]  |  [Getting Started](quick-start)  |  Code Tutorials
 
 MARS/VCSFA Educational Materials for ThinSat STEM program.
 Wiki maintained by:
