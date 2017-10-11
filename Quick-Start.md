@@ -1,4 +1,4 @@
-# So, you just got a ThinSat Kit...
+# So, You Just Got a ThinSat Kit...
 
 Welcome to the ThinSat Program! If you're new to the program, chances are you're staring at a box full of electronics and wondering, "How do I get this all working?"
 
@@ -61,19 +61,20 @@ Inside the box you should see bundles of chips, each in their own bag.
 | Bundle Label | Needed? | 
 ---------------|:-------:|
 | CW01         | **YES** |
-| IP01 (x2)    | **YES** |
-| OD01         | no      |
+| IP01         | **YES** |
+| OD01         | **YES** |
 | SW01         | no      |
 | SL01         | no      |
-| (mixed)      | **YES** |
+| (mixed)      | no      |
+| (connectors) | **YES** |
 
-Take the bundles listed above. You will find one bundle that is a mix of many different xChips. This is the Balloon WeatherSat Kit. Inside you will find CR03 Radio Modules and a CW01 Wi-Fi module. Remove these chips, and return the WeatherSat bundle to the box. Grab the bag of connectors and we're ready to put together our first xChips! 
+Take the bundles listed above.  Grab the bag of connectors and we're ready to put together our first xChips! 
 
 Your desk should look something like this:
 
 ![](startup-guide-images/bundles-for-programming.jpg)
 
-Open one of the IP01 bags, one of the OD01 bags, and one of the CW01 bags. You will also need connectors, so grab a few and let's get going.
+Take out one each of the IP01 USB Modules, CW01 Wi-Fi Modules, and OD01 USB Adapters. You will also need connectors, so grab a few and let's get going.
 
 ![](startup-guide-images/parts-to-start.jpg)
 
@@ -134,11 +135,11 @@ If you are in a school, chances are there are firewalls setup that may limit acc
 
 > **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend [[using your cellphone hotspot]] to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
 
-### Wi-Fi Enabled Device Details
+### Wi-Fi enabled device details
 
 I know that "Wi-Fi Enabled Device" sounds fancy, but we're really just saying anything with a browser. Virtually any desktop, laptop, smartphone, or tablet should do the trick. For the Quick Start Guide, we will use the computer we setup back in [Section 1](#computer-setup).
 
-## Configuring your CW01 for Internet Access
+## Configuring your CW01 for Internet access
 
 Ok, now that we read through the technical details, grab your computer and a CW01 that you flashed in the previous step and follow this [[Configure the CW01]] guide.  
 
