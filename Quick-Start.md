@@ -105,6 +105,13 @@ In this section we're going to get your xChips connected to the internet so they
 
 ## What do we need
 
+All you need to get going now are two things:
+
+1. WiFi Internet Hot Spot
+2. WiFi enabled device with a web browser
+
+### WiFi HotSpot Detials
+
 You need a WiFi internet connection that uses [WPA or WPA2 security](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access). That means you type in a password. If your internet hotspot pops up a webpage where you have to click "accept" then you're going to need to find another hotspot. 
 
 A solution that works very well is to use a cell phone as a mobile hotspot. This is especially useful during the Balloon Missions, when you might have a "chase team" driving out to recover your balloon.
@@ -120,7 +127,15 @@ If you are in a school, chances are there are firewalls setup that may limit acc
 
 > **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend using your cellphone hotspot to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
 
+### WiFi Enabled Device Details
 
+I know that "WiFi Enabled Device" sounds fancy, but we're really just saying anything with a browser. Virtually any desktop, laptop, smartphone, or tablet should do the trick. For the Quick Start Guide, we will use the computer we setup back in [Section 1](#computer-setup).
+
+## Configuring your CW01 for Internet Access
+
+Ok, now that we read through the technical details, grab your computer and a CW01 that you flashed in the previous step and follow this [[Configure the CW01]] guide.  
+
+Once you have your CW01 connected to the internet, you're ready to move on to the last step, which is using the Data Dashboard!
 
 
 [Back to Table of Contents](#getting-started-steps)
