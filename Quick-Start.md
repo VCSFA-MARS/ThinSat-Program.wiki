@@ -1,6 +1,6 @@
 # So, you just got a ThinSat Kit...
 
-Welcome to the ThinSat Program! If you're new to the program, chances are you're staring at a box full of electronics and wondering "how do I get this all working?"
+Welcome to the ThinSat Program! If you're new to the program, chances are you're staring at a box full of electronics and wondering, "How do I get this all working?"
 
 ![](startup-guide-images/ThinSat-kit-unboxing.gif)
 
