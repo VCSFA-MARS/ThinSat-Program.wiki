@@ -111,10 +111,11 @@ In this section we're going to get your xChips connected to the internet so they
 
 ## What do we need
 
-All you need to get going now are two things:
+All you need to get going now are three things:
 
 1. WiFi Internet Hot Spot
 2. WiFi enabled device with a web browser
+3. A CW01 WiFi Module that you flashed in the [last section](#xchip-setup)
 
 ### WiFi HotSpot Detials
 
