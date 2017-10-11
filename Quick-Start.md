@@ -16,21 +16,21 @@ This guide will walk you through four basic steps to getting up and running. By 
     
     [Jump to Section 1](#computer-setup)
    
-2. **Update the XinaBox chips with the latest firmware**
+2. **Update the xChips in your ThinSat Kit with the latest firmware**
 
-   We will use the Windows machine we set up in the previous section. This part only needs to be done once and then the kits are good for the rest of the program (Unless you are doing more advanced things, which we will discuss elsewhere).
+   We will use the Windows machine we set up in the previous section. This update only needs to be done once and then the kits are good for the rest of the ThinSat Program (unless you are doing more advanced things, which we will discuss elsewhere).
 
     [Jump to Section 2](#xchip-setup)
 
-3. **Configure your XinaBox chips to connect to the internet**
+3. **Configure your xChips to connect to the internet**
 
-   You can configure your XinaBox chips with any WiFi enabled device. Use your cell phone, a tablet, or any computer.
+   You can configure your xChips with any Wi-Fi enabled device. Use your cell phone, a tablet, or any computer.
 
     [Jump to Section 3](#xchip-configuration)
 
 4. **Log on to the Data Dashboard and see your data**
 
-   After the ThinSat kit chips have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard
+   After the xChips in your ThinSat Kit have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard.
 
     [Jump to Section 4](#data-dashboard)
     
@@ -38,9 +38,9 @@ This guide will walk you through four basic steps to getting up and running. By 
 
 # Computer Setup
 
-The tools needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows Virtual Machine. We recommend teachers have one machine that has all the setup tools and drivers.
+The tools needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have one machine that has all the setup tools and drivers.
 
-For this section you only need a Windows computer and an internet connection. You don't even have to open the XinaBox Kit!
+For this section you only need a Windows computer and an internet connection. You don't even have to open the ThinSat Program Kit!
 
 Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
 
@@ -50,7 +50,7 @@ Follow the [Downloads and Drivers Guide](configuration-tools) to get your comput
 
 # xChip Setup
 
-This section will load the new firmware onto all the xChips WiFi and Radio modules. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
+This section will load the new firmware onto all the xChips Wi-Fi and Radio modules. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
 
 Inside the box you should see bundles of chips, each in their own bag. 
 
@@ -67,7 +67,7 @@ Inside the box you should see bundles of chips, each in their own bag.
 | SL01         | no      |
 | (mixed)      | **YES** |
 
-Take the bundles listed above. You will find one bundle that is a mix of many different xChips. This is the Balloon WeatherSat kit. Inside you will find CR03 Radio Modules and a CW01 WiFi module. Remove these chips, and return the WeatherSat bundle to the box. Grab the bag of connectors and we're ready to put together our first xChips! 
+Take the bundles listed above. You will find one bundle that is a mix of many different xChips. This is the Balloon WeatherSat Kit. Inside you will find CR03 Radio Modules and a CW01 Wi-Fi module. Remove these chips, and return the WeatherSat bundle to the box. Grab the bag of connectors and we're ready to put together our first xChips! 
 
 Your desk should look something like this:
 
@@ -85,13 +85,13 @@ The XinaBox system is very easy to assemble. Simply click a connector onto one o
 
 Each xChip has a name (like CW01) printed on the top side of the chip. If you can read the names on all of your xChips, then they're all right-side-up!
 
-As long as you follow the rule above, xChips can be clicked together any way the edge connecters line up. Look at the different ways you can assemble the IP01 USB Module and the CW01 WiFi Module:
+As long as you follow the rule above, xChips can be clicked together any way the edge connecters line up. Look at the different ways you can assemble the IP01 USB Module and the CW01 Wi-Fi Module:
 
 ![](startup-guide-images/valid-assemblies.jpg)
 
 ## Assemble your first xChips 
 
-Click together a CW01 WiFi module and an IP01 USB Adapter. Try to hold the xChips by the edges whenever possible. The first few times you click the connectors on they may feel a little tight. 
+Click together a CW01 Wi-Fi module and an IP01 USB Adapter. Try to hold the xChips by the edges whenever possible. The first few times you click the connectors on they may feel a little tight. 
 
 ![](startup-guide-images/assemble-xchips.gif)
 
@@ -99,7 +99,7 @@ Not bad, right? Now add an OD01 Display Module. This is the assembly we will use
 
 ![](startup-guide-images/programming-assembly.jpg)
 
-Now that you know how the xChips go together, follow our [Firmware Upload tutorial](flashtool) to load the XinaBox firmware onto the CW01 WiFi modules. It will use this assembly we just made and the computer we setup in the [previous section](#computer-setup). When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
+Now that you know how the xChips go together, follow our [Firmware Upload tutorial](flashtool) to load the XinaBox firmware onto the CW01 Wi-Fi modules. It will use this assembly we just made and the computer we setup in the [previous section](#computer-setup). When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
@@ -113,13 +113,13 @@ In this section we're going to get your xChips connected to the internet so they
 
 All you need to get going now are three things:
 
-1. WiFi Internet Hot Spot
-2. WiFi enabled device with a web browser
-3. A CW01 WiFi Module that you flashed in the [last section](#xchip-setup)
+1. Wi-Fi Internet Hot Spot
+2. Wi-Fi enabled device with a web browser
+3. A CW01 Wi-Fi Module that you flashed in the [last section](#xchip-setup)
 
-### WiFi HotSpot Detials
+### Wi-Fi HotSpot Detials
 
-You need a WiFi internet connection that uses [WPA or WPA2 security](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access). That means you type in a password. If your internet hotspot pops up a webpage where you have to click "accept" then you're going to need to find another hotspot. 
+You need a Wi-Fi internet connection that uses [WPA or WPA2 security](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access). That means you type in a password. If your internet hotspot pops up a webpage where you have to click "accept" then you're going to need to find another hotspot. 
 
 A solution that works very well is to use a cell phone as a mobile hotspot. This is especially useful during the Balloon Missions, when you might have a "chase team" driving out to recover your balloon.
 
@@ -134,9 +134,9 @@ If you are in a school, chances are there are firewalls setup that may limit acc
 
 > **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend [[using your cellphone hotspot]] to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
 
-### WiFi Enabled Device Details
+### Wi-Fi Enabled Device Details
 
-I know that "WiFi Enabled Device" sounds fancy, but we're really just saying anything with a browser. Virtually any desktop, laptop, smartphone, or tablet should do the trick. For the Quick Start Guide, we will use the computer we setup back in [Section 1](#computer-setup).
+I know that "Wi-Fi Enabled Device" sounds fancy, but we're really just saying anything with a browser. Virtually any desktop, laptop, smartphone, or tablet should do the trick. For the Quick Start Guide, we will use the computer we setup back in [Section 1](#computer-setup).
 
 ## Configuring your CW01 for Internet Access
 
