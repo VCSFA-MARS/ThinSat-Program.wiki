@@ -12,27 +12,27 @@ This guide will walk you through four basic steps to getting up and running. By 
 
 1. **Set up your computer and get the configuration tools**
 
-   In this section we will [install some drivers and download a few programs](configuration-tools). You will need a Windows based computer (or a Windows virtual machine).
+   In this section we will install some drivers and download a few programs. You will need a Windows based computer (or a Windows virtual machine).
     
-    [Jump to Section 1](#computer-setup)
+    [Jump to Section 1: Computer Setup](#computer-setup)
    
 2. **Update the xChips in your ThinSat Kit with the latest firmware**
 
    We will use the Windows machine we set up in the previous section. This update only needs to be done once and then the kits are good for the rest of the ThinSat Program (unless you are doing more advanced things, which we will discuss elsewhere).
 
-    [Jump to Section 2](#xchip-setup)
+    [Jump to Section 2: xChip Setup](#xchip-setup)
 
 3. **Configure your xChips to connect to the internet**
 
    You can configure your xChips with any Wi-Fi enabled device. Use your cell phone, a tablet, or any computer.
 
-    [Jump to Section 3](#xchip-configuration)
+    [Jump to Section 3: xChip Configuration](#xchip-configuration)
 
 4. **Log on to the Data Dashboard and see your data**
 
    After the xChips in your ThinSat Kit have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard.
 
-    [Jump to Section 4](#data-dashboard)
+    [Jump to Section 4: Data Dashboard](#data-dashboard)
     
 ***
 
