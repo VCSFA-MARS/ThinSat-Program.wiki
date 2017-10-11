@@ -4,7 +4,7 @@ The ThinSat Program's Space Data Dashboard is the central hub of the program. He
 
 As a teacher or club organizer, you will have special administrative privileges that allow you to manage your active Kits and add student accounts (with read-only privileges).
 
-Log into <https://sdd1.nsldata.com> with the administrator gmail account. We recommend using Chrome as your browser.
+Log into <https://sdd1.nsldata.com> with your Team Administrator gmail account. We recommend using Chrome as your browser.
 
 When you login, you should see the Home Page:
 
@@ -101,6 +101,10 @@ You and your students will be able to access:
 * A Satellite Tracking page that will show you the position of your satellite in real time when it's launched. (Currently tracking the ISS)
 * A Reports section to allow teams to share their findings, post writeups, and collaborate with other teams.
 * A list of all participating Teams and Leading Institutions
+
+***
+
+# Wrapping Up
 
 The Space Data Dashboard will be your home base throughout much of the ThinSat program. We have only scratched the surface of the resources available to your and your students.
 
