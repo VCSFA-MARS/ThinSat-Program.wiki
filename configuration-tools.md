@@ -56,4 +56,4 @@ XinaBox has made a special tool for flashing the radio modules that makes this a
 
 # Next Steps
 
-That's it, you have all the tools you need now. Head [back to the quick start guide](quick-start#getting-started-steps) and you're ready to go to the next step!
+That's it, you have all the tools you need now. Head [back to the quick start guide](quick-start#four-steps-to-get-started) and you're ready to go to the next step!

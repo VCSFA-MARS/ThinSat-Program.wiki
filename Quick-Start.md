@@ -6,7 +6,7 @@ Welcome to the ThinSat Program! If you're new to the program, chances are you're
 
 Have no fear, we'll get you up and running in no time.
 
-# Getting Started Steps
+# Four Steps to Get Started
 
 This guide will walk you through 4 basic steps to getting up and running. By the end of this guide, you will be on the Data Dashboard watching your sensor data updating live!
 
@@ -44,7 +44,7 @@ For this section you only need a Windows computer and an internet connection. Yo
 
 Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
 
-[Back to Table of Contents](#getting-started-steps)
+[Back to Table of Contents](#four-steps-to-get-started)
 
 ***
 
@@ -101,7 +101,7 @@ Not bad, right? Now add an OD01 Display Module. This is the assembly we will use
 
 Now that you know how the xChips go together, follow our [Firmware Upload tutorial](flashtool) to load the XinaBox firmware onto the CW01 WiFi modules. It will use this assembly we just made and the computer we setup in the [previous section](#computer-setup). When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
 
-[Back to Table of Contents](#getting-started-steps)
+[Back to Table of Contents](#four-steps-to-get-started)
 
 ***
 
@@ -144,7 +144,7 @@ Ok, now that we read through the technical details, grab your computer and a CW0
 
 Once you have your CW01 connected to the internet, you're ready to move on to the last step, which is using the Data Dashboard!
 
-[Back to Table of Contents](#getting-started-steps)
+[Back to Table of Contents](#four-steps-to-get-started)
 
 ***
 
@@ -168,7 +168,7 @@ Once you have your xChips all clicked together, jump over to the [Space Data Das
 
 
 
-[Back to Table of Contents](#getting-started-steps)
+[Back to Table of Contents](#four-steps-to-get-started)
 
 ***
 
