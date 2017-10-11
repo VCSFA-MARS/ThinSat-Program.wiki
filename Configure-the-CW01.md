@@ -73,7 +73,7 @@ Once you join your CW01's the XINABOX WiFi network, most devices will automatica
 If this doesn't pop up automatically, have no fear!
 
    1.  Open a browser
-   2.  `192.168.4.1` in the address bar
+   2.  Type `192.168.4.1` in the address bar and and hit enter.
    3.  Go to the address. It will open the same page.
 
 
@@ -126,7 +126,7 @@ Once you save Device Configuration, you will come to a menu with fewer options.
 
 ![](tutorial-images/cw01-config-web-interface-menu2.png)
 
-If you are running experiments in a classroom or are not planning to use the CW01 as part of a ground station you can skip the `Configure Blynk` steps and proceed directly to Configure WiFi.
+If you are following the [Quick Start Guide](quick-start), running experiments in a classroom, or are not planning to use the CW01 as part of a ground station you can [skip Configure Blynk](#configure-wifi) and proceed directly to Configure WiFi.
 
 Blynk configuration is required to operate the "burn wire" module and to get live GPS maps during balloon flights. Click "Configure Blynk" and you will be brought to the following menu:
 
@@ -167,11 +167,13 @@ Enter the password and click "Save." You will be presented with the following sc
 
 Once you clicked save in the step above, your CW01 will save your configuration and attempt to connect to the Data Dashboard using the WiFi internet connection you specified above.
 
-When your CW01 connects sucessfully, the LED will turn GREEN and you will see a new message on your OD01, indicating the Device Name (for easy ID when you have multiple chips running) and several sensor parameters.
+When your CW01 connects successfully, the LED will turn GREEN and you will see a new message on your OD01, indicating the Device Name (for easy ID when you have multiple chips running) and several sensor parameters.
 
 ![](tutorial-images/cw01-config-connected.png)
 
 Congratulations! You have an active connection to the Data Dashboard.
+
+If you are following the Quick Start Guide, follow [this link back to the Quick Start Guide](quick-start#data-dashboard) to continue. We're almost done!
 
 ## Additional Reading
 

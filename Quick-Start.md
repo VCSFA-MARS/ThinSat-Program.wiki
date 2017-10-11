@@ -33,6 +33,8 @@ This guide will walk you through 4 basic steps to getting up and running. By the
    After the ThinSat kit chips have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard
 
     [Jump to section 4](#data-dashboard)
+    
+***
 
 # Computer Setup
 
@@ -43,6 +45,8 @@ For this section you only need a Windows computer and an internet connection. Yo
 Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
 
 [Back to Table of Contents](#getting-started-steps)
+
+***
 
 # xChip Setup
 
@@ -99,6 +103,8 @@ Now that you know how the xChips go together, follow our [Firmware Upload tutori
 
 [Back to Table of Contents](#getting-started-steps)
 
+***
+
 # xChip Configuration
 
 In this section we're going to get your xChips connected to the internet so they can start sending data to the Data Dashboard. This process might seem complex at first, but it's really not bad. And once you have this working, your xChips will remember the configuration the next time you use them!
@@ -125,7 +131,7 @@ Whatever internet connection you use will need to have access to two sites:
 
 If you are in a school, chances are there are firewalls setup that may limit access to these sites and ports. Follow **[this guide]** to use a computer to check your connectivity. If you are having difficulty, ask your IT department about getting access. They can look at our [[ThinSat Internet Requirements]] page for reference.
 
-> **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend using your cellphone hotspot to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
+> **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend [[using your cellphone hotspot]] to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
 
 ### WiFi Enabled Device Details
 
@@ -137,8 +143,9 @@ Ok, now that we read through the technical details, grab your computer and a CW0
 
 Once you have your CW01 connected to the internet, you're ready to move on to the last step, which is using the Data Dashboard!
 
-
 [Back to Table of Contents](#getting-started-steps)
+
+***
 
 # Data Dashboard
 
