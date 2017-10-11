@@ -174,7 +174,7 @@ Once you have your xChips all clicked together, jump over to the [Space Data Das
 
 # All Done
 
-Congratulations, you went from a box of bits and pieces to having a working XinaBox kit, streaming live data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom and prepare for your first Balloon Mission.
+Congratulations, you went from a box of bits and pieces to having a working XinaBox Kit streaming live data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom and prepare for your first Balloon Mission.
 
 Now that you've been through this Quick Start Guide, you have worked through all of the potential stumbling blocks. Let's review what we've learned:
 
