@@ -101,6 +101,27 @@ Now that you know how the xChips go together, follow our [Firmware Upload tutori
 
 # xChip Configuration
 
+In this section we're going to get your xChips connected to the internet so they can start sending data to the Data Dashboard. This process might seem complex at first, but it's really not bad. And once you have this working, your xChips will remember the configuration the next time you use them!
+
+## What do we need
+
+You need a WiFi internet connection that uses [WPA or WPA2 security](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access). That means you type in a password. If your internet hotspot pops up a webpage where you have to click "accept" then you're going to need to find another hotspot. 
+
+A solution that works very well is to use a cell phone as a mobile hotspot. This is especially useful during the Balloon Missions, when you might have a "chase team" driving out to recover your balloon.
+
+Whatever internet connection you use will need to have access to two sites:
+
+| Website          | Ports                  |
+|------------------|------------------------|
+| mqtt.xinabox.cc  | tcp 1883               |
+| link.xinabox.cc  | tcp & udp 8441-8443    |
+
+If you are in a school, chances are there are firewalls setup that may limit access to these sites and ports. Follow **[this guide]** to use a computer to check your connectivity. If you are having difficulty, ask your IT department about getting access. They can look at our [[ThinSat Internet Requirements]] page for reference.
+
+> **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend using your cellphone hotspot to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
+
+
+
 
 [Back to Table of Contents](#getting-started-steps)
 
