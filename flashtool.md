@@ -53,15 +53,17 @@ If you have been following the [Quick Start Guide](quick-start), then you alread
 
 1. With the COM port selected and the XINABOX firmware selected, click the “Flash” button.
 
-   If everything worked, you will see your CW01’s MAC address populate the field in the FlashTool and the progress bar should begin to animate. Flashing the chip may take up to 2 minutes.
+   If everything worked, you will see your CW01’s MAC address populate the field in the FlashTool and the progress bar should begin to animate. The light on the IP01 will illuminate blue with flashing red and green as the data is transmitted. 
+    
+   Flashing the chip may take up to 2 minutes.
 
    ![Animation showing firmware flash completing successfully.](tutorial-images/FlashTool-Finished-Flash.gif)
 
-1. Once complete, you will see a green checkmark in the lower left-hand corner of the FlashTool window.
+1. Once complete, you will see a green checkmark in the lower left-hand corner of the FlashTool window. The CW01 will reboot and start running the new firmware. You will see the OD01 display some information about the chip and the CW01 light will illuminate steady blue.
 
    That’s it, you’re done! Now your CW01 is set up for lab work or to be a [Ground Station](build-your-ground-station) for a balloon mission.
    
-If you're following the [Quick Start Guide](quick-start) you may want to take this opportunity to flash all of your CW01 WiFi modules now. Just click the OD01 and IP01 xChips onto each one of your new CW01 WiFi modules and follow the [Flash your xChips](#flashing-your-xchip)
+If you're following the [Quick Start Guide](quick-start) you may want to take this opportunity to flash all of your CW01 WiFi modules now. Just click the OD01 and IP01 xChips onto each one of your new CW01 WiFi modules and follow the [Flash your xChips](#flashing-your-xchip) steps again until they're all flashed.
 
 Jump to [Configure the CW01 for Data Upload](Configure-the-CW01) to learn how to connect your xChips to WiFi and start uploading your data to the Data Dashboard!
 
