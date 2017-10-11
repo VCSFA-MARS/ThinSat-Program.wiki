@@ -8,7 +8,7 @@ Have no fear, we'll get you up and running in no time.
 
 # Four Steps to Get Started
 
-This guide will walk you through four basic steps to getting up and running. By the end of this guide, you will be on the Data Dashboard watching your sensor data updating live!
+This guide will walk you through four basic steps to get you up and running. By the end of this guide, you will be on the Data Dashboard watching your sensor data updating live!
 
 1. **Set up your computer and get the configuration tools**
 
