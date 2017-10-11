@@ -63,9 +63,11 @@ If you have been following the [Quick Start Guide](quick-start), then you alread
 
    That’s it, you’re done! Now your CW01 is set up for lab work or to be a [Ground Station](build-your-ground-station) for a balloon mission.
    
-If you're following the [Quick Start Guide](quick-start) you may want to take this opportunity to flash all of your CW01 WiFi modules now. Just click the OD01 and IP01 xChips onto each one of your new CW01 WiFi modules and follow the [Flash your xChips](#flashing-your-xchip) steps again until they're all flashed.
+If you're following the [Quick Start Guide](quick-start) you may want to take this opportunity to flash all of your CW01 WiFi modules now. Just click the OD01 and IP01 xChips onto each one of your new CW01 WiFi modules and follow the [Flash your xChips](#flashing-your-xchip) steps again until they're all flashed. 
 
-Jump to [Configure the CW01 for Data Upload](Configure-the-CW01) to learn how to connect your xChips to WiFi and start uploading your data to the Data Dashboard!
+When you are done flashing your chips, follow [this link back to the Quick Start Guide](quick-start#xchip-configuration) to continue. We're more than halfway done!
+
+Non Quick-Starters can jump to [Configure the CW01 for Data Upload](Configure-the-CW01) to learn how to connect your xChips to WiFi and start uploading your data to the Data Dashboard!
 
 ## Troubleshooting
 
