@@ -150,4 +150,42 @@ Once you have your CW01 connected to the internet, you're ready to move on to th
 
 # Data Dashboard
 
+Now that you've made it this far, you have actually sent data to the [Space Data Dashboard](sdd1.nsldata.com)! Except, if you've been following this guide, there hasn't been any sensor data to record. That's no fun. Let's open some more packets from the ThinSat Kit so we can add some sensors and start using the Dashboard.
+
+Find the following xChips in your ThinSat Kit:
+
+| Quantity | xChip | Description      |
+|:--------:|-------|------------------|
+| 1        | SL01  | Light Sensor     |
+| 1        | SW01  | Weather Sensor   |
+| 2        | ----  | Connector Pieces |
+
+Add these to the assembly you used in the [last section](#xchip-configuration). When you're done, it should look something like this:
+
+![](startup-guide-images/data-dashboard-assembly.jpg)
+
+Once you have your xChips all clicked together, jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
+
+
+
 [Back to Table of Contents](#getting-started-steps)
+
+***
+
+# All Done
+
+Congratulations, you went from a box of bits and pieces to having a working XinaBox kit, streaming live data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom and prepare for your first Balloon Mission.
+
+Now that you've been through this Quick Start Guide, you have worked through all of the potential stumbling blocks. Let's review what we've learned:
+
+1. Downloaded and installed the drivers needed for your computer to program the xChips
+2. Flashed the CW01 xChip with the latest XinaBox firmware
+3. Connected to your CW01 and configured it to use your Wi-Fi internet connection
+4. Added your CW01 to the Space Data Dashboard
+5. Plotted your live data on the Space Data Dashboard and downloaded your data
+
+That's a lot of stuff! These skills will let you tackle nearly any issue you may encounter while running Phase 1 of the ThinSat Program. 
+
+Thank you for participating in the ThinSat Program and good luck in your experiments!
+
+[Back to the ThinSat Program Wiki Home](home)
