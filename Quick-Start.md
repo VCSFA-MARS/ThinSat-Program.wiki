@@ -18,13 +18,13 @@ This guide will walk you through four basic steps to getting up and running. By 
    
 2. **Update the XinaBox chips with the latest firmware**
 
-   We will use the Windows machine we set up in the previous section. This part only needs to be done once and then the kits are good for the rest of the program! (Unless you are doing more advanced things, which we will discuss elsewhere)
+   We will use the Windows machine we set up in the previous section. This part only needs to be done once and then the kits are good for the rest of the program (Unless you are doing more advanced things, which we will discuss elsewhere).
 
     [Jump to Section 2](#xchip-setup)
 
 3. **Configure your XinaBox chips to connect to the internet**
 
-   You can configure your XinaBox chips with any WiFi enabled device. Use your cell phone, a tablet, or any computer!
+   You can configure your XinaBox chips with any WiFi enabled device. Use your cell phone, a tablet, or any computer.
 
     [Jump to Section 3](#xchip-configuration)
 
