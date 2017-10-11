@@ -150,7 +150,7 @@ Once you have your CW01 connected to the internet, you're ready to move on to th
 
 # Data Dashboard
 
-Now that you've made it this far, you have actually sent data to the [Space Data Dashboard](sdd1.nsldata.com)! Except, if you've been following this guide, there hasn't been any sensor data to record. That's no fun. Let's open some more packets from the ThinSat Kit so we can add some sensors and start using the Dashboard.
+Now that you've made it this far, you have actually sent data to the [Space Data Dashboard](https://sdd1.nsldata.com)! Except, if you've been following this guide, there hasn't been any sensor data to record. That's no fun. Let's open some more packets from the ThinSat Kit so we can add some sensors and start using the Dashboard.
 
 Find the following xChips in your ThinSat Kit:
 
