@@ -100,6 +100,8 @@ Not bad, right? Now add an OD01 Display Module. This is the assembly we will use
 
 ![](startup-guide-images/programming-assembly.jpg)
 
+## Flashing your xChips
+
 Now that your xChips are together, we will use the assembly we just made and the computer we setup in the in the last section. If you haven't done so already, follow the [Computer Setup Gude](#computer-setup) before moving on to the [FlashTool Tutorial](flashtool).
 
 When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
