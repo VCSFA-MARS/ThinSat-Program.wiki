@@ -167,6 +167,8 @@ Grab an SW01 Light Sensor Module and an SW01 Weather Sensor module from your Thi
 
 ![](startup-guide-images/data-dashboard-assembly.jpg)
 
+## Using the Space Data Dashboard
+
 Once you have your xChips all clicked together, jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
 
 [Back to Table of Contents](#four-steps-to-get-started)
