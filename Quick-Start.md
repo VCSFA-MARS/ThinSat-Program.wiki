@@ -20,13 +20,13 @@ This guide will walk you through four basic steps to get you up and running. By 
 
    We will use the Windows machine we set up in the previous section. This update only needs to be done once and then the kits are good for the rest of the ThinSat Program (unless you are doing more advanced things, which we will discuss elsewhere).
 
-    [Jump to Section 2: xChip Setup](#xchip-setup)
+    [Jump to Section 2: Connect your xChips to the Internet](#xchip-setup)
 
 3. **Configure your xChips to connect to the internet**
 
    You can configure your xChips with any Wi-Fi enabled device. Use your cell phone, a tablet, or any computer.
 
-    [Jump to Section 3: xChip Configuration](#xchip-configuration)
+    [Jump to Section 3: xChip Configuration](#connect-your-xchips-to-the-internet)
 
 4. **Log on to the Data Dashboard and see your data**
 
@@ -110,7 +110,7 @@ When you're done with that, come back here and we'll learn how to get them conne
 
 ***
 
-# xChip Configuration
+# Connect Your xChips to the Internet
 
 In this section we're going to get your xChips connected to the internet so they can start sending data to the Data Dashboard. And once you have this working, your xChips will remember the configuration the next time you use them!
 
@@ -149,23 +149,25 @@ Once you have your CW01 connected to the internet, you're ready to move on to th
 
 # Data Dashboard
 
-Now that you've made it this far, you have actually sent data to the [Space Data Dashboard](https://sdd1.nsldata.com)! Except, if you've been following this guide, there hasn't been any sensor data to record. That's no fun. Let's open some more packets from the ThinSat Kit so we can add some sensors and start using the Dashboard.
+Now that you've made it this far, you have connected to the [Space Data Dashboard](https://sdd1.nsldata.com)! Except, if you've been following this guide, there hasn't been any sensor data to record. That's no fun. Let's open some more packets from the ThinSat Kit so we can add some sensors and start using the Dashboard.
 
-Find the following xChips in your ThinSat Kit:
+You will need the following xChips from your ThinSat Kit:
 
 | Quantity | xChip | Description      |
 |:--------:|-------|------------------|
+| 1        | IP01  | USB Adapter      |
+| 1        | CW01  | Wi-Fi Module     |
+| 1        | OD01  | Display Module   |
 | 1        | SL01  | Light Sensor     |
 | 1        | SW01  | Weather Sensor   |
-| 2        | ----  | Connector Pieces |
+| 5        | ----  | Connector Pieces |
 
-Add these to the assembly you used in the [last section](#xchip-configuration). When you're done, it should look something like this:
+
+Grab an SW01 Light Sensor Module and an SW01 Weather Sensor module from your ThinSat Kit. Click these on to the assembly you used in the [last section](#connect-your-xchips-to-the-internet). When you're done, it should look something like this:
 
 ![](startup-guide-images/data-dashboard-assembly.jpg)
 
 Once you have your xChips all clicked together, jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
-
-
 
 [Back to Table of Contents](#four-steps-to-get-started)
 

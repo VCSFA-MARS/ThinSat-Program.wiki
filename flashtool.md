@@ -65,7 +65,7 @@ If you have been following the [Quick Start Guide](quick-start), then you alread
    
 If you're following the [Quick Start Guide](quick-start) you may want to take this opportunity to flash all of your CW01 WiFi modules now. Just click the OD01 and IP01 xChips onto each one of your new CW01 WiFi modules and follow the [Flash your xChips](#flashing-your-xchip) steps again until they're all flashed. 
 
-When you are done flashing your chips, follow [this link back to the Quick Start Guide](quick-start#xchip-configuration) to continue. We're more than halfway done!
+When you are done flashing your chips, follow [this link back to the Quick Start Guide](quick-start#connect-your-xchips-to-the-internet) to continue. We're more than halfway done!
 
 Non Quick-Starters can jump to [Configure the CW01 for Data Upload](Configure-the-CW01) to learn how to connect your xChips to WiFi and start uploading your data to the Data Dashboard!
 
