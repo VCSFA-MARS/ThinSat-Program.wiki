@@ -112,17 +112,15 @@ When you're done with that, come back here and we'll learn how to get them conne
 
 # xChip Configuration
 
-In this section we're going to get your xChips connected to the internet so they can start sending data to the Data Dashboard. This process might seem complex at first, but it's really not bad. And once you have this working, your xChips will remember the configuration the next time you use them!
+In this section we're going to get your xChips connected to the internet so they can start sending data to the Data Dashboard. And once you have this working, your xChips will remember the configuration the next time you use them!
 
-## What do we need
-
-All you need to get going now are three things:
+All you need to get going are these three things:
 
 1. Wi-Fi Internet Hot Spot
 2. Wi-Fi enabled device with a web browser
-3. A CW01 Wi-Fi Module that you flashed in the [last section](#xchip-setup)
+3. A CW01 Wi-Fi Module that you flashed in the [FlashTool Tutorial](flashtool)
 
-### Wi-Fi HotSpot Detials
+### Wi-Fi HotSpot detials
 
 You need a Wi-Fi internet connection that uses [WPA or WPA2 security](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access). That means you type in a password. If your internet hotspot pops up a webpage where you have to click "accept" then you're going to need to find another hotspot. 
 
