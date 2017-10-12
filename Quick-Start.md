@@ -8,7 +8,7 @@ Have no fear, we'll get you up and running in no time.
 
 # Four Steps to Get Started
 
-This guide will walk you through four basic steps to get you up and running. By the end of this guide, you will be on the Data Dashboard watching your live sensor data!
+This guide will walk you through four basic steps to get you up and running. By the end of this guide, you will be on the Data Dashboard watching your sensor data updating live!
 
 1. **Set up your computer and get the configuration tools**
 
@@ -82,9 +82,9 @@ Take out one each of the IP01 USB Modules, CW01 Wi-Fi Modules, and OD01 USB Adap
 
 The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it. The only rule is that the xChips all have to be facing "up." So how can you tell?
 
-![](startup-guide-images/xchip-orientation.jpg )
-
 Each xChip has a name (like CW01) printed on the top side of the chip. If you can read the names on all of your xChips, then they're all right-side-up!
+
+![](startup-guide-images/xchip-orientation.jpg )
 
 As long as you follow the rule above, xChips can be clicked together any way the edge connecters line up. Look at the different ways you can assemble the IP01 USB Module and the CW01 Wi-Fi Module:
 
@@ -100,7 +100,9 @@ Not bad, right? Now add an OD01 Display Module. This is the assembly we will use
 
 ![](startup-guide-images/programming-assembly.jpg)
 
-Now that you know how the xChips go together, follow our [Firmware Upload tutorial](flashtool) to load the XinaBox firmware onto the CW01 Wi-Fi modules. It will use this assembly we just made and the computer we setup in the [previous section](#computer-setup). When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
+Now that your xChips are together, we will use the assembly we just made and the computer we setup in the in the last section. If you haven't done so already, follow the [Computer Setup Gude](#computer-setup) before moving on to the [FlashTool Tutorial](flashtool).
+
+When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
