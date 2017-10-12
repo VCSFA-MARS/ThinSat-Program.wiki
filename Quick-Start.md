@@ -116,11 +116,11 @@ In this section we're going to get your xChips connected to the internet so they
 
 All you need to get going are these three things:
 
-1. Wi-Fi Internet Hot Spot
-2. Wi-Fi enabled device with a web browser
+1. Wi-Fi Internet hotspot
+2. The computer you set up at the [beginning of this tutorial](#computer-setup)
 3. A CW01 Wi-Fi Module that you flashed in the [FlashTool Tutorial](flashtool)
 
-### Wi-Fi HotSpot detials
+### Wi-Fi hotspot details
 
 You need a Wi-Fi internet connection that uses [WPA or WPA2 security](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access). That means you type in a password. If your internet hotspot pops up a webpage where you have to click "accept" then you're going to need to find another hotspot. 
 
@@ -133,13 +133,9 @@ Whatever internet connection you use will need to have access to two sites:
 | mqtt.xinabox.cc  | tcp 1883               |
 | link.xinabox.cc  | tcp & udp 8441-8443    |
 
-If you are in a school, chances are there are firewalls setup that may limit access to these sites and ports. Follow **[this guide]** to use a computer to check your connectivity. If you are having difficulty, ask your IT department about getting access. They can look at our [[ThinSat Internet Requirements]] page for reference.
+If you are in a school, chances are there are firewalls setup that may limit access to these sites and ports. Follow **[this technical troubleshooting guide](internet-connectivity-testing)** to use a computer to check your connectivity. If you are having difficulty, ask your IT department about getting access. They can look at our [[ThinSat Internet Requirements]] page for reference.
 
 > **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend [[using your cellphone hotspot]] to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
-
-### Wi-Fi enabled device details
-
-I know that "Wi-Fi Enabled Device" sounds fancy, but we're really just saying anything with a browser. Virtually any desktop, laptop, smartphone, or tablet should do the trick. For the Quick Start Guide, we will use the computer we setup back in [Section 1](#computer-setup).
 
 ## Configuring your CW01 for Internet access
 
