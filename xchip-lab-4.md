@@ -139,6 +139,9 @@ Once the code is uploaded, you will notice a red blinking light on the CW01 xChi
 
 Follow these instructions to establish a serial connection:
 1. Flick the switch from B to A
+
+![](tutorial-images/aanddce.jpeg)
+
 2. Open the Serial Monitor
 3. Type `go` into the serial monitor.
 
