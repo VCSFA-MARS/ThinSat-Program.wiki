@@ -40,8 +40,15 @@ This can be found easily with spotlight search (command space or the magnifying 
 
 ![](startup-guide-images/network-utility.gif)
 
-**Success: **
+**Success:**
 You should see a message that says `Open TCP Port: 1883`
 
 **Problem:**
-Your message doesn't have an open port
+Your scan completes without reporting an open port:
+```
+Port Scan has started…
+
+Port Scanning host: 35.185.54.99
+
+Port Scan has completed…
+```
