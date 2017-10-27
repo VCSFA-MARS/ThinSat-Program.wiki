@@ -60,3 +60,10 @@ link.xinabox.cc
 ```
 
 ![](startup-guide-images/blynk-port-scan-mac.png)
+
+Jump to [Interpreting your Results](#interpreting-your-results)
+
+#Interpreting Your Results
+
+If you had any of your scans show addresses and ports not open, you will need to look at your internet connection's firewall settings. This is probably a job for your IT department. Refer them to our [ThinSat Information for IT](thinsat-internet-requirements) page and ask them to get you set up properly. 
+
