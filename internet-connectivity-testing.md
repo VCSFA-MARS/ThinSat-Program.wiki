@@ -52,3 +52,11 @@ Port Scanning host: 35.185.54.99
 
 Port Scan has completed…
 ```
+
+**Step 7:** Repeat Steps 4 and 5 with the following parameters:
+```
+link.xinabox.cc
+8441 to 8443
+```
+
+![](startup-guide-images/blynk-port-scan-mac.png)
