@@ -12,6 +12,8 @@ We need to be sure whatever Wi-Fi internet connection your xChips use can reach 
 
 [Steps for Windows 8](#computers-running-windows-8)
 
+[Interpreting your Results](#interpreting-your-results)
+
 ***
 
 ## Apple Mac Computers running OS X 
