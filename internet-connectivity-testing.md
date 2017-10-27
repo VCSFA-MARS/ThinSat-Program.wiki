@@ -26,6 +26,8 @@ This process is pretty painless on a Mac.
 
 This can be found easily with spotlight search (command space or the magnifying glass icon on the system menu bar).
 
+![](startup-guide-images/port-scan-mac.png)
+
 **Step 3:** Click on the "Port Scan" tab
 
 **Step 4:** Enter the mqtt server address:
