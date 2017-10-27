@@ -30,13 +30,9 @@ This can be found easily with spotlight search (command space or the magnifying 
 
 **Step 3:** Click on the "Port Scan" tab
 
-**Step 4:** Enter the mqtt server address:
+**Step 4:** Enter the mqtt server address: `mqtt.xinabox.cc`
 
-mqtt.xinabox.cc
-
-**Step 5:** Click "Only test ports between" and enter the port ranges
-
-1883 to 1883
+**Step 5:** Click "Only test ports between" and enter the port ranges `1883 to 1883`
 
 ![](startup-guide-images/port-scan-mqtt-mac.png)
 
