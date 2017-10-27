@@ -6,13 +6,13 @@ We need to be sure whatever Wi-Fi internet connection your xChips use can reach 
 
 # Instructions for checking on different operating systems:
 
-[Steps for Mac OS X](#apple-mac-computers-running-os-x)
+* [Steps for Mac OS X](#apple-mac-computers-running-os-x)
 
-[Steps for Windows 10](#computers-running-windows-10)
+* [Steps for Windows 10](#computers-running-windows-10)
 
-[Steps for Windows 8](#computers-running-windows-8)
+* [Steps for Windows 8](#computers-running-windows-8)
 
-[Interpreting your Results](#interpreting-your-results)
+* [Interpreting your Results](#interpreting-your-results)
 
 ***
 
