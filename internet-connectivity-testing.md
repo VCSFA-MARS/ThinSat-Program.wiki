@@ -4,6 +4,16 @@ Checking that the ThinSat servers are reachable through your internet connection
 
 We need to be sure whatever Wi-Fi internet connection your xChips use can reach our servers. The easiest way to do this is to connect a computer to the same Wi-Fi internet. Then follow these steps to verify that you can reach our servers.
 
+# Instructions for checking on different operating systems:
+
+[Steps for Mac OS X](#apple-mac-computers-running-os-x)
+
+Steps for Windows 10
+
+Steps for Windows 8
+
+***
+
 ## Apple Mac Computers running OS X 
 
 This process is pretty painless on a Mac.
