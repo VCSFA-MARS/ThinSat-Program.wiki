@@ -8,9 +8,9 @@ We need to be sure whatever Wi-Fi internet connection your xChips use can reach 
 
 [Steps for Mac OS X](#apple-mac-computers-running-os-x)
 
-Steps for Windows 10
+[Steps for Windows 10](computers-running-windows-10)
 
-Steps for Windows 8
+[Steps for Windows 8](computers-running-windows-8)
 
 ***
 
@@ -63,7 +63,20 @@ link.xinabox.cc
 
 Jump to [Interpreting your Results](#interpreting-your-results)
 
+***
+
+## Computers running Windows 10
+
+Instructions coming soon
+
+***
+
+## Computers running Windows 8
+
+Instructions coming soon
+
+***
+
 # Interpreting Your Results
 
 If you had any of your scans show addresses and ports not open, you will need to look at your internet connection's firewall settings. This is probably a job for your IT department. Refer them to our [ThinSat Information for IT](thinsat-internet-requirements) page and ask them to get you set up properly. 
-
