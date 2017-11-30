@@ -1,18 +1,15 @@
 # Welcome to the ThinSat Lessons wiki!
 
-## What's this all about?
-
-What is the ThinSat Program? Learn the basics at our [introduction page](xChip-introduction).
-
 ## Getting Started with your ThinSat Kit
 
-Are you new to the ThinSat Program? Did you just get a Kit and you want to start using it? Check out our [Quick Start Guide](quick-start) and we'll have you up and running lickety-split.
+The [Quick Start Guide](quick-start) has been made to help teachers and students collect data and display it on the Data Dashboard. Use this guide when launching your WeatherSat balloon.
 
 [xChip Glossary](chip-glossary)
 
 # Phase 1 xChip Coding
 
-Here you will find self-paced lessons and tutorials that serve as an introduction to programming using the xChips.
+Here you will find self-paced lessons and tutorials that serve as an introduction to programming using the xChips. 
+These tutorials are awesome for learning coding fundamentals but ARE NOT used to get your data on the Data Dashboard.
 Bonus codes are for those who want to try more advanced programming and are presented as is.
 
 [Installation and Set-Up](xchip-setup)
