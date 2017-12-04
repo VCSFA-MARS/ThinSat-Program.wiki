@@ -25,3 +25,9 @@ MD01 | Blank Chip (for structure and wiring)
 
 If you are launching your Weather Sat in a frame to simulate the ThinSat enclosure, not that you will need to install the OC01 Burn Wire Module and the CR03 Radio Module on one of the edges so they face outward. The antenna is easy to see, but the Burn Wire Module has screw terminals that need to be unobstructed so your balloon cut-down  wire can be installed.
 
+# What to Expect
+
+When assembled and powered on, the CR03 Radio Module status LED should illuminate BLUE. If you have a connection to a Ground Station, the Ground Station's CR03 Radio Module status LED should illuminate GREEN. When testing the OC01 Burn Wire Module, you should see a small red LED illuminate next to the corresponding set of screw terminals. 
+
+
+![](tutorial-images/OC01-Labled.jpg)
