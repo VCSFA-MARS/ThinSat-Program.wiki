@@ -44,6 +44,8 @@ For this section you only need a Windows computer and an internet connection. Yo
 
 Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
 
+> Non-Windows users, go to the [[Non-Windows User]] page for information on working on xChips without a Windows machine.
+
 [Back to Table of Contents](#four-steps-to-get-started)
 
 ***
