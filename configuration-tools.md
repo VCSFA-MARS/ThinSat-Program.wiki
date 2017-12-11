@@ -1,14 +1,13 @@
-# Getting the Tools You Need 
- 
-This tutorial will show you how to download the drivers, tools, and firmware you will need to get up and running. If that sounds like a lot, don't worry. We only need these few things: 
- 
-1. [USB Drivers](#usb-drivers), to let you program your XinaBox chips 
-2. [Firmware Updater for the XinaBox Wi-Fi chip](#download-flashtool) (called FlashTool) 
-3. [Firmware Updater for the XinaBox Radio Module](#download-xloader) (called XLoader) 
-4. [Firmware files for the Radio Modules](download-firmware-files) (lets you select the frequency you use) 
- 
-# USB Drivers 
- 
+# Getting the Tools You Need
+
+This tutorial will show you how to download the drivers, tools, and firmware you will need to get up and running. If that sounds like a lot, don't worry. We only need these few things:
+
+1. [USB Drivers](#usb-drivers), to let you program your XinaBox chips
+3. [Firmware Updater for the XinaBox Radio Module](#download-xloader) (called XLoader)
+4. [Firmware files for the Radio Modules](download-firmware-files) (lets you select the frequency you use)
+
+# USB Drivers
+
 The XinaBox kit uses a special USB interface chip called the IP01 for power and programming. We will need FTDI Virtual Com Port drivers to make this work. Most new operating systems have these installed by default, but we recommend installing the latest version to prevent issues in later steps.  
 
 1. Download the latest FTDI Virtual COM Port Drivers Installer:
@@ -25,16 +24,8 @@ The XinaBox kit uses a special USB interface chip called the IP01 for power and 
 
 That's it for drivers!
 
-# Download FlashTool
-
-Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
-
-![](startup-guide-images/flashtool-download.png)
-
-> Download the file indicated in the image above  
 
 # Download xLoader
-
 
 
 Your CR03 radio modules come with no program loaded. Before you can use them, you will need to "flash" them with a program that tells them what frequency to use and how to communicate with the xChips.
