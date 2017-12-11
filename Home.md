@@ -2,7 +2,7 @@
 
 ## Getting Started with your ThinSat Kit
 
-The [Quick Start Guide](quick-start) has been made to help teachers and students collect data and display it on the Data Dashboard. Use this guide when launching your WeatherSat balloon.
+The [Quick Start Guide](quick-start) has been made to help teachers and students collect data and display it on the Data Dashboard. Use this guide to familiarize yourself with the steps required for the Engineering Model and the Balloon Launch.
 
 [xChip Glossary](chip-glossary)
 
@@ -14,7 +14,7 @@ The [Quick Start Guide](quick-start) has been made to help teachers and students
 
 Here you will find self-paced lessons and tutorials that serve as an introduction to programming using the xChips. Do as many or as few as you want, and then after you can try writing your own codes!
 
-These tutorials are awesome for learning coding fundamentals but ARE NOT used to get your data on the Data Dashboard.
+These tutorials are awesome for learning coding fundamentals but ARE NOT used to get your data on the Data Dashboard or launch the balloon.
 
 Bonus codes are for those who want to try more advanced programming and are presented as is.
 
@@ -24,7 +24,7 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 ***
 
-[Lab 0: Blink!](xchip-lab-0.md)
+[Lab 0: Blink!](xchip-lab-0)
 > [Bonus Code 0: Blue Fade](xchip-bonus-0.md)
 
 [Lab 1: Hello World!](xchip-lab-1)
@@ -47,11 +47,11 @@ Lab 6: Desktop Weather Station
 
 ***
 # Phase 1 Engineering Model
-Get Data to the Dashboard: A Flowchart
+[Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/Dashboard%20Flowchart.docx)
 
 > [Use FlashTool to configure WiFi Connection](flashtool.md)
 
-[[Build your WeatherSat]]
+[Build your WeatherSat](Build-your-WeatherSat.md)
 
 Data Dashboard
 
@@ -63,13 +63,10 @@ The Balloon launch is the next step from your engineering model
 
 Launch Day Checklist
 
-
-
 > [Use xLoader to flash your radio chips](xloader.md)
->
 
-[[Build your Ground Station]]
+[Build your Ground Station](Build-your-Ground-Station.md)
 
-Blynk App
+[Blynk App](blynk.md)
 
 Launch Troubleshooting
