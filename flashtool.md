@@ -1,5 +1,7 @@
 # What is the FlashTool?
 
+***Before beginning the FlashTool Tutorial, make sure that you have completed [configuration](configuration-tools.md) on all computers that will use the FlashTool.***
+
 The FlashTool programs the CW01 xChip to gather data from all of the sensors and send it over WiFi to the Data Dashboard.
 
 The process of using the FlashTool is called 'flashing'.
@@ -7,9 +9,6 @@ The process of using the FlashTool is called 'flashing'.
 After flashing you'll  need to [configure your Wifi connection](Configuring the CW01).
 
 ## Get FlashTool
-
-***Before beginning the FlashTool Tutorial, make sure that you have completed [configuration](configuration-tools.md) on all computers that will use the FlashTool.***
-
 
 Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
 
@@ -69,7 +68,7 @@ Since we are programming the CW01, we need to put the switches on the IP01 into 
 
 1. Once complete, you will see a green checkmark in the lower left-hand corner of the FlashTool window. The CW01 will reboot and start running the new firmware. You will see the OD01 display some information about the chip and the CW01 light will illuminate steady blue.
 
-   That’s it, you’re done! Now your CW01 is set up for lab work or to be a [Ground Station](build-your-ground-station) for a balloon mission.
+   That’s it, you’re done! Now your CW01 is set up for your engineering model or to be a [Ground Station](build-your-ground-station) for a balloon mission.
 
 If you're setting up a lot of kits all at once, you may want to take this opportunity to flash all of your CW01 WiFi modules now.
 
