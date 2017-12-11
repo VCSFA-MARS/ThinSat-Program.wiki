@@ -5,14 +5,14 @@
 ***
 
 # Coding Labs
-* [xChip Programming Basics](xChip-Programming-Basics.md)
+* [xChip Programming Basics](xChip-Programming-Basics)
 * [Lab Troubleshooting](troubleshooting)
 
 # Engineering Model
-* [FlashTool](flashtool.md)
-* [Build your WeatherSat](Build-your-WeatherSat.md)
+* [FlashTool](flashtool)
+* [Build your WeatherSat](Build-your-WeatherSat)
 
 # Balloon Launch
-* [xLoader](xloader.md)
-* [Build your Ground Station](Build-your-Ground-Station.md)
+* [xLoader](xloader)
+* [Build your Ground Station](Build-your-Ground-Station)
 *
