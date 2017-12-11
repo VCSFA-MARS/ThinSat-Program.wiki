@@ -13,7 +13,7 @@ Chip | Description
 CR03 | Radio Module
 PB04 | Battery Module
 OC01 | Burn Wire Module
-SW01 |  Weather Sensor
+SW01 | Weather Sensor
 SL01 | Light Sensor
 SN01 | GPS Module
 SI01 | IMU (Accelerometer)
@@ -27,7 +27,7 @@ If you are launching your Weather Sat in a frame to simulate the ThinSat enclosu
 
 # What to Expect
 
-When assembled and powered on, the CR03 Radio Module status LED should illuminate BLUE. If you have a connection to a Ground Station, the Ground Station's CR03 Radio Module status LED should illuminate GREEN. When testing the OC01 Burn Wire Module, you should see a small red LED illuminate next to the corresponding set of screw terminals. 
+When assembled and powered on, the CR03 Radio Module status LED should illuminate BLUE. If you have a connection to a Ground Station, the Ground Station's CR03 Radio Module status LED should illuminate GREEN. When testing the OC01 Burn Wire Module, you should see a small red LED illuminate next to the corresponding set of screw terminals.
 
 
 ![](tutorial-images/OC01-Labled.jpg)
