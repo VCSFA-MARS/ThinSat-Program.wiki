@@ -1,4 +1,4 @@
-# Welcome to the ThinSat Lessons wiki!
+# Welcome to the ThinSat Phase 1 wiki!
 
 ## Getting Started with your ThinSat Kit
 
@@ -6,54 +6,70 @@ The [Quick Start Guide](quick-start) has been made to help teachers and students
 
 [xChip Glossary](chip-glossary)
 
-# Phase 1 xChip Coding
-
-Here you will find self-paced lessons and tutorials that serve as an introduction to programming using the xChips. 
-These tutorials are awesome for learning coding fundamentals but ARE NOT used to get your data on the Data Dashboard.
-Bonus codes are for those who want to try more advanced programming and are presented as is.
-
-[Installation and Set-Up](xchip-setup)
-
-[xChip Programming Basics](xChip-Programming-Basics)
-
-***
-
-[Lab 0: Blink!](xchip-lab-0)
-> [Bonus Code 0: Blue Fade](xchip-bonus-0)
-
-[Lab 1: Hello World!](xchip-lab-1)
-> [Bonus Code 1: Timer](xchip-bonus-1)
-
-[Lab 2: Light Sensor](xchip-lab-2)
-> [Bonus Code 2: Lux Logic](xchip-bonus-2)
-
-[Lab 3: Altitude and Pressure](xchip-lab-3)
-> [Bonus Code 3: Average Altitude](xchip-bonus-3)
-
-[Lab 4: Serial Monitor](xchip-lab-4)
-> [Bonus Code 4: Serial to OLED](xchip-bonus-4)
-
-[Lab 5: UV Rays](xchip-lab-5)
-
-[Lab Troubleshooting](troubleshooting)
-
-*** 
-# Phase 1 Balloon Launch
-
-Launch Day Checklist
+[ThinSat Internet Requirements]
 
 [Configuration Tools](configuration-tools)
 
-[[Build your Ground Station]]
-> [Use xLoader to flash your radio chips](xloader)
+# Phase 1 xChip Coding
+
+Here you will find self-paced lessons and tutorials that serve as an introduction to programming using the xChips. Do as many or as few as you want, and then after you can try writing your own codes!
+
+These tutorials are awesome for learning coding fundamentals but ARE NOT used to get your data on the Data Dashboard.
+
+Bonus codes are for those who want to try more advanced programming and are presented as is.
+
+[Installation and Set-Up for Arduino](xchip-setup)
+
+[xChip Programming Basics](xChip-Programming-Basics.md)
+
+***
+
+[Lab 0: Blink!](xchip-lab-0.md)
+> [Bonus Code 0: Blue Fade](xchip-bonus-0.md)
+
+[Lab 1: Hello World!](xchip-lab-1)
+> [Bonus Code 1: Timer](xchip-bonus-1.md)
+
+[Lab 2: Light Sensor](xchip-lab-2)
+> [Bonus Code 2: Lux Logic](xchip-bonus-2.md)
+
+[Lab 3: Altitude and Pressure](xchip-lab-3)
+> [Bonus Code 3: Average Altitude](xchip-bonus-3.md)
+
+[Lab 4: Serial Monitor](xchip-lab-4)
+> [Bonus Code 4: Serial to OLED](xchip-bonus-4.md)
+
+[Lab 5: UV Rays](xchip-lab-5)
+
+Lab 6: Desktop Weather Station
+
+[Lab Troubleshooting](troubleshooting)
+
+***
+# Phase 1 Engineering Model
+Get Data to the Dashboard: A Flowchart
+
+> [Use FlashTool to configure WiFi Connection](flashtool.md)
 
 [[Build your WeatherSat]]
-> [FlashTool](flashtool)
->
-> [Configure CW01 for Data Upload](configure-the-CW01)
-
-Blynk App
 
 Data Dashboard
+
+***
+
+# Phase 1 Balloon Launch
+
+The Balloon launch is the next step from your engineering model
+
+Launch Day Checklist
+
+
+
+> [Use xLoader to flash your radio chips](xloader.md)
+>
+
+[[Build your Ground Station]]
+
+Blynk App
 
 Launch Troubleshooting
