@@ -43,7 +43,7 @@ Bonus codes are for those who want to try more advanced programming and are pres
     
 Lab 6: Desktop Weather Station
     
-[Lab Troubleshooting](troubleshooting)
+[[Lab Troubleshooting|troubleshooting]]
 
 ***
 
