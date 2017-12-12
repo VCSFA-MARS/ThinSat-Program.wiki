@@ -8,7 +8,7 @@ The Arduino IDE is an open-source software for programming various electronic de
 
   You will see a programming window with an empty program template. This is the basic required structure of the Arduino language.
 
-  ![Arduino IDE with a new program in the editor window](tutorial-images/new-program-window.png)
+  ![Arduino IDE with a new program in the editor window](code-labs/images/new-program-window.png)
 
   If you have already used the Arduino IDE, your window may have different text. Arduino IDE starts up with the last program file open when you launch the program.
 

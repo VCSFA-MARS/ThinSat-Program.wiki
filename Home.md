@@ -20,7 +20,7 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 [Installation and Set-Up for Arduino](xchip-setup)
 
-[xChip Programming Basics](xChip-Programming-Basics.md)
+[[xChip Programming Basics|xChip-Programming-Basics]]
 
 ### Code Labs
 
