@@ -25,21 +25,21 @@ Bonus codes are for those who want to try more advanced programming and are pres
 ### Code Labs
 
 [[Lab 0: Blink!|xchip-lab-0]]
-> [[Bonus Code 0: Blue Fade|xchip-bonus-0.md]]
+> [[Bonus Code 0: Blue Fade|xchip-bonus-0]]
     
 [[Lab 1: Hello World!|xchip-lab-1]]
-> [[Bonus Code 1: Timer|xchip-bonus-1.md]]
+> [[Bonus Code 1: Timer|xchip-bonus-1]]
     
-[Lab 2: Light Sensor](xchip-lab-2)
-> [Bonus Code 2: Lux Logic](xchip-bonus-2.md)
+[[Lab 2: Light Sensor|xchip-lab-2]]
+> [[Bonus Code 2: Lux Logic|xchip-bonus-2]]
     
-[Lab 3: Altitude and Pressure](xchip-lab-3)
-> [Bonus Code 3: Average Altitude](xchip-bonus-3.md)
+[[Lab 3: Altitude and Pressure|xchip-lab-3]]
+> [[Bonus Code 3: Average Altitude|xchip-bonus-3]]
     
-[Lab 4: Serial Monitor](xchip-lab-4)
-> [Bonus Code 4: Serial to OLED](xchip-bonus-4.md)
+[[Lab 4: Serial Monitor|xchip-lab-4]]
+> [[Bonus Code 4: Serial to OLED|xchip-bonus-4]]
     
-[Lab 5: UV Rays](xchip-lab-5)
+[[Lab 5: UV Rays|xchip-lab-5]]
     
 Lab 6: Desktop Weather Station
     
