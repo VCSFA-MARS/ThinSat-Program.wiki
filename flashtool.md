@@ -72,7 +72,7 @@ Since we are programming the CW01, we need to put the switches on the IP01 into 
 
 If you're setting up a lot of kits all at once, you may want to take this opportunity to flash all of your CW01 WiFi modules now.
 
->It would be valuable to write down the MAC address of each CW01 at this time and number each kit. You will need this information when you are getting data onto the Dashboard later. See our handy [Kit Key](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/Kit%20Key.docx)
+>It would be valuable to write down the MAC address of each CW01 at this time and number each kit. You will need this information when you are getting data onto the Dashboard later. See our handy [MAC-Address-Log](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources)
 
 When you are done flashing your chips, follow [this link back to the Quick Start Guide](quick-start#connect-your-xchips-to-the-internet) to continue. We're more than halfway done!
 
@@ -80,7 +80,7 @@ Non Quick-Starters can jump to [Configure the CW01 for Data Upload](Configure-th
 
 # Configuring the CW01
 
- Please see the [Internet Requirements for the ThinSat program](ThinSat-Internet-Requirements.md) if you have not already.
+ Please see the [Internet Requirements for the ThinSat program](internet/ThinSat-Internet-Requirements.md) if you have not already.
 
 In these steps we are going to log onto your CW01 xChip and configure it to connect to WiFi. You must do this individually for each XinaBox Kit.
 
