@@ -1,5 +1,3 @@
-Test Local Branch
-
 # Welcome to the ThinSat Phase 1 wiki!
 
 ## Getting Started with your ThinSat Kit
