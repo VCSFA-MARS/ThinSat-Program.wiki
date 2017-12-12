@@ -28,7 +28,7 @@
 
 3. and in the "To computers using:" list, select "Wi-Fi"
 
-4. Click "Wi-Fi" options to name your network and set a password. Selecte "WPA2 Personal" for xChip compatability.
+4. Click "Wi-Fi" options to name your network and set a password. Select "WPA2 Personal" for xChip compatibility.
 
 5. Click "OK" to accept settings.
 

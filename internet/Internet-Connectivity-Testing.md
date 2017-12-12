@@ -22,13 +22,13 @@ This process is pretty painless on a Mac.
 
 **Step 1:** Connect to the same Wi-Fi network you plan to use for your xChips. This could be your school's Wi-Fi, a mobile hotspot, or even your phone's personal hotspot!
 
-![](startup-guide-images/connect-computer-to-wifi-mac.png)
+![](images/connect-computer-to-wifi-mac.png)
 
 **Step 2:** Open your "Network Utility"
 
 This can be found easily with spotlight search (command space or the magnifying glass icon on the system menu bar).
 
-![](startup-guide-images/port-scan-mac.png)
+![](images/port-scan-mac.png)
 
 **Step 3:** Click on the "Port Scan" tab
 
@@ -36,11 +36,11 @@ This can be found easily with spotlight search (command space or the magnifying 
 
 **Step 5:** Click "Only test ports between" and enter the port ranges `1883 to 1883`
 
-![](startup-guide-images/port-scan-mqtt-mac.png)
+![](images/port-scan-mqtt-mac.png)
 
 **Step 6:** Click "Scan" and wait for the results.
 
-![](startup-guide-images/network-utility.gif)
+![](images/network-utility.gif)
 
 **Success:**
 You should see a message that says `Open TCP Port: 1883`
@@ -61,7 +61,7 @@ link.xinabox.cc
 8441 to 8443
 ```
 
-![](startup-guide-images/blynk-port-scan-mac.png)
+![](images/blynk-port-scan-mac.png)
 
 Jump to [Interpreting your Results](#interpreting-your-results)
 
