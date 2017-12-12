@@ -33,11 +33,11 @@ Take IP01, CW01, and OD01 and click them together using the connectors.
 
 It should look something like this:
 
-![x-chip test assembly](tutorial-images/first-xchip-test.jpg)
+![x-chip test assembly](code-labs/images/first-xchip-test.jpg)
 
 Since we are programming the CW01, we need to put the switches on the IP01 into “programming mode,” which means “B” and “DCE.”
 
-![IP01 and CW01 connected with switches in B and DCE](tutorial-images/banddce.jpg)
+![IP01 and CW01 connected with switches in B and DCE](code-labs/images/banddce.jpg)
 
 ## Flashing your CW01
 

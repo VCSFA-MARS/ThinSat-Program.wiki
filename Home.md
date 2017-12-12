@@ -24,11 +24,11 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 ### Code Labs
 
-[Lab 0: Blink!](xchip-lab-0)
-> [Bonus Code 0: Blue Fade](xchip-bonus-0.md)
+[[Lab 0: Blink!|xchip-lab-0]]
+> [[Bonus Code 0: Blue Fade|xchip-bonus-0.md]]
     
-[Lab 1: Hello World!](xchip-lab-1)
-> [Bonus Code 1: Timer](xchip-bonus-1.md)
+[[Lab 1: Hello World!|xchip-lab-1]]
+> [[Bonus Code 1: Timer|xchip-bonus-1.md]]
     
 [Lab 2: Light Sensor](xchip-lab-2)
 > [Bonus Code 2: Lux Logic](xchip-bonus-2.md)

@@ -18,7 +18,7 @@ To perform this lab you will need:
 
 Click your pieces together using the connector pieces.
 
-![Lab 5 Setup](tutorial-images/lab-2-setup.JPG)
+![Lab 5 Setup](images/lab-2-setup.jpg)
 
 ### The Sun's Rays
 

@@ -21,14 +21,14 @@ Take the IP01 and CW01 and click them together using the connectors.
 
 It should look something like this:
 
-![lab 0 assembly](tutorial-images/lab-0-setup.jpg)
+![lab 0 assembly](images/lab-0-setup.jpg)
 
 Plug it into your USB port, which will power your circuit. The LEDs should flash momentarily while it boots up.
 
 ## Switches
 Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE." Some versions of the module will have the switches on the back side of the chip. Having the switches incorrectly configured is a common troubleshooting issue.
 
-![Switchy switches](tutorial-images/banddce.jpg)
+![Switchy switches](images/banddce.jpg)
 
 
 ## Run the Code

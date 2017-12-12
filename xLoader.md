@@ -29,7 +29,7 @@ Take one IP01 and one CR03 and click them together securely.
 
 Your IP01 switches need to be in a different position than the CW01 for programming. Set the switches to "A" and "DCE"
 
-![A and DCE](tutorial-images/aanddce.jpeg)
+![A and DCE](code-labs/images/aanddce.jpeg)
 
 ## Programming the CR03
 
