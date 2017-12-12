@@ -1,6 +1,6 @@
 # Configuring the CW01
 
-The CW01 xChip is the processor and WiFi module for your xSystem. Measurements from your sensors are gathered, bundled into data packets, and uploaded to the Data Servers over a WiFi internet connection.
+The CW01 xChip is the processor and Wi-Fi module for your xSystem. Measurements from your sensors are gathered, bundled into data packets, and uploaded to the Data Servers over a Wi-Fi internet connection.
 
 This page will take you through configuring your CW01 to connect to the internet and upload data successfully.
 
@@ -10,7 +10,7 @@ If you haven't already flashed your xChips, please go back to the [FlashTool Tut
 
 To perform the setup you will need:
 1. IP01 xChip- USB module
-2. CW01 xChip- WiFi module and processor
+2. CW01 xChip- Wi-Fi module and processor
 3. OD01 xChip- OLED display module
 4. SW01 xChip- Humidity, Pressure, and Temperature Sensor
 5. SL01 xChip- Light Sensor
@@ -39,7 +39,7 @@ While it is waiting to be configured, the CW01 will illuminate a solid blue LED 
     Connect to Hotspot:
      XINABOX_10755086
     Password is:
-     password
+     passwordWi-Fi
     In your browser:
      192.168.4.1
 ```
@@ -48,13 +48,13 @@ While it is waiting to be configured, the CW01 will illuminate a solid blue LED 
 
 ### Step 2: Connect to your CW01's configuration hotspot
 
-While the blue LED is on, your CW01 is creating its own WiFi hotspot for you. You may use any WiFi enabled device, including your phone or a tablet. This demonstration will be with a laptop, but the steps are the same.
+While the blue LED is on, your CW01 is creating its own Wi-Fi hotspot for you. You may use any Wi-Fi enabled device, including your phone or a tablet. This demonstration will be with a laptop, but the steps are the same.
 
-1.   Open your computer or phone's WiFi manager and look for a network that starts with `XINABOX` - it should match the name on your OD01 Display.
+1.   Open your computer or phone's Wi-Fi manager and look for a network that starts with `XINABOX` - it should match the name on your OD01 Display.
 
-![WiFi menu with XINABOX_10755086 listed](tutorial-images/cw01-config-wifi-menu.png)
+![Wi-Fi menu with XINABOX_10755086 listed](tutorial-images/cw01-config-wifi-menu.png)
 
-2. Select the XINABOX WiFi network.
+2. Select the XINABOX Wi-Fi network.
 
    Your device will connect to the CW01. After connection is established, you will be prompted for a password.
 
@@ -62,11 +62,11 @@ While the blue LED is on, your CW01 is creating its own WiFi hotspot for you. Yo
 
 3. Enter `password` in the Password field and join the network.
 
-![WiFi connection screen password entry. The Password is "password"](tutorial-images/cw01-config-password-entry.png)
+![Wi-Fi connection screen password entry. The Password is "password"](tutorial-images/cw01-config-password-entry.png)
 
 ## Use the CW01 Configuration Webpage
 
-Once you join your CW01's the XINABOX WiFi network, most devices will automatically take you to the configuration web interface.
+Once you join your CW01's the XINABOX Wi-Fi network, most devices will automatically take you to the configuration web interface.
 
 ![](tutorial-images/cw01-config-web-interface-main.png)
 
@@ -126,7 +126,7 @@ Once you save Device Configuration, you will come to a menu with fewer options.
 
 ![](tutorial-images/cw01-config-web-interface-menu2.png)
 
-If you are following the [Quick Start Guide](quick-start), running experiments in a classroom, or are not planning to use the CW01 as part of a ground station you can [skip Configure Blynk](#configure-wifi) and proceed directly to Configure WiFi.
+If you are following the [Quick Start Guide](quick-start), running experiments in a classroom, or are not planning to use the CW01 as part of a ground station you can [skip Configure Blynk](#configure-wifi) and proceed directly to Configure Wi-Fi.
 
 Blynk configuration is required to operate the "burn wire" module and to get live GPS maps during balloon flights. Click "Configure Blynk" and you will be brought to the following menu:
 
@@ -144,9 +144,9 @@ After your token has been entered, click "Save" and you will be presented with o
 
 Can you guess what we're going to do?
 
-### Configure WiFi
+### Configure Wi-Fi
 
-Click the Configure WiFi option and you will be presented with the following screen:
+Click the `Configure WiFi` option and you will be presented with the following screen:
 
 ![](tutorial-images/cw01-config-web-interface-wifi.png)
 
@@ -154,10 +154,10 @@ This is where we tell the CW01 what internet connection it will use to upload da
 
 If this is CW01 is intended to be used in the ground station of a balloon flight, consider what internet connection will be available during the mission.
 
-* Will you have a stationary ground station at your school, connected to your school's WiFi?
-* Will you have a mobile ground station that needs a WiFi hotspot from a cell phone?
+* Will you have a stationary ground station at your school, connected to your school's Wi-Fi?
+* Will you have a mobile ground station that needs a Wi-Fi hotspot from a cell phone?
 
-Select the WiFi network you wish to use from the list, or type the SSID into the field.
+Select the Wi-Fi network you wish to use from the list, or type the SSID into the field.
 
 Enter the password and click "Save." You will be presented with the following screen:
 
@@ -165,7 +165,7 @@ Enter the password and click "Save." You will be presented with the following sc
 
 ## Connecting to the Server
 
-Once you clicked save in the step above, your CW01 will save your configuration and attempt to connect to the Data Dashboard using the WiFi internet connection you specified above.
+Once you clicked save in the step above, your CW01 will save your configuration and attempt to connect to the Data Dashboard using the Wi-Fi internet connection you specified above.
 
 When your CW01 connects successfully, the LED will turn GREEN and you will see a new message on your OD01, indicating the Device Name (for easy ID when you have multiple chips running) and several sensor parameters.
 
