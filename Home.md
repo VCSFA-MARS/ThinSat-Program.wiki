@@ -53,11 +53,11 @@ These pages are all about developing your Weather Sat and preparing for your fli
 
 [Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/Dashboard%20Flowchart.docx)
 
-[Use FlashTool to configure WiFi Connection](flashtool.md)
+[Use FlashTool to configure WiFi Connection](flashtool)
 
-[Build your WeatherSat](Build-your-WeatherSat.md)
+[Build your WeatherSat](Build-your-WeatherSat)
 
-[[Data Dashboard]]
+[Data Dashboard](SDD-Startup-Guide)
 
 ***
 
