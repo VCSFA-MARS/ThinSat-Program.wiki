@@ -1,3 +1,13 @@
+## Table of Contents:
+1. [What is the FlashTool?](What-is-the-FlashTool?)
+2. [Get FlashTool]
+3. [Assembly]
+4. [Flash!]
+5. [Configure the CW01](Configure-the-CW01)
+6. [Configure WiFi connection on the CW01]
+7. [Set Up Blynk]
+8. [Troubleshooting]
+
 # What is the FlashTool?
 
 ***Before beginning the FlashTool Tutorial, make sure that you have completed [configuration](configuration-tools.md) on all computers that will use the FlashTool.***
@@ -5,8 +15,6 @@
 The FlashTool programs the CW01 xChip to gather data from all of the sensors and send it over WiFi to the Data Dashboard.
 
 The process of using the FlashTool is called 'flashing'.
-
-After flashing you'll  need to [configure your Wifi connection](Configuring the CW01).
 
 ## Get FlashTool
 
@@ -27,11 +35,9 @@ To perform this setup you will need:
 After flashing, you can add any sensor and the CW01 will automatically pull data from them!
 ***
 
-## Assemble your XinaBox xChips for Flashing:
+## Assembly
 
-Take IP01, CW01, and OD01 and click them together using the connectors.
-
-It should look something like this:
+Click your pieces together using the connectors. It should look something like this:
 
 ![x-chip test assembly](code-labs/images/first-xchip-test.jpg)
 
@@ -53,6 +59,8 @@ Since we are programming the CW01, we need to put the switches on the IP01 into 
 
    The FlashTool will detect the xChips and populate the COM port dropdown.
    > If this doesn't work, try other USB ports
+   >
+   > It also will not work if you did not complete [configuration](configuration-tools.md)
 
 1. Select `XINABOX` from the dropdown.
 
@@ -68,19 +76,21 @@ Since we are programming the CW01, we need to put the switches on the IP01 into 
 
 1. Once complete, you will see a green checkmark in the lower left-hand corner of the FlashTool window. The CW01 will reboot and start running the new firmware. You will see the OD01 display some information about the chip and the CW01 light will illuminate steady blue.
 
-   That’s it, you’re done! Now your CW01 is set up for your engineering model or to be a [Ground Station](build-your-ground-station) for a balloon mission.
+   That’s it, you’re done! Now your CW01 is set up for your engineering model or to be a Ground Station for a balloon mission.
 
-If you're setting up a lot of kits all at once, you may want to take this opportunity to flash all of your CW01 WiFi modules now.
+*If you're setting up a lot of kits all at once, you may want to take this opportunity to flash all of your CW01 WiFi modules now.*
 
 >It would be valuable to write down the MAC address of each CW01 at this time and number each kit. You will need this information when you are getting data onto the Dashboard later. See our handy [MAC-Address-Log](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources)
 
-When you are done flashing your chips, follow [this link back to the Quick Start Guide](quick-start#connect-your-xchips-to-the-internet) to continue. We're more than halfway done!
 
-Non Quick-Starters can jump to [Configure the CW01 for Data Upload](Configure-the-CW01) to learn how to connect your xChips to WiFi and start uploading your data to the Data Dashboard!
 
-# Configuring the CW01
+# Connect Your Chip to the Internet
 
- Please see the [Internet Requirements for the ThinSat program](internet/ThinSat-Internet-Requirements.md) if you have not already.
+We have made a [handy flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/tree/master/Teacher%20Resources) that will hopefully help with this process.
+
+This step can often be the most challenging stumbling block with schools due to firewalls and other security protocols. Please work with your IT department and check our thorough [Internet Requirements for the ThinSat program](internet/ThinSat-Internet-Requirements.md) page if you have not already.
+
+## Configuring the CW01
 
 In these steps we are going to log onto your CW01 xChip and configure it to connect to WiFi. You must do this individually for each XinaBox Kit.
 

@@ -13,9 +13,9 @@ This guide will walk you through four basic steps to get you up and running. By 
 1. **Set up your computer and get the configuration tools**
 
    In this section we will install some drivers and download a few programs. You will need a Windows based computer (or a Windows virtual machine).
-    
+
     [Jump to Section 1: Computer Setup](#computer-setup)
-   
+
 2. **Update the xChips in your ThinSat Kit with the latest firmware**
 
    We will use the Windows machine we set up in the previous section. This update only needs to be done once and then the kits are good for the rest of the ThinSat Program (unless you are doing more advanced things, which we will discuss elsewhere).
@@ -26,14 +26,14 @@ This guide will walk you through four basic steps to get you up and running. By 
 
    You can configure your xChips with any Wi-Fi enabled device. Use your cell phone, a tablet, or any computer.
 
-    [Jump to Section 3: xChip Configuration](#connect-your-xchips-to-the-internet)
+    [Jump to Section 3: xChip Configuration](internet/ThinSat-Internet-Requirements.md)
 
 4. **Log on to the Data Dashboard and see your data**
 
    After the xChips in your ThinSat Kit have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard.
 
     [Jump to Section 4: Data Dashboard](#data-dashboard)
-    
+
 ***
 
 # Computer Setup
@@ -54,13 +54,13 @@ Follow the [Downloads and Drivers Guide](configuration-tools) to get your comput
 
 This section will load the new firmware onto all the xChips Wi-Fi and Radio modules. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
 
-Inside the box you should see bundles of chips, each in their own bag. 
+Inside the box you should see bundles of chips, each in their own bag.
 
 ![](startup-guide-images/ThinSat-kit-contents.jpg)
 
 ## What do you need to get started?
 
-| Bundle Label | Needed? | 
+| Bundle Label | Needed? |
 ---------------|:-------:|
 | CW01         | **YES** |
 | IP01         | **YES** |
@@ -70,7 +70,7 @@ Inside the box you should see bundles of chips, each in their own bag.
 | (mixed)      | no      |
 | (connectors) | **YES** |
 
-Take the bundles listed above.  Grab the bag of connectors and we're ready to put together our first xChips! 
+Take the bundles listed above.  Grab the bag of connectors and we're ready to put together our first xChips!
 
 Your desk should look something like this:
 
@@ -92,9 +92,9 @@ As long as you follow the rule above, xChips can be clicked together any way the
 
 ![](startup-guide-images/valid-assemblies.jpg)
 
-## Assemble your first xChips 
+## Assemble your first xChips
 
-Click together a CW01 Wi-Fi module and an IP01 USB Adapter. Try to hold the xChips by the edges whenever possible. The first few times you click the connectors on they may feel a little tight. 
+Click together a CW01 Wi-Fi module and an IP01 USB Adapter. Try to hold the xChips by the edges whenever possible. The first few times you click the connectors on they may feel a little tight.
 
 ![](startup-guide-images/assemble-xchips.gif)
 
@@ -112,38 +112,6 @@ When you're done with that, come back here and we'll learn how to get them conne
 
 ***
 
-# Connect Your xChips to the Internet
-
-In this section we're going to get your xChips connected to the internet so they can start sending data to the Data Dashboard. And once you have this working, your xChips will remember the configuration the next time you use them!
-
-All you need to get going are these three things:
-
-1. Wi-Fi Internet hotspot
-2. The computer you set up at the [beginning of this tutorial](#computer-setup)
-3. A CW01 Wi-Fi Module that you flashed in the [FlashTool Tutorial](flashtool)
-
-### Wi-Fi hotspot details
-
-You need a Wi-Fi internet connection that uses [WPA or WPA2 security](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access). That means you type in a password. If your internet hotspot pops up a webpage where you have to click "accept" then you're going to need to find another hotspot. 
-
-A solution that works very well is to use a cell phone as a mobile hotspot. This is especially useful during the Balloon Missions, when you might have a "chase team" driving out to recover your balloon.
-
-Whatever internet connection you use will need to have access to two sites:
-
-| Website          | Ports                  |
-|------------------|------------------------|
-| mqtt.xinabox.cc  | tcp 1883               |
-| link.xinabox.cc  | tcp & udp 8441-8443    |
-
-If you are in a school, chances are there are firewalls setup that may limit access to these sites and ports. Follow **[this technical troubleshooting guide](internet-connectivity-testing)** to use a computer to check your connectivity. If you are having difficulty, ask your IT department about getting access. They can look at our [[ThinSat Internet Requirements]] page for reference.
-
-> **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend [[using your cellphone hotspot]] to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
-
-## Configuring your CW01 for Internet access
-
-Ok, now that we read through the technical details, grab your computer and a CW01 that you flashed in the previous step and follow this [[Configure the CW01]] guide.  
-
-Once you have your CW01 connected to the internet, you're ready to move on to the last step, which is using the Data Dashboard!
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
@@ -189,7 +157,7 @@ Now that you've been through this Quick Start Guide, you have worked through all
 4. Added your CW01 to the Space Data Dashboard
 5. Plotted your live data on the Space Data Dashboard and downloaded your data
 
-That's a lot of stuff! These skills will let you tackle nearly any issue you may encounter while running Phase 1 of the ThinSat Program. 
+That's a lot of stuff! These skills will let you tackle nearly any issue you may encounter while running Phase 1 of the ThinSat Program.
 
 Thank you for participating in the ThinSat Program and good luck in your experiments!
 
