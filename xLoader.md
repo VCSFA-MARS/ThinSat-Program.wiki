@@ -2,10 +2,12 @@
 
 When it is time to fly your balloon mission, you will need a way to get the data from your xChips on the balloon to the Data Dashboard servers. How will we do it?
 
-You will make a ground station that talks to the xChips on your balloon over radio, and connects to the data servers over a WiFi internet connection. Pretty slick, right? Ok, so what do we need to do to get up and running?
+You will make a ground station that talks to the WeatherSat on your balloon over radio, and connects to the data servers over a WiFi internet connection.
+
+![Block Daigram](tutorial-images\Radio Modules block diagram.png)
 
 # Download xLoader
-Your CR03 radio modules come with no program loaded. Before you can use them, you will need to "flash" them with a program that tells them what frequency to use and how to communicate with the xChips.
+Before you can use the radio modules, you will need to "flash" them with a program that tells them what frequency to use and how to communicate with the xChips.
 
 XinaBox has made a special tool for flashing the radio modules that makes this an easy process.
 
