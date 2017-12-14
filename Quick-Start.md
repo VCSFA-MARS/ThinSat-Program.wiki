@@ -12,11 +12,11 @@ This guide will walk you through four basic steps to get you up and running. By 
 
 1. **Set up your computer and get the configuration tools**
 
-   In this section we will install some drivers and download a few programs. You will need a Windows based computer (or a Windows virtual machine).
+   In this section we will install some drivers You will need a Windows based computer (or a Windows virtual machine).
 
     [Jump to Section 1: Computer Setup](#computer-setup)
 
-2. **Update the xChips in your ThinSat Kit with the latest firmware**
+2. **Flash the xChips in your ThinSat Kit using FlashTool**
 
    We will use the Windows machine we set up in the previous section. This update only needs to be done once and then the kits are good for the rest of the ThinSat Program (unless you are doing more advanced things, which we will discuss elsewhere).
 
@@ -38,13 +38,11 @@ This guide will walk you through four basic steps to get you up and running. By 
 
 # Computer Setup
 
-The tools needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have one machine that has all the setup tools and drivers.
+Before beginning check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will not have issues.
 
-For this section you only need a Windows computer and an internet connection. You don't even have to open the ThinSat Program Kit!
+The tools needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have at least one machine that has all the setup tools and drivers.
 
 Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
-
-> Non-Windows users, go to the [[Non-Windows User]] page for information on working on xChips without a Windows machine.
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
