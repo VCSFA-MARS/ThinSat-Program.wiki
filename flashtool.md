@@ -1,12 +1,11 @@
 ## Table of Contents:
 1. [What is the FlashTool?](What-is-the-FlashTool?)
-2. [Get FlashTool]
-3. [Assembly]
-4. [Flash!]
-5. [Configure the CW01](Configure-the-CW01)
-6. [Configure WiFi connection on the CW01]
-7. [Set Up Blynk]
-8. [Troubleshooting]
+2. [Get FlashTool](get-flashtool)
+3. [Assembly](materials)
+4. [Flash!](flashing-your-cw01)
+6. [Configure WiFi connection on the CW01](connect-your-cw01-to-the-internet)
+7. [Set Up Blynk](configure-blynk)
+8. [Troubleshooting](Troubleshooting)
 
 # What is the FlashTool?
 
@@ -211,14 +210,12 @@ IF you connect successfully, the LED will turn GREEN and you will see a new mess
 
 ![](tutorial-images/cw01-config-connected.png)
 
-## Additional Reading
-
-Creating a ground station with your CW01 and your CR03
-
-Viewing your data on the Data Dashboard
+Head back to the [Quick Start guide](quick-start#data-dashboard) and we'll view your data on the dashboard.
 
 ## Troubleshooting
 
-The most common issue after drivers, is incorrect switch settings on the IP01. Not to worry, if you clicked Flash and the process didn’t start, you can simply flip the IP01 switches while it is plugged in. As soon as the switches are in “B” and “DCE” the flash process will begin.
+* The most common issue after drivers, is incorrect switch settings on the IP01. Not to worry, if you clicked Flash and the process didn’t start, you can simply flip the IP01 switches while it is plugged in. As soon as the switches are in “B” and “DCE” the flash process will begin.
 
-![](tutorial-images/flashtool-fix-switch-live.gif)
+  ![](tutorial-images/flashtool-fix-switch-live.gif)
+
+* Ensure that you have everything typed correctly when you [configured your device](configure-device-menu). The most important part is that Index* says `smallsat` exactly.
