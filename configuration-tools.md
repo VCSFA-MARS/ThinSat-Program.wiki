@@ -4,8 +4,8 @@ These instructions are to get your computer prepared to run the software needed 
 The software you need to install are outlined in later tutorials.
 
   1. [FTDI Drivers](#USB-drivers)
-  2. [FlashTool Tutorial](flashtool.md) (WiFi Module)
-  3. [xLoader Tutorial](xLoader.md) (Radio Modules)
+  2. [FlashTool Tutorial](flashtool) (WiFi Module)
+  3. [xLoader Tutorial](xLoader) (Radio Modules)
 
 # USB Drivers
 
