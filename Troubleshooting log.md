@@ -1,6 +1,5 @@
 Dump all our lessons learned here. Not intended for wiki release.
 A separate "Troubleshooting for end users" document should be made.
-
 ***
 
 Nesbitt had a few issues today, we were able to solve 2 of the 3. Here’s a rundown with some recommendations.
