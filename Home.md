@@ -6,7 +6,7 @@ The [Quick Start Guide](quick-start) has been made to help teachers and students
 
 [xChip Glossary](chip-glossary)
 
-[[ThinSat Internet Requirements]]
+[ThinSat Internet Requirements](internet\ThinSat-Internet-Requirements)
 
 [Configuration Tools](configuration-tools)
 
@@ -26,32 +26,32 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 [[Lab 0: Blink!|xchip-lab-0]]
 > [[Bonus Code 0: Blue Fade|xchip-bonus-0]]
-    
+
 [[Lab 1: Hello World!|xchip-lab-1]]
 > [[Bonus Code 1: Timer|xchip-bonus-1]]
-    
+
 [[Lab 2: Light Sensor|xchip-lab-2]]
 > [[Bonus Code 2: Lux Logic|xchip-bonus-2]]
-    
+
 [[Lab 3: Altitude and Pressure|xchip-lab-3]]
 > [[Bonus Code 3: Average Altitude|xchip-bonus-3]]
-    
+
 [[Lab 4: Serial Monitor|xchip-lab-4]]
 > [[Bonus Code 4: Serial to OLED|xchip-bonus-4]]
-    
+
 [[Lab 5: UV Rays|xchip-lab-5]]
-    
+
 Lab 6: Desktop Weather Station
-    
+
 [[Lab Troubleshooting|troubleshooting]]
 
 ***
 
 # Phase 1 Engineering Model
 
-These pages are all about developing your Weather Sat and preparing for your flights. 
+These pages are all about developing your Weather Sat and preparing for your flights.
 
-[Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/Dashboard%20Flowchart.docx)
+[Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/)
 
 [Use FlashTool to configure WiFi Connection](flashtool)
 
@@ -67,10 +67,10 @@ The Balloon launch is the next step from your engineering model. These pages wil
 
 [[Launch Day Checklist]]
 
-[Use xLoader to flash your radio chips](xloader.md)
+[Use xLoader to flash your radio chips](xloader)
 
-[Build your Ground Station](Build-your-Ground-Station.md)
+[Build your Ground Station](Build-your-Ground-Station)
 
-[Blynk App](blynk.md)
+[Blynk App](blynk)
 
-[[Launch Troubleshooting]]
+[Launch Troubleshooting](Troubleshooting)
