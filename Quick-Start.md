@@ -12,9 +12,9 @@ This guide will walk you through four basic steps to get you up and running. By 
 
 1. **Set up your computer and get the configuration tools**
 
-   In this section we will install some drivers You will need a Windows based computer (or a Windows virtual machine).
+   You will need a Windows based computer (or a Windows virtual machine).
 
-    [Jump to Section 1: Computer Setup](#computer-setup)
+    [Jump to Section 1: Computer Setup](#section-1-computer-setup)
 
 2. **Flash the xChips in your ThinSat Kit using FlashTool**
 
@@ -36,7 +36,7 @@ This guide will walk you through four basic steps to get you up and running. By 
 
 ***
 
-# Computer Setup
+# Section 1: Computer Setup
 
 Before beginning check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will not have issues.
 
@@ -48,7 +48,7 @@ Follow the [Downloads and Drivers Guide](configuration-tools) to get your comput
 
 ***
 
-# xChip Setup
+# Section 2: xChip Setup
 
 This section will load the new firmware onto all the xChips Wi-Fi and Radio modules. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
 
@@ -58,47 +58,40 @@ Inside the box you should see bundles of chips, each in their own bag.
 
 ## What do you need to get started?
 
-| Bundle Label | Needed? |
----------------|:-------:|
-| CW01         | **YES** |
-| IP01         | **YES** |
-| OD01         | **YES** |
-| SW01         | no      |
-| SL01         | no      |
-| (mixed)      | no      |
-| (connectors) | **YES** |
+For each chipset you intend to setup you will need:
+1. 1 IP01 xChip- USB module
+2. 1 CW01 xChip- WiFi module and processor
+3. 1 OD01 xChip- OLED display module
+4. 2 connector pieces
 
-Take the bundles listed above.  Grab the bag of connectors and we're ready to put together our first xChips!
+## How to Assemble Your xChips
 
-Your desk should look something like this:
-
-![](startup-guide-images/bundles-for-programming.jpg)
-
-Take out one each of the IP01 USB Modules, CW01 Wi-Fi Modules, and OD01 USB Adapters. You will also need connectors, so grab a few and let's get going.
-
-![](startup-guide-images/parts-to-start.jpg)
-
-## How to assemble your xChips
-
-The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it. The only rule is that the xChips all have to be facing "up." So how can you tell?
-
-Each xChip has a name (like CW01) printed on the top side of the chip. If you can read the names on all of your xChips, then they're all right-side-up!
-
-![](startup-guide-images/xchip-orientation.jpg )
-
-As long as you follow the rule above, xChips can be clicked together any way the edge connecters line up. Look at the different ways you can assemble the IP01 USB Module and the CW01 Wi-Fi Module:
-
-![](startup-guide-images/valid-assemblies.jpg)
-
-## Assemble your first xChips
-
-Click together a CW01 Wi-Fi module and an IP01 USB Adapter. Try to hold the xChips by the edges whenever possible. The first few times you click the connectors on they may feel a little tight.
+The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it.
 
 ![](startup-guide-images/assemble-xchips.gif)
 
-Not bad, right? Now add an OD01 Display Module. This is the assembly we will use in the next tutorial. The first time we power the xChips, you won't see anything happening because they don't have any firmware. After we get them programmed, we will use the OD01 to confirm that everything worked!
+> When you are connecting and disconnecting the chips, it may require more force than you expect. To prevent damage, hold the chips along the sides as shown below. Do not pull from components.
+
+![How to Hold](tutorial-images/edge-hold.JPG)
+
+The only rule is that the xChips all have to be facing "up." See the pictures below for alignment reference.
+
+| Configuration | Comment|
+|---------|----------|
+|![Correct alignment](tutorial-images/correct-alignment.JPG)| **Correct alignment.** Slots are aligned and both chips are face up.|
+|![Incorrect alignment](tutorial-images/incorrect-alignment.JPG)| **Incorrect:** Connector slots are misaligned|
+|![Upside down chip](tutorial-images/upsidedown-alignment.JPG)|**Incorrect:** xChip is upside down. Be careful, because the slots are aligned and will connect!|
+
+As long as you follow the rules above, xChips can be clicked together any way the edge connecters line up. Look at the different ways you can assemble the IP01 USB Module and the CW01 Wi-Fi Module:
+
+![](startup-guide-images/valid-assemblies.jpg)
+
+ Your assembly should look something like this.
 
 ![](startup-guide-images/programming-assembly.jpg)
+
+The first time we power the xChips, you won't see anything on the screen happening because they don't have any firmware.
+
 
 ## Flashing your xChips
 
