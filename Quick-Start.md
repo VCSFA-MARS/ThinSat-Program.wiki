@@ -6,49 +6,55 @@ Welcome to the ThinSat Program! If you're new to the program, chances are you're
 
 Have no fear, we'll get you up and running in no time.
 
-# Four Steps to Get Started
+# Get Started!
 
-This guide will walk you through four basic steps to get you up and running. By the end of this guide, you will be on the Data Dashboard watching your sensor data updating live!
+This modular guide will walk you through the basic steps to get you up and running. By the end, you will be on the Data Dashboard watching your sensor data updating live!
 
-1. **Set up your computer and get the configuration tools**
+This guide is modular so you will be accessing other standalone guides on the wiki throughout. This makes the program easily updateable and simpler to reference later.
 
-   You will need a Windows based computer (or a Windows virtual machine).
+1. **Set up your computer and check your wifi**
 
-    [Jump to Section 1: Computer Setup](#section-1-computer-setup)
+   You will need a Windows based computer (or a Windows virtual machine) for the balloon launch.
 
-2. **Flash the xChips in your ThinSat Kit using FlashTool**
+  [Jump to Section 1: Computer Setup](#section-1-computer-setup)
 
-   We will use the Windows machine we set up in the previous section. This update only needs to be done once and then the kits are good for the rest of the ThinSat Program (unless you are doing more advanced things, which we will discuss elsewhere).
+2. **Assemble your Engineering Model**
 
-    [Jump to Section 2: Connect your xChips to the Internet](#xchip-setup)
+  Putting together your xChips is simple, but there are a few guidelines to follow.
 
-3. **Configure your xChips to connect to the internet**
+  An engineering model is a working model that allows you to test assemblies, data connections and components before launch. Both phase 1 and phase 2 of the ThinSat program have engineering models.
 
-   You can configure your xChips with any Wi-Fi enabled device. Use your cell phone, a tablet, or any computer.
+  [Jump to Section 2: Engineering Model Assembly](#section-2-xchip-setup)
 
-    [Jump to Section 3: xChip Configuration](internet/ThinSat-Internet-Requirements.md)
+3. **Flash the xChips in your ThinSat Kit using FlashTool**
+
+  The FlashTool programs your XinaBox kit to connect to the internet and send data to the Data Dashboard.
+
+  [Jump to Section 3: Flashing Your xChips](#section-3-flashing-your-xchips)
 
 4. **Log on to the Data Dashboard and see your data**
 
-   After the xChips in your ThinSat Kit have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard.
+  The Data Dashboard is where you can see your collected data in realtime.
 
-    [Jump to Section 4: Data Dashboard](#data-dashboard)
+  [Jump to Section 4: Data Dashboard](#section-4-data-dashboard)
 
 ***
 
 # Section 1: Computer Setup
 
-Before beginning check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will not have issues.
+Please check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will be able to connect to the Data Dashboard. *This is where most schools have issues*
 
-The tools needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have at least one machine that has all the setup tools and drivers.
+The software needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have at least one machine that has all the software and drivers.
 
-Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
+Follow the [Configuration Tools Guide](configuration-tools) to get your computer prepared.
+
+If you do the Programming Labs, any operating system can use those programs.
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
 ***
 
-# Section 2: xChip Setup
+# Section 2: Engineering Model Assembly
 
 This section will load the new firmware onto all the xChips Wi-Fi and Radio modules. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
 
@@ -62,9 +68,11 @@ For each chipset you intend to setup you will need:
 1. 1 IP01 xChip- USB module
 2. 1 CW01 xChip- WiFi module and processor
 3. 1 OD01 xChip- OLED display module
-4. 2 connector pieces
+4. 1 SW01 xChip- Humidity, Pressure, and Temperature Sensor
+5. 1 SL01 xChip- Light and UV sensor
+5. 5 Connector pieces
 
-## How to Assemble Your xChips
+## How to Assemble Your Engineering Model
 
 The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it.
 
@@ -86,51 +94,30 @@ As long as you follow the rules above, xChips can be clicked together any way th
 
 ![](startup-guide-images/valid-assemblies.jpg)
 
- Your assembly should look something like this.
-
-![](startup-guide-images/programming-assembly.jpg)
-
-The first time we power the xChips, you won't see anything on the screen happening because they don't have any firmware.
-
-
-## Flashing your xChips
-
-Now that your xChips are together, we will use the assembly we just made and the computer we setup in the in the last section. If you haven't done so already, follow the [Computer Setup Gude](#computer-setup) before moving on to the [FlashTool Tutorial](flashtool).
-
-When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
-
-[Back to Table of Contents](#four-steps-to-get-started)
-
-***
-
-
-[Back to Table of Contents](#four-steps-to-get-started)
-
-***
-
-# Data Dashboard
-
-Now that you've made it this far, you have connected to the [Space Data Dashboard](https://sdd1.nsldata.com)! Except, if you've been following this guide, there hasn't been any sensor data to record. That's no fun. Let's open some more packets from the ThinSat Kit so we can add some sensors and start using the Dashboard.
-
-You will need the following xChips from your ThinSat Kit:
-
-| Quantity | xChip | Description      |
-|:--------:|-------|------------------|
-| 1        | IP01  | USB Adapter      |
-| 1        | CW01  | Wi-Fi Module     |
-| 1        | OD01  | Display Module   |
-| 1        | SL01  | Light Sensor     |
-| 1        | SW01  | Weather Sensor   |
-| 5        | ----  | Connector Pieces |
-
-
-Grab an SW01 Light Sensor Module and an SW01 Weather Sensor module from your ThinSat Kit. Click these on to the assembly you used in the [last section](#connect-your-xchips-to-the-internet). When you're done, it should look something like this:
+ Your final assembly should look something like this.
 
 ![](startup-guide-images/data-dashboard-assembly.jpg)
 
-## Using the Space Data Dashboard
+The first time we power the xChips, you won't see anything on the screen  because they don't have any software loaded.
 
-Once you have your xChips all clicked together, jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
+[Back to Table of Contents](#four-steps-to-get-started)
+
+***
+
+# Section 3: Flashing your xChips
+
+Now that your model is built, we will load software onto the CW01 xChip using the [FlashTool Tutorial](flashtool).
+
+The CW01 xChip is the Wifi module and processor for all of the ThinSat Program. It runs the software and sends collected data over WiFi to the Data Dashboard.
+
+[Back to Table of Contents](#four-steps-to-get-started)
+
+***
+# Section 4: Data Dashboard
+
+As soon as the FlashTool was loaded and properly configured on your Engineering Model it began collecting data from the sensors and sending it to the Data Dashboard.
+
+Jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
 
 [Back to Table of Contents](#four-steps-to-get-started)
 

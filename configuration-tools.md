@@ -1,7 +1,7 @@
 # Getting the Tools You Need
 
 These instructions are to get your computer prepared to communicate with the hardware in the ThinSat Program.
-The additional software you need to install are outlined in later tutorials.
+Additional software that you need to install are outlined in later tutorials.
 
   1. [FTDI Drivers](#USB-drivers)
   2. [FlashTool Tutorial](flashtool) (WiFi Module)
@@ -10,7 +10,7 @@ The additional software you need to install are outlined in later tutorials.
 
 # USB Drivers
 
-Now we will install FTDI Virtual Com Port drivers to allow the USB interface chip (IP01) to talk to your computer. Most new operating systems have these installed by default, but we recommend installing the latest version to prevent issues in later steps.  
+The FTDI Virtual Com Port drivers to allow the USB interface chip (IP01) to talk to your computer. Most new operating systems have these installed by default, but we recommend installing the latest version to prevent issues in later steps.  
 
 1. Select the appropriate driver package for your combination of operating system and hardware.
 
