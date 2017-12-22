@@ -2,19 +2,22 @@
 
 Please direct all issues to the Space Data Dashboard forums, and check for solutions there as well if you do not see your issue below. If you solve a problem and do not see it documented, please post something on the forums as well so that we can build a large set of resources.
 
-For troubleshooting the programming tutorials go [here](code-labs\code-Troubleshooting)
+For troubleshooting the coding tutorials go [here](code-labs\code-Troubleshooting)
 
 ***
 
 When you communicate issues to the ThinSat program, these are the generic steps we will have you perform.
 
+1. Turn it off and turn it back on.
 1. Check that your XinaBox Kits are assembled correctly
   1. The Engineering model has all sensors, a CW01, and does not have a CR03 (radio module)
   2. The  [Ground Station](build-your-ground-station) has a CW01 and a CR03
   3. The [WeatherSat](build-your-weathersat) does NOT have a CW01, and you must have all sensors attached.
 2. [Reflash your CW01](flashtool)
+  2. Ensure you are using the newest version of FlashTool
   3. Test that data is getting to the dashboard.
 1. [Rerun xLoader on your CR03 xChips](xloader)
+  1. Ensure you are using the newest version of xLoader
 
 # Common Issues and Quick Fixes
 
@@ -34,7 +37,7 @@ When you communicate issues to the ThinSat program, these are the generic steps 
 
 |Symptom| Possible Problem |Possible Fix| Steps to Remedy |
 |-------|------------------|------------|-----------------|
-| I can't flash| Switches are in the wrong position | Put switches in B and DCE position |  ![](tutorial-images/flashtool-fix-switch-live.gif)|
+| When I hit 'Flash' on the FlashTool, Nothing happens| Switches are in the wrong position | Put switches in B and DCE position |  ![](tutorial-images/flashtool-fix-switch-live.gif)|
 | - | FTDI Driver is not installed | Download and install the FTDI drivers | [Configuration Tools](configuration-tools)  |
 
 ### WiFi Connection
@@ -51,8 +54,17 @@ Please review the [Internet Requirements Guide](internet\ThinSat-Internet-Requir
 |-------|------------------|------------|-----------------|
 | Data isn't making it to the data dashboard, but I have an active Wifi connection and Radio connection | Data is getting 'stuck' in the MQTT server | Index* isn't `smallsat`| [Reflash](flashtool) the CW01 and make sure that Index* is typed correctly |
 
-### Radio module
+### Radio module and xLoader
 
-|Symptom| Possible Problem |Possible Fix| Steps to Remedy |
-|-------|------------------|------------|-----------------|
-| | | | | |
+|Symptom| Possible Problem |Possible Fix|
+|-------|------------------|------------|
+|My WeatherSat CR03 has a Green LED light| Your WeatherSat thinks it's a groundstation| Ensure that the CW01 is NOT connected. The WeatherSat should have a Blue LED. It will flash if it is sending data.|
+|My ground station CR03 has a Blue LED light | Your Groundstation thinks it's a WeatherSat | Ensure that the CW01 is connected. The ground station should have a Green LED |
+|My CR03 has a Red LED light| Your CR03 is deciding if it should be a WeatherSat or Ground Station| Nothing, just wait|
+|When I hit 'upload' on the xLoader tool nothing happens| Switches are not in 'A and DCE' configuration | Flip the switches to the appropriate location|
+|-|Connection has become disrupted. This is indicated by no LED light.| Unplug and plug it back in. Try uploading again|
+|-| You have a CW01 xChip connected| Remove the CW01 xChip so that you only have a CR03 and IP01 xChip|
+
+# View Debugging Information
+
+It is possible to view limited debugging information using the Arduino IDE Serial Monitor

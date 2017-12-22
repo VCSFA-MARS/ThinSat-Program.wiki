@@ -10,6 +10,8 @@ The [Quick Start Guide](quick-start) has been made to help teachers and students
 
 [Configuration Tools](configuration-tools)
 
+[Troubleshooting](Troubleshooting)
+
 # Phase 1 xChip Coding
 
 Here you will find self-paced lessons and tutorials that serve as an introduction to programming using the xChips. Do as many or as few as you want, and then after you can try writing your own codes!
@@ -21,6 +23,8 @@ Bonus codes are for those who want to try more advanced programming and are pres
 [Installation and Set-Up for Arduino](xchip-setup)
 
 [[xChip Programming Basics|xChip-Programming-Basics]]
+
+[Coding Troubleshooting](code-labs\Code-Troubleshooting)
 
 ### Code Labs
 
@@ -43,19 +47,17 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 Lab 6: Desktop Weather Station
 
-[Lab Troubleshooting](code-labs\Code-Troubleshooting)
-
 ***
 
 # Phase 1 Engineering Model
 
-These pages are all about developing your Weather Sat and preparing for your flights.
+These pages are all about developing and testing your Engineering model and WeatherSat. The Engineering model does not get launched on the balloon but will help you identify and work through any difficulties connecting to the Data Dashboard.
 
 [Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/)
 
-[Use FlashTool to configure WiFi Connection](flashtool)
+[Build Your Engineering Model](Build-your-engineering-model)
 
-[Build your WeatherSat](Build-your-WeatherSat)
+[Use FlashTool to configure WiFi Connection](flashtool)
 
 [Data Dashboard](SDD-Startup-Guide)
 
@@ -63,11 +65,13 @@ These pages are all about developing your Weather Sat and preparing for your fli
 
 # Phase 1 Balloon Launch
 
-The Balloon launch is the next step from your engineering model. These pages will help the Weather Sat you have developed take to the sky!
+The Balloon launch is the grand finale of Phase 1. You will build a ground Station and WeatherSat. Here we will add the radio modules and get ready for remote communications.
 
 [[Launch Day Checklist]]
 
 [Use xLoader to flash your radio chips](xloader)
+
+[Build your WeatherSat](Build-your-WeatherSat)
 
 [Build your Ground Station](Build-your-Ground-Station)
 
