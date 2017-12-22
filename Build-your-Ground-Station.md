@@ -2,9 +2,9 @@
 
 You will need a flashed CW01 and 2x CR03s that have been flashed with the same firmware (on the same frequency).
 
-> Links to flashing tutorials here
+Follow the [xLoader Tutorial](xloader) for two CR03's, make sure they use the same frequency. One goes on the Ground Station and one goes on the [WeatherSat](build-your-weathersat)
 
-If you have already flashed your CW01 and configured it to upload data to the dashboard, then you are ready to make your functioning ground station. You will need one each of the following:
+Follow the [FlashTool Tutorial](flashtool) for one CW01. Only our ground station will have the Wifi Module. 
 
 * CR03
 * CW01

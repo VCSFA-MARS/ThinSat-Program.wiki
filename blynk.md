@@ -1,16 +1,10 @@
 ### Configure Blynk
 
-
-
 You only need to configure the Blynk App if you are using the burn Wire.
 
 If you are doing a tethered launch or Drone launch, feel free to skip this step. But you will still need to have the Burn Wire module (OC01) attached to your WeatherSat.
 
-Once you save Device Configuration, you will come to a menu with fewer options.
-
-
 ![Burn Wire Module](tutorial-images\OC01.jpg)
-
 
 Blynk configuration is required to operate the "burn wire" module and to get live GPS maps during balloon flights. Click "Configure Blynk" and you will be brought to the following menu:
 
