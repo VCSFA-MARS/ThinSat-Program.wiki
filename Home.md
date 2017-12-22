@@ -2,15 +2,41 @@
 
 ## Getting Started with your ThinSat Kit
 
-The [Quick Start Guide](quick-start) has been made to help teachers and students collect data and display it on the Data Dashboard. Use this guide to familiarize yourself with the steps required for the Engineering Model and the Balloon Launch.
+The [Quick Start Guide](quick-start) has been made to help teachers and students collect data on an engineering model and display it on the Data Dashboard. The engineering model does not get launched on the balloon but will help you test sensors and work through any difficulties connecting to the Data Dashboard.
 
-[xChip Glossary](chip-glossary)
+There are enough xChips in your ThinSat kit to make 10 Engineering Models.
+
+[Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/)
 
 [ThinSat Internet Requirements](internet\ThinSat-Internet-Requirements)
 
 [Configuration Tools](configuration-tools)
 
+[Use FlashTool to configure WiFi Connection](flashtool)
+
+[Data Dashboard](SDD-Startup-Guide)
+
 [Troubleshooting](Troubleshooting)
+
+[xChip Glossary](chip-glossary)
+
+***
+
+# Phase 1 Balloon Launch
+
+The Balloon launch is the grand finale of Phase 1. You will build a ground Station and WeatherSat. Here we will add the radio modules and get ready for remote communications.
+
+There are enough xChips in your XinaBox kit to make one WeatherSat and one Ground Station.
+
+[[Launch Day Checklist]]
+
+[Use xLoader to flash your radio chips](xloader)
+
+[Build your WeatherSat](Build-your-WeatherSat)
+
+[Build your Ground Station](Build-your-Ground-Station)
+
+[Blynk App](blynk)
 
 # Phase 1 xChip Coding
 
@@ -48,33 +74,3 @@ Bonus codes are for those who want to try more advanced programming and are pres
 Lab 6: Desktop Weather Station
 
 ***
-
-# Phase 1 Engineering Model
-
-These pages are all about developing and testing your Engineering model and WeatherSat. The Engineering model does not get launched on the balloon but will help you identify and work through any difficulties connecting to the Data Dashboard.
-
-[Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/)
-
-[Build Your Engineering Model](Build-your-engineering-model)
-
-[Use FlashTool to configure WiFi Connection](flashtool)
-
-[Data Dashboard](SDD-Startup-Guide)
-
-***
-
-# Phase 1 Balloon Launch
-
-The Balloon launch is the grand finale of Phase 1. You will build a ground Station and WeatherSat. Here we will add the radio modules and get ready for remote communications.
-
-[[Launch Day Checklist]]
-
-[Use xLoader to flash your radio chips](xloader)
-
-[Build your WeatherSat](Build-your-WeatherSat)
-
-[Build your Ground Station](Build-your-Ground-Station)
-
-[Blynk App](blynk)
-
-[Launch Troubleshooting](Troubleshooting)
