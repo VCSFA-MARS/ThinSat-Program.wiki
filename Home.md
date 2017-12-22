@@ -14,6 +14,8 @@ There are enough xChips in your ThinSat kit to make 10 Engineering Models.
 
 [Use FlashTool to configure WiFi Connection](flashtool)
 
+  > [Connect your CW01 to the Internet: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/)
+
 [Data Dashboard](SDD-Startup-Guide)
 
 [Troubleshooting](Troubleshooting)
