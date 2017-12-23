@@ -58,8 +58,8 @@ Please review the [Internet Requirements Guide](internet\ThinSat-Internet-Requir
 
 |Symptom| Possible Problem |Possible Fix|
 |-------|------------------|------------|
-|My WeatherSat CR03 has a Green LED light| Your WeatherSat thinks it's a groundstation| Ensure that the CW01 is NOT connected. The WeatherSat should have a Blue LED. It will flash if it is sending data.|
-|My ground station CR03 has a Blue LED light | Your Groundstation thinks it's a WeatherSat | Ensure that the CW01 is connected. The ground station should have a Green LED |
+|My WeatherSat CR03 has a Green LED light| Your WeatherSat thinks it's a Ground Station| Ensure that the CW01 is NOT connected. The WeatherSat should have a Blue LED. It will flash if it is sending data.|
+|My ground station CR03 has a Blue LED light | Your Ground Station thinks it's a WeatherSat | Ensure that the CW01 is connected. The ground station should have a Green LED |
 |My CR03 has a Red LED light| Your CR03 is deciding if it should be a WeatherSat or Ground Station| Nothing, just wait|
 |When I hit 'upload' on the xLoader tool nothing happens| Switches are not in 'A and DCE' configuration | Flip the switches to the appropriate location|
 |-|Connection has become disrupted. This is indicated by no LED light.| Unplug and plug it back in. Try uploading again|

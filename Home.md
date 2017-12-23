@@ -26,7 +26,7 @@ There are enough xChips in your ThinSat kit to make 10 Engineering Models.
 
 # Phase 1 Balloon Launch
 
-The Balloon launch is the grand finale of Phase 1. You will build a ground Station and WeatherSat. Here we will add the radio modules and get ready for remote communications.
+The Balloon launch is the grand finale of Phase 1. You will build a Ground Station and WeatherSat. Here we will add the radio modules and get ready for remote communications.
 
 There are enough xChips in your XinaBox kit to make one WeatherSat and one Ground Station.
 
@@ -52,7 +52,7 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 [[xChip Programming Basics|xChip-Programming-Basics]]
 
-[Coding Troubleshooting](code-labs\Code-Troubleshooting)
+[[Coding Troubleshooting|troubleshooting]] 
 
 ### Code Labs
 

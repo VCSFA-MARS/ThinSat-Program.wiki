@@ -10,7 +10,7 @@ Have no fear, we'll get you up and running in no time.
 
 This modular guide will walk you through the basic steps to get you up and running. By the end, you will be on the Data Dashboard watching your sensor data updating live!
 
-This guide is modular so you will be accessing other standalone guides on the wiki throughout. This makes the program easily updateable and simpler to reference later.
+This guide is modular, so you will be accessing other stand-alone guides on the wiki throughout. This makes the program easily updateable and simpler to reference later.
 
 1. **Set up your computer and check your wifi**
 

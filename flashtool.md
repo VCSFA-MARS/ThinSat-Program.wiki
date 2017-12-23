@@ -3,14 +3,15 @@
 2. [Get FlashTool](#get-flashtool)
 3. [Assembly](#materials)
 4. [Flash!](#flashing-your-cw01)
+5. [Set Up Blynk](#configure-blynk-menu) (optional)
 6. [Configure WiFi connection on the CW01](#connect-your-cw01-to-the-internet)
-7. [Set Up Blynk](#configure-blynk)
+
 
 # What is the FlashTool?
 
 ***Before beginning the FlashTool Tutorial, make sure that you have completed [configuration](configuration-tools.md) on all computers that will use the FlashTool.***
 
-The FlashTool programs the CW01 xChip to gather data from all of the sensors and send it over WiFi to the Data Dashboard.
+The FlashTool programs the CW01 xChip to gather data from all of the sensors and send it over Wi-Fi to the Data Dashboard.
 
 The process of using the FlashTool is called 'flashing'.
 
@@ -125,7 +126,7 @@ While the blue LED is on, your CW01 is creating its own WiFi hotspot for you. Yo
 
 ### Step 2: Use the CW01 Configuration Webpage
 
-Once you join your CW01's the XINABOX WiFi network, most devices will automatically take you to the configuration web interface.
+Once you join your CW01's the XINABOX Wi-Fi network, most devices will automatically take you to the configuration web interface.
 
 ![](tutorial-images/cw01-config-web-interface-main.png)
 
@@ -178,17 +179,17 @@ Fill out the fields and click "Save" at the bottom of the page. You may have to 
 
 Try: [www.whataremycoordinates.com](https://www.whataremycoordinates.com/) to get your latitude and longitude.
 
-## Configure Blynk
+## Configure Blynk Menu
 
-You will only need to [configure the Blynk App](blynk.md) if you are doing a non-tethered balloon launch. Please follow the link above to perform these steps.
+You will only need the Configure Blynk menu if you are doing a non-tethered balloon launch or if you want to use the Burn Wire Module. To learn more about Blynk, follow the [Blynk App Guide](blynk.md). 
 
-> Even if it's unused, you will need the Burn Wire module attached to your WeatherSat.
+> **NOTE:** Even if it's unused, you will need the Burn Wire module attached to your WeatherSat.
 
-## Configure WiFi
+## Configure WiFi Menu
 
 ![](tutorial-images/cw01-config-web-interface-menu2.png)
 
-Click the Configure WiFi option and you will be presented with the following screen:
+Click the Configure Wi-Fi option and you will be presented with the following screen:
 
 ![](tutorial-images/cw01-config-web-interface-wifi.png)
 
@@ -196,16 +197,16 @@ This is where we tell the CW01 what internet connection it will use to upload da
 
 If this is CW01 is intended to be used in the ground station of a balloon flight, consider what internet connection will be available during the mission.
 
-* Will you have a stationary ground station at your school, connected to your school's WiFi?
+* Will you have a stationary ground station at your school, connected to your school's Wi-Fi?
 * Will you have a mobile ground station that needs a WiFi hotspot from a cell phone?
 
-Select the WiFi network you wish to use from the list, or type the SSID into the field.
+Select the Wi-Fi network you wish to use from the list, or type the SSID into the field.
 
 Enter the password and click "Save", your CW01 will save your configuration and attempt to connect to the Data Dashboard. You will be presented with the following screen:
 
 ![](tutorial-images/cw01-config-saved.png)
 
-IF you connect successfully, the LED will turn GREEN and you will see a new message on your OD01, indicating the Device Name and several sensor parameters.
+If you connect successfully, the LED will turn GREEN and you will see a new message on your OD01, indicating the Device Name and several sensor parameters.
 
 ![](tutorial-images/cw01-config-connected.png)
 

@@ -56,3 +56,9 @@ Try new/different batteries/power source to make sure we aren’t starving one o
 
 
 The first 2 items should probably get kicked to NLS to look at and give comments. The last one is probably a combination of MEDO and NSL. MEDO should be able to provide the expected behaviors for the CR03.
+
+
+
+***
+
+Flashing the CW01 with the CR03 attached - probably a bad idea :)

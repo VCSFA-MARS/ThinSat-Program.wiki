@@ -7,6 +7,7 @@ Follow the [xLoader Tutorial](xloader) for two CR03's, make sure they use the sa
 Follow the [FlashTool Tutorial](flashtool) for one CW01. Only our ground station will have the Wifi Module.
 
 To build your groundstation you will need:
+
 1. IP01 xChip- USB module
 2. CW01 xChip- WiFi module and processor
 3. CR03 xChip- Radio Modules
