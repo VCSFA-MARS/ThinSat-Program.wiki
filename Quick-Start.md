@@ -6,172 +6,118 @@ Welcome to the ThinSat Program! If you're new to the program, chances are you're
 
 Have no fear, we'll get you up and running in no time.
 
-# Four Steps to Get Started
+# Get Started!
 
-This guide will walk you through four basic steps to get you up and running. By the end of this guide, you will be on the Data Dashboard watching your sensor data updating live!
+This modular guide will walk you through the basic steps to get you up and running. By the end, you will be on the Data Dashboard watching your sensor data updating live!
 
-1. **Set up your computer and get the configuration tools**
+This guide is modular, so you will be accessing other stand-alone guides on the wiki throughout. This makes the program easily updateable and simpler to reference later.
 
-   In this section we will install some drivers and download a few programs. You will need a Windows based computer (or a Windows virtual machine).
-    
-    [Jump to Section 1: Computer Setup](#computer-setup)
-   
-2. **Update the xChips in your ThinSat Kit with the latest firmware**
+1. **Set up your computer and check your wifi**
 
-   We will use the Windows machine we set up in the previous section. This update only needs to be done once and then the kits are good for the rest of the ThinSat Program (unless you are doing more advanced things, which we will discuss elsewhere).
+   You will need a Windows based computer (or a Windows virtual machine) for the balloon launch.
 
-    [Jump to Section 2: Connect your xChips to the Internet](#xchip-setup)
+  [Jump to Section 1: Computer Setup](#section-1-computer-setup)
 
-3. **Configure your xChips to connect to the internet**
+2. **Assemble your Engineering Model**
 
-   You can configure your xChips with any Wi-Fi enabled device. Use your cell phone, a tablet, or any computer.
+  Putting together your xChips is simple, but there are a few guidelines to follow.
 
-    [Jump to Section 3: xChip Configuration](#connect-your-xchips-to-the-internet)
+  An engineering model is a working model that allows you to test assemblies, data connections and components before launch. Both phase 1 and phase 2 of the ThinSat program have engineering models.
+
+  [Jump to Section 2: Engineering Model Assembly](#section-2-xchip-setup)
+
+3. **Flash the xChips in your ThinSat Kit using FlashTool**
+
+  The FlashTool programs your XinaBox kit to connect to the internet and send data to the Data Dashboard.
+
+  [Jump to Section 3: Flashing Your xChips](#section-3-flashing-your-xchips)
 
 4. **Log on to the Data Dashboard and see your data**
 
-   After the xChips in your ThinSat Kit have been updated, they'll start sending data! This section will walk you through the basics of the Data Dashboard.
+  The Data Dashboard is where you can see your collected data in realtime.
 
-    [Jump to Section 4: Data Dashboard](#data-dashboard)
-    
+  [Jump to Section 4: Data Dashboard](#section-4-data-dashboard)
+
 ***
 
-# Computer Setup
+# Section 1: Computer Setup
 
-The tools needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have one machine that has all the setup tools and drivers.
+Please check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will be able to connect to the Data Dashboard. *This is where most schools have issues*
 
-For this section you only need a Windows computer and an internet connection. You don't even have to open the ThinSat Program Kit!
+The software needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have at least one machine that has all the software and drivers.
 
-Follow the [Downloads and Drivers Guide](configuration-tools) to get your computer prepared for the next steps.
+Follow the [Configuration Tools Guide](configuration-tools) to get your computer prepared.
 
-> Non-Windows users, go to the [[Non-Windows User]] page for information on working on xChips without a Windows machine.
+If you do the Programming Labs, any operating system can use those programs.
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
 ***
 
-# xChip Setup
+# Section 2: Engineering Model Assembly
 
 This section will load the new firmware onto all the xChips Wi-Fi and Radio modules. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
 
-Inside the box you should see bundles of chips, each in their own bag. 
+Inside the box you should see bundles of chips, each in their own bag.
 
 ![](startup-guide-images/ThinSat-kit-contents.jpg)
 
 ## What do you need to get started?
 
-| Bundle Label | Needed? | 
----------------|:-------:|
-| CW01         | **YES** |
-| IP01         | **YES** |
-| OD01         | **YES** |
-| SW01         | no      |
-| SL01         | no      |
-| (mixed)      | no      |
-| (connectors) | **YES** |
+For each chipset you intend to setup you will need:
+1. 1 IP01 xChip- USB module
+2. 1 CW01 xChip- WiFi module and processor
+3. 1 OD01 xChip- OLED display module
+4. 1 SW01 xChip- Humidity, Pressure, and Temperature Sensor
+5. 1 SL01 xChip- Light and UV sensor
+5. 5 Connector pieces
 
-Take the bundles listed above.  Grab the bag of connectors and we're ready to put together our first xChips! 
+## How to Assemble Your Engineering Model
 
-Your desk should look something like this:
-
-![](startup-guide-images/bundles-for-programming.jpg)
-
-Take out one each of the IP01 USB Modules, CW01 Wi-Fi Modules, and OD01 USB Adapters. You will also need connectors, so grab a few and let's get going.
-
-![](startup-guide-images/parts-to-start.jpg)
-
-## How to assemble your xChips
-
-The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it. The only rule is that the xChips all have to be facing "up." So how can you tell?
-
-Each xChip has a name (like CW01) printed on the top side of the chip. If you can read the names on all of your xChips, then they're all right-side-up!
-
-![](startup-guide-images/xchip-orientation.jpg )
-
-As long as you follow the rule above, xChips can be clicked together any way the edge connecters line up. Look at the different ways you can assemble the IP01 USB Module and the CW01 Wi-Fi Module:
-
-![](startup-guide-images/valid-assemblies.jpg)
-
-## Assemble your first xChips 
-
-Click together a CW01 Wi-Fi module and an IP01 USB Adapter. Try to hold the xChips by the edges whenever possible. The first few times you click the connectors on they may feel a little tight. 
+The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it.
 
 ![](startup-guide-images/assemble-xchips.gif)
 
-Not bad, right? Now add an OD01 Display Module. This is the assembly we will use in the next tutorial. The first time we power the xChips, you won't see anything happening because they don't have any firmware. After we get them programmed, we will use the OD01 to confirm that everything worked!
+> When you are connecting and disconnecting the chips, it may require more force than you expect. To prevent damage, hold the chips along the sides as shown below. Do not pull from components.
 
-![](startup-guide-images/programming-assembly.jpg)
+![How to Hold](tutorial-images/edge-hold.JPG)
 
-## Flashing your xChips
+The only rule is that the xChips all have to be facing "up." See the pictures below for alignment reference.
 
-Now that your xChips are together, we will use the assembly we just made and the computer we setup in the in the last section. If you haven't done so already, follow the [Computer Setup Gude](#computer-setup) before moving on to the [FlashTool Tutorial](flashtool).
+| Configuration | Comment|
+|---------|----------|
+|![Correct alignment](tutorial-images/correct-alignment.JPG)| **Correct alignment.** Slots are aligned and both chips are face up.|
+|![Incorrect alignment](tutorial-images/incorrect-alignment.JPG)| **Incorrect:** Connector slots are misaligned|
+|![Upside down chip](tutorial-images/upsidedown-alignment.JPG)|**Incorrect:** xChip is upside down. Be careful, because the slots are aligned and will connect!|
 
-When you're done with that, come back here and we'll learn how to get them connected to the internet so you can start uploading data!
+As long as you follow the rules above, xChips can be clicked together any way the edge connecters line up. Look at the different ways you can assemble the IP01 USB Module and the CW01 Wi-Fi Module:
 
-[Back to Table of Contents](#four-steps-to-get-started)
+![](startup-guide-images/valid-assemblies.jpg)
 
-***
-
-# Connect Your xChips to the Internet
-
-In this section we're going to get your xChips connected to the internet so they can start sending data to the Data Dashboard. And once you have this working, your xChips will remember the configuration the next time you use them!
-
-All you need to get going are these three things:
-
-1. Wi-Fi Internet hotspot
-2. The computer you set up at the [beginning of this tutorial](#computer-setup)
-3. A CW01 Wi-Fi Module that you flashed in the [FlashTool Tutorial](flashtool)
-
-### Wi-Fi hotspot details
-
-You need a Wi-Fi internet connection that uses [WPA or WPA2 security](https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access). That means you type in a password. If your internet hotspot pops up a webpage where you have to click "accept" then you're going to need to find another hotspot. 
-
-A solution that works very well is to use a cell phone as a mobile hotspot. This is especially useful during the Balloon Missions, when you might have a "chase team" driving out to recover your balloon.
-
-Whatever internet connection you use will need to have access to two sites:
-
-| Website          | Ports                  |
-|------------------|------------------------|
-| mqtt.xinabox.cc  | tcp 1883               |
-| link.xinabox.cc  | tcp & udp 8441-8443    |
-
-If you are in a school, chances are there are firewalls setup that may limit access to these sites and ports. Follow **[this technical troubleshooting guide](internet-connectivity-testing)** to use a computer to check your connectivity. If you are having difficulty, ask your IT department about getting access. They can look at our [[ThinSat Internet Requirements]] page for reference.
-
-> **NOTE:** This can be a stumbling block when you are first getting started. If your internet connection isn't cooperating, we recommend [[using your cellphone hotspot]] to go through this process and complete the rest of the Quick Start Guide with that connection. Work with your IT department or contact your Leading Institution for help resolving internet connectivity issues.
-
-## Configuring your CW01 for Internet access
-
-Ok, now that we read through the technical details, grab your computer and a CW01 that you flashed in the previous step and follow this [[Configure the CW01]] guide.  
-
-Once you have your CW01 connected to the internet, you're ready to move on to the last step, which is using the Data Dashboard!
-
-[Back to Table of Contents](#four-steps-to-get-started)
-
-***
-
-# Data Dashboard
-
-Now that you've made it this far, you have connected to the [Space Data Dashboard](https://sdd1.nsldata.com)! Except, if you've been following this guide, there hasn't been any sensor data to record. That's no fun. Let's open some more packets from the ThinSat Kit so we can add some sensors and start using the Dashboard.
-
-You will need the following xChips from your ThinSat Kit:
-
-| Quantity | xChip | Description      |
-|:--------:|-------|------------------|
-| 1        | IP01  | USB Adapter      |
-| 1        | CW01  | Wi-Fi Module     |
-| 1        | OD01  | Display Module   |
-| 1        | SL01  | Light Sensor     |
-| 1        | SW01  | Weather Sensor   |
-| 5        | ----  | Connector Pieces |
-
-
-Grab an SW01 Light Sensor Module and an SW01 Weather Sensor module from your ThinSat Kit. Click these on to the assembly you used in the [last section](#connect-your-xchips-to-the-internet). When you're done, it should look something like this:
+ Your final assembly should look something like this.
 
 ![](startup-guide-images/data-dashboard-assembly.jpg)
 
-## Using the Space Data Dashboard
+The first time we power the xChips, you won't see anything on the screen  because they don't have any software loaded.
 
-Once you have your xChips all clicked together, jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
+[Back to Table of Contents](#four-steps-to-get-started)
+
+***
+
+# Section 3: Flashing your xChips
+
+Now that your model is built, we will load software onto the CW01 xChip using the [FlashTool Tutorial](flashtool).
+
+The CW01 xChip is the Wifi module and processor for all of the ThinSat Program. It runs the software and sends collected data over WiFi to the Data Dashboard.
+
+[Back to Table of Contents](#four-steps-to-get-started)
+
+***
+# Section 4: Data Dashboard
+
+As soon as the FlashTool was loaded and properly configured on your Engineering Model it began collecting data from the sensors and sending it to the Data Dashboard.
+
+Jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
@@ -179,7 +125,7 @@ Once you have your xChips all clicked together, jump over to the [Space Data Das
 
 # All Done
 
-Congratulations, you went from a box of bits and pieces to having a working XinaBox Kit streaming live data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom and prepare for your first Balloon Mission.
+Congratulations, you went from a box of bits and pieces to having a working Enginerring Model streaming live data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom and prepare for your first Balloon Launch Mission.
 
 Now that you've been through this Quick Start Guide, you have worked through all of the potential stumbling blocks. Let's review what we've learned:
 
@@ -189,7 +135,7 @@ Now that you've been through this Quick Start Guide, you have worked through all
 4. Added your CW01 to the Space Data Dashboard
 5. Plotted your live data on the Space Data Dashboard and downloaded your data
 
-That's a lot of stuff! These skills will let you tackle nearly any issue you may encounter while running Phase 1 of the ThinSat Program. 
+That's a lot of stuff! These skills will let you tackle nearly any issue you may encounter while running Phase 1 of the ThinSat Program.
 
 Thank you for participating in the ThinSat Program and good luck in your experiments!
 

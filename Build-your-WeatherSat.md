@@ -4,7 +4,7 @@ To build a Weather Sat you will need a CR03 Radio Module, Power, and whatever se
 
 Both your Ground Station and your Weather Sat have a radio, so how do they know what they're supposed to do?
 
-Well, the answer is pretty simple. The Ground Station has a CW01 and the Weather Sat doesn't. That's it! When a CW01 WiFi Module is connected (physically) to a CR03 Radio Module, it goes into Ground Station Mode. Your Weather Sat will only have the Radio, since there's not going to be any WiFi at 10,000 feet ;)
+Well, it all comes down to one thing: the Ground Station has a CW01 and the Weather Sat doesn't. That's it! When a CW01 WiFi Module is connected (physically) to a CR03 Radio Module, it goes into Ground Station Mode. Your Weather Sat will only have the Radio, since there's not going to be any Wi-Fi at 10,000 feet ;)
 
 # Weather Sat Recommended Setup
 
@@ -23,7 +23,7 @@ MD01 | Blank Chip (for structure and wiring)
 
 # Assembly Information
 
-If you are launching your Weather Sat in a frame to simulate the ThinSat enclosure, not that you will need to install the OC01 Burn Wire Module and the CR03 Radio Module on one of the edges so they face outward. The antenna is easy to see, but the Burn Wire Module has screw terminals that need to be unobstructed so your balloon cut-down  wire can be installed.
+If you are launching your Weather Sat in a frame to simulate the ThinSat enclosure, note that you will need to install the OC01 Burn Wire Module and the CR03 Radio Module on one of the edges so they face outward. Why, you ask? The antenna issues might be obvious, but the Burn Wire Module has screw terminals that need to be unobstructed so your balloon cut-down  wire can be installed.
 
 # What to Expect
 

@@ -1,5 +1,7 @@
 # Installing Arduino IDE
 
+***Before beginning Arduino Tutorials, make sure that you have completed [configuration](configuration-tools.md) on all computers that will use Arduino.***
+
 The Arduino IDE is an open-source software for programming various electronic devices. IDE stands for "Integrated Development Environment", which means you can  write, test and upload your code all from the same place.
 
 1. Download and install from [Arduino.cc](https://www.arduino.cc/en/Main/Software). Use the "Windows Installer" version.
@@ -8,11 +10,9 @@ The Arduino IDE is an open-source software for programming various electronic de
 
   You will see a programming window with an empty program template. This is the basic required structure of the Arduino language.
 
-  ![Arduino IDE with a new program in the editor window](tutorial-images/new-program-window.png)
+  ![Arduino IDE with a new program in the editor window](code-labs/images/new-program-window.png)
 
   If you have already used the Arduino IDE, your window may have different text. Arduino IDE starts up with the last program file open when you launch the program.
-
-
 
 # Install xChip Drivers
 
@@ -60,18 +60,6 @@ This will bring up  a list of all the different Arduino boards the IDE supports.
 
 ![](tutorial-images/board-selection.png)
 
-### Step 4
-
-Now we will install drivers that allow the USB interface chip in the xChip USB interface to talk to your computer.
-
-Download the latest [FTDI Virtual COM Port Drivers](http://www.ftdichip.com/Drivers/VCP.htm) and install them.
-
-Select the appropriate driver package for your combination of operating system and hardware. Download the driver installer, open it, and follow the installation prompts.
-
-Windows 7 users may need to right click the installer and select "Run as Administrator" to allow the installer to run. 
-
-Once installation is complete, your computer should recognize the xChips when you connect by USB.
-
 # Install xChip Libraries
 
 To use XinaBox, we need to install a library for xChip module. A library is a toolkit for programmers, that includes a set of premade commands to make programming easier and more functional. You only need to install libraries once.
@@ -97,12 +85,11 @@ Download the library files below. Do not unzip them.
 1. In the Arduino IDE, select `Sketch > Include Library > Add .ZIP Library...` Browse to the location of your `xCore-master.zip` file.
 2. Select the file and click "Choose". This will add the Zip file to your library.
 
-Repeat for the other three “master” files. 
-
+Repeat for the other three “master” files.
 
 ![](tutorial-images/arduino-add-library-zip.png)
 
-Arduino will then import the library. To verify installation select `Sketch > Include Library` in the Arduino IDE toolbar and scroll to the bottom of the list. 
+Arduino will then import the library. To verify installation select `Sketch > Include Library` in the Arduino IDE toolbar and scroll to the bottom of the list.
 
 ## Configuring Ports
 1. Open Arduino IDE and plug your IP01 xChip in.

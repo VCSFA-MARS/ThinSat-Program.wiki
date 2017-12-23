@@ -14,13 +14,13 @@ The goal of this lab is to familiarize you with serial monitor connections and b
 
 Click your pieces together using the connector pieces. Again, the xChips can be plugged together in any configuration, and the xSystem will work no matter the configuration. This is the same setup as lab 3.
 
-![Lab 3 Setup](tutorial-images/lab-3-setup.jpg)
+![Lab 3 Setup](images/lab-3-setup.jpg)
 
 ## Arduino IDE: Serial Monitor
 
 To open the serial monitor select the magnifying glass icon in the upper right corner of the Arduino IDE.
 
-![Serial Monitor](tutorial-images/serial-monitor-button-circle.png)
+![Serial Monitor](images/serial-monitor-button-circle.png)
 
 This window is called the Serial Monitor and it is part of the Arduino IDE software. Its job is to allow you to both send messages from your computer to your xSystem (over USB) and receive messages from the xSystem.
 
@@ -140,7 +140,7 @@ Once the code is uploaded, you will notice a red blinking light on the CW01 xChi
 Follow these instructions to establish a serial connection:
 1. Flick the switch from B to A
 
-![](tutorial-images/aanddce.jpeg)
+![](images/aanddce.jpeg)
 
 2. Open the Serial Monitor
 3. Type `go` into the serial monitor.

@@ -1,53 +1,70 @@
-WIP
+# Standard Troubleshooting Steps
 
-## ARDUINO Error Codes
+Please direct all issues to the Space Data Dashboard forums, and check for solutions there as well if you do not see your issue below. If you solve a problem and do not see it documented, please post something on the forums, so that we can build a large set of resources.
 
-Problem: error: espcomm_upload_mem failed
-
-Cause: The Arduino IDE cannot upload to the xChip.
-
-Solution 1: Make sure the IP01 (USB Module) switches are in the proper configuration for uploading. The top switch should be on `B` the bottom switch should be on `DCE`. 
-
-Solution 2: Make sure the correct port is selected under `tools`.
-
-Solution 3: Try a different USB port. 
-
-Solution 4: Restart Arduino IDE.
-
-Solution 5: Restart your computer.
-
-Solution 6: Try a different IP01 xChip that is known to work. If this works, you may have a faulty IP01 xChip.
-
-Solution 7: Try a different CW01 xChip that is known to work. If this works, you may have a faulty CW01 xChip.
+For troubleshooting the coding tutorials go [here](code-labs\code-Troubleshooting)
 
 ***
 
-Problem: Scrolling Jibberish on Serial monitor
+When you communicate issues to the ThinSat program, these are the generic steps we will have you perform.
 
-Cause: Baud rate does not match. The machines are communicating at different speeds. 
+1. Turn it off and turn it back on.
+1. Check that your XinaBox Kits are assembled correctly
+  1. The Engineering model has all sensors, a CW01, and does not have a CR03 (radio module)
+  2. The  [Ground Station](build-your-ground-station) has a CW01 and a CR03
+  3. The [WeatherSat](build-your-weathersat) does NOT have a CW01, and you must have all sensors attached.
+2. [Reflash your CW01](flashtool)
+  2. Ensure you are using the newest version of FlashTool
+  3. Test that data is getting to the dashboard.
+1. [Rerun xLoader on your CR03 xChips](xloader)
+  1. Ensure you are using the newest version of xLoader
 
-Solution 1: Make the baud rates match, in the Arduino serial monitor.
+# Common Issues and Quick Fixes
 
-Solution 2: Make the baud rates match, in the code.
+* Not using Chrome Browser with the Space Data Dashboard. This can prevent the registration of MAC addresses.
 
-## All Labs
-something about how the USB switches need to be in the correct position (B and DCE) BEFORE even sticking the USB in the port and uploading. Sometimes, after uploading a new program, you need to remove the xSystem then put it back into the port to get it to run the new code. Also, a lot of times you will upload a program, change it, re-upload, a get a port error. Just press upload again and it should go away
+# More Issues
 
-### Rebooting the Chips
+### During Assembly:
 
- 1. Put the chip in 'upload mode' (switch B).
- 2. Open a serial window.
- 3. Close the serial monitor.
+|Symptom| Possible Problem |Possible Fix| Steps to Remedy |
+|-------|------------------|------------|-----------------|
+|I can't connect my xChips together. They're too tight! | The xChips are new | Push with more force | The new chips can be difficult to put together until they wear down. |
+| - | The Slots are not aligned properly | Double check that the pieces line up properly | Rotate pieces until they are in a valid configuration and try again|
+| There are extra pieces of plastic on my xChips!| The xChips are new | Snap these pieces off |During manufacturing there are extra pieces of plastic, these are waste. |
 
-## Lab 2
+### During Flashing:
 
-**Problem:** There is gibberish on the Serial Monitor.
+|Symptom| Possible Problem |Possible Fix| Steps to Remedy |
+|-------|------------------|------------|-----------------|
+| When I hit 'Flash' on the FlashTool, Nothing happens| Switches are in the wrong position | Put switches in B and DCE position |  ![](tutorial-images/flashtool-fix-switch-live.gif)|
+| - | FTDI Driver is not installed | Download and install the FTDI drivers | [Configuration Tools](configuration-tools)  |
 
-**Cause 1:** The switch was flipped while the program was running.
+### WiFi Connection
 
-**Cause 2:** The baud rate of the serial monitor doesn't match the `Serial.begin();` statement. Double check.
+Please review the [Internet Requirements Guide](internet\ThinSat-Internet-Requirements) first
 
-***
-**Problem:** I established a connection properly and there is no data on the serial monitor.
+|Symptom| Possible Problem |Possible Fix| Steps to Remedy |
+|-------|------------------|------------|-----------------|
+| | | | | |
 
-**Solution:** Check that your baud rate matches.
+### Getting Data on the Dashboard:
+
+|Symptom| Possible Problem |Possible Fix| Steps to Remedy |
+|-------|------------------|------------|-----------------|
+| Data isn't making it to the data dashboard, but I have an active Wifi connection and Radio connection | Data is getting 'stuck' in the MQTT server | Index* isn't `smallsat`| [Reflash](flashtool) the CW01 and make sure that Index* is typed correctly |
+
+### Radio module and xLoader
+
+|Symptom| Possible Problem |Possible Fix|
+|-------|------------------|------------|
+|My WeatherSat CR03 has a Green LED light| Your WeatherSat thinks it's a Ground Station| Ensure that the CW01 is NOT connected. The WeatherSat should have a Blue LED. It will flash if it is sending data.|
+|My ground station CR03 has a Blue LED light | Your Ground Station thinks it's a WeatherSat | Ensure that the CW01 is connected. The ground station should have a Green LED |
+|My CR03 has a Red LED light| Your CR03 is deciding if it should be a WeatherSat or Ground Station| Nothing, just wait|
+|When I hit 'upload' on the xLoader tool nothing happens| Switches are not in 'A and DCE' configuration | Flip the switches to the appropriate location|
+|-|Connection has become disrupted. This is indicated by no LED light.| Unplug and plug it back in. Try uploading again|
+|-| You have a CW01 xChip connected| Remove the CW01 xChip so that you only have a CR03 and IP01 xChip|
+
+# View Debugging Information
+
+It is possible to view limited debugging information using the Arduino IDE Serial Monitor
