@@ -9,15 +9,21 @@ For troubleshooting the coding tutorials go [here](code-labs\code-Troubleshootin
 When you communicate issues to the ThinSat program, these are the generic steps we will have you perform.
 
 1. Turn it off and turn it back on.
-1. Check that your XinaBox Kits are assembled correctly
-  1. The Engineering model has all sensors, a CW01, and does not have a CR03 (radio module)
-  2. The  [Ground Station](build-your-ground-station) has a CW01 and a CR03
-  3. The [WeatherSat](build-your-weathersat) does NOT have a CW01, and you must have all sensors attached.
-2. [Reflash your CW01](flashtool)
-  2. Ensure you are using the newest version of FlashTool
-  3. Test that data is getting to the dashboard.
-1. [Rerun xLoader on your CR03 xChips](xloader)
-  1. Ensure you are using the newest version of xLoader
+
+2. Check that your XinaBox Kits are assembled correctly
+
+   1. The Engineering model has all sensors, a CW01, and does not have a CR03 (radio module)
+   2. The  [Ground Station](build-your-ground-station) has a CW01 and a CR03
+   3. The [WeatherSat](build-your-weathersat) does NOT have a CW01, and you must have all sensors attached.
+
+3. [Reflash your CW01](flashtool)
+
+   2. Ensure you are using the newest version of FlashTool
+   3. Test that data is getting to the dashboard.
+
+4. [Rerun xLoader on your CR03 xChips](xloader)
+   
+   1. Ensure you are using the newest version of xLoader
 
 # Common Issues and Quick Fixes
 
