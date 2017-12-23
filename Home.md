@@ -8,7 +8,7 @@ There are enough xChips in your ThinSat kit to make 10 Engineering Models.
 
 [Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/)
 
-[ThinSat Internet Requirements](internet\ThinSat-Internet-Requirements)
+[[ThinSat Internet Requirements|ThinSat-Internet-Requirements]]
 
 [Configuration Tools](configuration-tools)
 
