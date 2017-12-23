@@ -33,7 +33,7 @@ If you are in a school, chances are there are firewalls setup that may limit acc
 
 ## Configuring your CW01 for Internet access
 
-Ok, now that we read through the technical details, grab your computer and a CW01 that you flashed in the previous step and follow this [[Configure the CW01]] guide.  
+Ok, now that we read through the technical details, grab your computer and a CW01 that you flashed in the previous step and follow this [[Configure the CW01|flashtool#connect-your-cw01-to-the-internet]] guide.  
 
 Once you have your CW01 connected to the internet, you're ready to move on to the last step, which is using the Data Dashboard!
 
