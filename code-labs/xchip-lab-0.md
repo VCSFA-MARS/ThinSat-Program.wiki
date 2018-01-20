@@ -21,7 +21,7 @@ Take the IP01 and CW01 and click them together using the connectors.
 
 It should look something like this:
 
-![lab 0 assembly](tutorial-images/lab-0-setup.jpg)
+![lab 0 assembly](code-labs/images/lab-0-setup.jpg)
 
 Plug it into your USB port, which will power your circuit. The LEDs should flash momentarily while it boots up.
 
