@@ -12,7 +12,7 @@ To perform this lab you will need:
 
 Click your pieces together using the connector pieces. The xChips can be plugged together in any configuration, and the xSystem will work no matter which chips are attached where.
 
-![Lab 2 Setup](code-labs/images/lab-2-setup.jpg)
+![Lab 2 Setup](code-labs/images/lab-2-setup.JPG)
 
 ## The SL01 xChip: LUX
 
