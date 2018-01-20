@@ -92,7 +92,7 @@ You will see the "Title Screen" display for a few seconds on the OLED and then t
 
 Now gently cover the visible light sensor on the SL01 xChip with your finger. This will reduce the amount of light that reaches the sensor to nearly zero.
 
-![It's Dark!](code-labs/images/its-dark.JPG)
+![It's Dark!](code-labs/images/its-dark.jpg)
 
 Wow! How did that happen? How did the sensor display `It's dark!`? It did so through the use of conditional statements.
 
