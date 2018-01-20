@@ -15,7 +15,7 @@ Take IP01, CW01, and OD01 and click them together using the connectors.
 
 It should look something like this:
 
-![x-chip test assembly](images/first-xchip-test.jpg)
+![x-chip test assembly](code-labs/images/first-xchip-test.jpg)
 
 Plug it into your USB port, which will power your circuit. The LEDs should flash momentarily while it boots up.
 
@@ -63,7 +63,7 @@ Next you will verify the code by pressing the blue arrow in the upper left corne
 If you need a reminder about coding fundamentals, go back to [xChip Programming Basics](xChip-Programming-Basics).
 
 Great! If everything worked out you should see this and every 2 seconds the words should flicker:
-![Hello World](images/hello-world.png)
+![Hello World](code-labs/images/hello-world.png)
 
 # Modifying Your Code
 
