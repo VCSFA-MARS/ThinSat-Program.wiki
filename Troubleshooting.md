@@ -71,6 +71,92 @@ Please review the [Internet Requirements Guide](internet\ThinSat-Internet-Requir
 |-|Connection has become disrupted. This is indicated by no LED light.| Unplug and plug it back in. Try uploading again|
 |-| You have a CW01 xChip connected| Remove the CW01 xChip so that you only have a CR03 and IP01 xChip|
 
+
+***
+
+
 # View Debugging Information
 
-It is possible to view limited debugging information using the Arduino IDE Serial Monitor
+It is possible to view limited debugging information using the Arduino IDE Serial Monitor. As the CW-01 runs its program, it tries to print to the serial monitor, just like in our [[code tutorial #4|xchip-lab-4]]. We can use the same techniques to watch it work and see if it's doing what we expect.
+
+## Displaying Serial Messages From the CW-01
+
+We will use the Arduino IDE to view messages from the CW-01. You will need to have completed the [[Arduino Setup|xChip-Setup]] section to install the Arduino IDE and the drivers for your board on the computer you are using to debug your CW-01.
+
+### Step 1 - Configure your hardware for serial output
+  
+1. Set the switches on the IP-01 to `B` and `DCE` to enable serial output.
+
+### Step 2 - Configure the Arduino IDE to listen to your CW-01
+
+1. Launch your Arduino IDE.
+
+
+2. Select ESP8266 from the `Tools > Board` menu
+
+![](troubleshooting/images/select-board.png)
+
+3. Select your COM port or tty/cu port from the `Tools > Port` menu
+
+### Step 3 - Launch the Serial Monitor
+
+1. Click the `Serial Monitor` magnifying-glass icon in the top-right corner of the Arduino IDE.
+
+![](troubleshooting/images/serial-monitor-button.png)
+
+	This will launch the serial monitor with its default settings.
+
+2. Change the baud rate from 9600 to 115200 using the drop-down menu at the bottom of the Serial Monitor window. 
+
+![](troubleshooting/images/select-baud.png)
+
+### Step 4 - See the output and debug!
+
+Now your serial monitor should be displaying text as the CW-01 goes through its program. 
+
+![](troubleshooting/images/serial-debug-window.png)
+
+If you aren't seeing anything updating, the CW-01 may be stuck waiting for something to happen. Try rebooting your CW-01 by unplugging it from your computer's USB port and plugging it back in. 
+
+You will want to launch the serial monitor as soon as you can after you plug the CW-01 back in so you can catch the initial serial output from the chip.
+
+Typical serial output from the CW-01 at boot looks something like this:
+
+```json
+CW: Searching for version.json
+CW: opened version file
+{
+  "XINABOX_SOFTWARE_REV": "1.300"
+}
+CW: Latest Version Running
+CW: Trying to load Saved data
+CW: Searching for device.json
+CW: opened device file
+{
+  "XINABOX_DEVICENAME": "TwiggSat",
+  "XINABOX_LATITUDE": "",
+  "XINABOX_LONGITUDE": "",
+  "XINABOX_ALTITUDE": "",
+  "XINABOX_IN_OUT": "",
+  "XINABOX_INDEX": "smallsat",
+  "XINABOX_ORGANIZATION": "TSL"
+}
+CW: Searching for blynk.json
+CW: opened blynk file
+{
+  "XINABOX_BLYNK_AUTH": "a25fe79fc696423bb8c174dbcabcdaac3e"
+}```
+
+## Interpreting Serial Messages from the CW-01
+
+Your xChips display some usefull information that can help you track down any issues you may be having. Here are some usefull keys for understanding the serial output:
+
+XINABOX_SOFTWARE_REV 1.207
+XINABOX_SOFTWARE_REV 1.300
+
+
+### "XINABOX_INDEX": "smallsat"
+
+If the XINABOX_INDEX says anything other than "smallsat" you need to reconfigure your CW01 by rebooting it and connecting to its Wi-Fi hotspot. 
+
+The `smallsat` index is critical for the Space Data Dashboard to identify data from the ThinSat Program.
