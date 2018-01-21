@@ -13,7 +13,7 @@ Take the IP01 and CW01 and click them together using the connectors.
 
   > **NOTE:** Your IP01 USB module has two switches. Be sure they are set to "B" and "DCE."
 
-![lab 0 assembly](images/lab-0-setup.jpg)
+![lab 0 assembly](code-labs/images/lab-0-setup.jpg)
 
 ## The Code
 

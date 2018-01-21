@@ -12,7 +12,7 @@ To perform this lab you will need:
 
 Click your pieces together using the connector pieces.
 
-![Lab 2 Setup](images/lab-2-setup.jpg)
+![Lab 2 Setup](code-labs/images/lab-2-setup.jpg)
 
 ## The Code
 

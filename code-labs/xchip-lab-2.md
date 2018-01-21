@@ -12,7 +12,7 @@ To perform this lab you will need:
 
 Click your pieces together using the connector pieces. The xChips can be plugged together in any configuration, and the xSystem will work no matter which chips are attached where.
 
-![Lab 2 Setup](images/lab-2-setup.jpg)
+![Lab 2 Setup](code-labs/images/lab-2-setup.jpg)
 
 ## The SL01 xChip: LUX
 
@@ -26,7 +26,7 @@ The SL01 visible light sensor can detect light from 3 lux to 220,000 lux.
 
 Can you think of an application where a light sensor would be useful?
 
-![SL01 Chip](images/SL01.png)
+![SL01 Chip](code-labs/images/SL01.png)
 
 Sensors like these are practical for automatic lighting applications, such as street lights that automatically turn on at night and your cell phone's 'auto-brightness' feature.
 
@@ -92,7 +92,7 @@ You will see the "Title Screen" display for a few seconds on the OLED and then t
 
 Now gently cover the visible light sensor on the SL01 xChip with your finger. This will reduce the amount of light that reaches the sensor to nearly zero.
 
-![It's Dark!](images/its-dark.JPG)
+![It's Dark!](code-labs/images/its-dark.JPG)
 
 Wow! How did that happen? How did the sensor display `It's dark!`? It did so through the use of conditional statements.
 

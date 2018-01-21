@@ -12,7 +12,7 @@ To perform this lab you will need:
 
 Click your pieces together using the connector pieces. Again, the xChips can be plugged together in any configuration, and the xSystem will work no matter the configuration. Compared to Lab 2, we will simply be replacing the SL01 with the SW01 xChip.
 
-![Lab 3 Setup](images/lab-3-setup.jpg)
+![Lab 3 Setup](code-labs/images/lab-3-setup.jpg)
 
 ## SW01: The Weather xChip
 
@@ -22,7 +22,7 @@ Our SW01 xChip has many different capabilities--it can measure temperature, humi
 
 Air pressure is directly related to altitude. Air pressure decreases as altitude increases, and our sensor can use its own pressure reading to calculate altitude. Altitude is measured in meters above sea level.
 
-![SW01 Chip](images/SW01.png)
+![SW01 Chip](code-labs/images/SW01.png)
 
 ## Displaying Pressure
 
@@ -77,7 +77,7 @@ void loop() {
 
   There is a problem with the display: the "Pa" following our pressure number is cut off. How can we fix this problem?
 
-  ![Running the first program. The pressure units run off the right side of the OLED screen!](images/lab-3-display-overrun.jpg)
+  ![Running the first program. The pressure units run off the right side of the OLED screen!](code-labs/images/lab-3-display-overrun.jpg)
 
   We want to keep the pressure value and the unit on the same line, and we want to keep the space between the number and the unit so that it is easy to read. In this case, a good solution would be to change our units.
 
