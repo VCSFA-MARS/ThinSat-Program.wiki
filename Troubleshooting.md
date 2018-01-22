@@ -94,27 +94,33 @@ We will use the Arduino IDE to view messages from the CW-01. You will need to ha
 
 2. Select ESP8266 from the `Tools > Board` menu
 
-![](troubleshooting/images/select-board.png)
+
+![Select board](troubleshooting/images/select-board.png)
+
 
 3. Select your COM port or tty/cu port from the `Tools > Port` menu
+
+![Select serial port](troubleshooting/images/select-port.png)
+
 
 ### Step 3 - Launch the Serial Monitor
 
 1. Click the `Serial Monitor` magnifying-glass icon in the top-right corner of the Arduino IDE.
 
-![](troubleshooting/images/serial-monitor-button.png)
 
-	This will launch the serial monitor with its default settings.
+![Serial monitor icon location](troubleshooting/images/serial-monitor-button.png)
+
+This will launch the serial monitor with its default settings.
 
 2. Change the baud rate from 9600 to 115200 using the drop-down menu at the bottom of the Serial Monitor window. 
 
-![](troubleshooting/images/select-baud.png)
+![Select baud rate](troubleshooting/images/select-baud.png)
 
 ### Step 4 - See the output and debug!
 
 Now your serial monitor should be displaying text as the CW-01 goes through its program. 
 
-![](troubleshooting/images/serial-debug-window.png)
+![Arduino IDE Serial Monitor window](troubleshooting/images/serial-debug-window.png)
 
 If you aren't seeing anything updating, the CW-01 may be stuck waiting for something to happen. Try rebooting your CW-01 by unplugging it from your computer's USB port and plugging it back in. 
 
