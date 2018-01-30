@@ -98,7 +98,7 @@ After successful Flashing, the CW01 will standby to be configured and will illum
 
 We have made a [handy flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/tree/master/Teacher%20Resources) that will hopefully help with this process.
 
-This step can often be the most challenging stumbling block with schools due to firewalls and other security protocols. Please work with your IT department and check our thorough [Internet Requirements for the ThinSat program](internet/ThinSat-Internet-Requirements.md) page if you have not already.
+This step can often be the most challenging stumbling block with schools due to firewalls and other security protocols. Please work with your IT department and check our thorough [[Internet Requirements for the ThinSat program|ThinSat-Internet-Requirements]] page if you have not already.
 
 In these steps we are going to log onto your CW01 xChip and configure it to connect to WiFi. You must do this individually for each XinaBox Kit.
 
