@@ -18,7 +18,7 @@ When you communicate issues to the ThinSat program, these are the generic steps 
 
 3. [Reflash your CW01](flashtool)
 
-   2. Ensure you are using the newest version of FlashTool
+   2. Ensure you are using the [newest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest)
    3. Test that data is getting to the dashboard.
 
 4. [Rerun xLoader on your CR03 xChips](xloader)
@@ -151,7 +151,8 @@ CW: Searching for blynk.json
 CW: opened blynk file
 {
   "XINABOX_BLYNK_AUTH": "a25fe79fc696423bb8c174dbcabcdaac3e"
-}```
+}
+```
 
 ## Interpreting Serial Messages from the CW-01
 
