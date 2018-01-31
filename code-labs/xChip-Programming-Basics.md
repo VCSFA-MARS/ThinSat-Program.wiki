@@ -50,7 +50,7 @@ To write these sketches, we must follow some rules in the code language, just li
 
 Let's take a look at what happens when you open a new sketch in the IDE.
 
-![Arduino IDE with a new program in the editor window](images/new-program-window.png)
+![Arduino IDE with a new program in the editor window](code-images/new-program-window.png)
 
 You should see a window like the one above, where we have two empty *functions* called `setup()` and `loop()`. Functions are essentially mini programs within the entire sketch that we can call on. For now, you just need to know that every Arduino sketch must have the two functions `void setup()` and `void loop()`.
 
