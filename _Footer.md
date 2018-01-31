@@ -1,5 +1,5 @@
 ***
-[[Home]]  |  [[Getting Started|quick-start]]  |  [[Code Tutorials|Home#phase-1-xchip-coding]] | [[Glossary|Technical-Terms-and-Definitions]] | [[xChip Glossary|chip-glossary]]
+[[Home]]  |  [[Getting Started|quick-start]]  |  [[Code Tutorials|Home#phase-1-xchip-coding]] | [[Troubleshooting | troubleshooting]] | [[xChip Glossary|chip-glossary]]
 
 MARS/VCSFA Educational Materials for ThinSat STEM program.
 Wiki maintained by:
