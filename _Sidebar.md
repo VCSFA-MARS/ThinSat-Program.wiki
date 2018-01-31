@@ -5,19 +5,20 @@
 
 ***
 
-# Coding Labs
-
-* [[Arduino Setup|xChip-Setup]]
-* [[xChip Programming Basics|xChip-Programming-Basics]]
-* [[Lab Troubleshooting|troubleshooting]]
-
 # Engineering Model
-
+* [[Quick Start Guide|quick-start]]
 * [[FlashTool|flashtool]]
 * [[Build your WeatherSat|Build-your-WeatherSat]]
+* [[Troubleshooting | troubleshooting]]
 
 # Balloon Launch
 
 * [[xLoader|xloader]]
 * [[Blynk App|blynk]]
 * [[Build your Ground Station|Build-your-Ground-Station]]
+
+# Coding Labs
+
+* [[Arduino Setup|xChip-Setup]]
+* [[xChip Programming Basics|xChip-Programming-Basics]]
+* [[Lab Troubleshooting|troubleshooting]]
