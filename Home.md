@@ -52,7 +52,7 @@ Bonus codes are for those who want to try more advanced programming and are pres
 
 [[xChip Programming Basics|xChip-Programming-Basics]]
 
-[[Coding Troubleshooting|troubleshooting]] 
+[[Coding Troubleshooting|code-troubleshooting]] 
 
 ### Code Labs
 
