@@ -50,7 +50,7 @@ To write these sketches, we must follow some rules in the code language, just li
 
 Let's take a look at what happens when you open a new sketch in the IDE.
 
-![Arduino IDE with a new program in the editor window](code-images/new-program-window.png)
+![Arduino IDE with a new program in the editor window](code-images/images/new-program-window.png)
 
 You should see a window like the one above, where we have two empty *functions* called `setup()` and `loop()`. Functions are essentially mini programs within the entire sketch that we can call on. For now, you just need to know that every Arduino sketch must have the two functions `void setup()` and `void loop()`.
 
@@ -78,8 +78,8 @@ void loop() {
 
 After writing a sketch, we must upload the finished code to our xSystem in order to use it. When we are ready to upload the sketch to the xSystem, we connect through the IP01 USB interface chip, which is plugged into our computer's USB port. This chip also provides power to the xSystem.
 
-![USB Plug](images/IP01.png)
+![USB Plug](code-labs/images/IP01.png)
 
 The CW01 xChip is the brains of the xSystem. This is where programs are uploaded to and ran from. You will always need to include the CW01 xChip in your assembly.
 
-![CW01 Chip](images/CW01.png)
+![CW01 Chip](code-labs/images/CW01.png)
