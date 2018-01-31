@@ -12,7 +12,7 @@ Now that we've installed the necessary drivers and libraries for the xChips, we 
   * **Program Editor Area** - Where you write your code.
   * **Message Area** - Error messages and success messages from program verification and uploading are displayed here.
 
-  ![](code-images/arduino-ide-layout.png)
+  ![](code-images/images/arduino-ide-layout.png)
 
 ***
 
