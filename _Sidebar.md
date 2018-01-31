@@ -22,4 +22,4 @@
 
 * [[Arduino Setup|xChip-Setup]]
 * [[xChip Programming Basics|xChip-Programming-Basics]]
-* [[Lab Troubleshooting|troubleshooting]]
+* [[Code Troubleshooting| code-troubleshooting]]
