@@ -17,7 +17,7 @@ The process of using the FlashTool is called 'flashing'.
 
 ## Get FlashTool
 
-Now we need to download the [latest version of the FlashTool](https://github.com/xinabox/FlashTool/releases/latest). You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
+Now we need to download the latest version of the FlashTool. You can always find the latest release by following [this link](https://github.com/xinabox/FlashTool/releases/latest) to the XinaBox GitHub repository. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
 
 ![](startup-guide-images/flashtool-download.png)
 
