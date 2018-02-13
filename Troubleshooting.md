@@ -1,6 +1,6 @@
 # Standard Troubleshooting Steps
 
-Please direct all issues to the Space Data Dashboard forums, and check for solutions there as well if you do not see your issue below. If you solve a problem and do not see it documented, please post something on the forums, so that we can build a large set of resources.
+If your issue is not addressed below please email support@thinsat.org with as much detail as you can provide.
 
 For troubleshooting the coding tutorials go [here](code-labs\code-Troubleshooting)
 
