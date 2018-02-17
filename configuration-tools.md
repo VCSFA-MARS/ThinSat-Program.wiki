@@ -23,6 +23,8 @@ The FTDI Virtual Com Port drivers to allow the USB interface chip (IP01) to talk
 
   Once installation is complete, your computer should recognize the xChips when you connect by USB.
 
+  > Note: Some antivirus may give you a warning about these files. They are from the developers of the hardware and are safe to run.
+
   ![](startup-guide-images/ftdi-driver-install.gif)
 
    > Windows 7 users may need to right click the installer and select "Run as Administrator" to allow the installer to run. If your computer says you don't have correct privileges, you may need to speak to your IT department to have them install the drivers.
