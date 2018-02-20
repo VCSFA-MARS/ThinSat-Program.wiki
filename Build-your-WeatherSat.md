@@ -17,7 +17,7 @@ SW01 | Weather Sensor
 SL01 | Light Sensor
 SN01 | GPS Module
 SI01 | IMU (Accelerometer)
-MD01 | Blank Chip (for structure and wiring)
+MD01 | Blank Chip (optional, used for structure and wiring)
 
 ![](tutorial-images/weather-sat-assembly.jpg)
 
