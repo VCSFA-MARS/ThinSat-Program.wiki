@@ -21,6 +21,8 @@ MD01 | Blank Chip (optional, used for structure and wiring)
 
 ![](tutorial-images/weather-sat-assembly.jpg)
 
+> **NOTE:** You may omit the MD01 blank xChip if you don't have one. 
+
 # Assembly Information
 
 If you are launching your Weather Sat in a frame to simulate the ThinSat enclosure, note that you will need to install the OC01 Burn Wire Module and the CR03 Radio Module on one of the edges so they face outward. Why, you ask? The antenna issues might be obvious, but the Burn Wire Module has screw terminals that need to be unobstructed so your balloon cut-down  wire can be installed.
