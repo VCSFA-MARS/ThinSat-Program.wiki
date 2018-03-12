@@ -11,7 +11,7 @@ Before you can use the radio modules, you will need to "flash" them with a progr
 
 XinaBox has made a special tool for flashing the radio modules that makes this an easy process.
 
-1. Download the latest version of the `xLoader.zip` programming tool from the [XinaBox GitHub Repository](https://github.com/xinabox/xLoader/releases/latest) .
+1. Download the latest version of the `xLoader.zip` programming tool from the [ThinSat Program Knowledge Base](https://twiggsspacelab.zendesk.com/hc/en-us/articles/360001051652-Where-do-I-get-the-latest-firmware-) .
 
   ![](startup-guide-images/xloader-download.png)
 
