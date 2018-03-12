@@ -19,7 +19,7 @@ The process of using the FlashTool is called 'flashing'.
 
 Now we need to download the latest version of the FlashTool. You can always find the latest release by following [this link](https://twiggsspacelab.zendesk.com/hc/en-us/articles/360001051652-Where-do-I-get-the-latest-firmware-) to the ThinSat Program's Knowledge Base. Download xinaboxFlashTool.exe to your computer and remember where you put it (probably Downloads or your Desktop).
 
-![](startup-guide-images/flashtool-download.png)
+![](startup-guide-images/downloads-help-center-3.315.png)
 
 > Download the file indicated in the image above  
 
