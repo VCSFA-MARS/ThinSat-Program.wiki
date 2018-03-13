@@ -4,7 +4,7 @@ The ThinSat Program's Space Data Dashboard is the central hub of the program. He
 
 As a teacher or club organizer, you will have special administrative privileges that allow you to manage your active Kits and add student accounts (with read-only privileges).
 
-Log into <https://sdd1.nsldata.com> with your Team Administrator gmail account. We recommend using Chrome as your browser.
+Log into <https://sdd.nsldata.com> with your Team Administrator gmail account. We recommend using Chrome as your browser.
 
 When you login, you should see the Home Page:
 
