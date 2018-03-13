@@ -168,6 +168,9 @@ The *most important* field in this screen is `Index*`
 
 Set this field to `smallsat`
 
+#### STEM Server
+
+Select "Virginia Space" 
 
 #### Remaining Fields
 
