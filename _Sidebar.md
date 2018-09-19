@@ -8,7 +8,7 @@
 # WeatherSat
 * [[Quick Start Guide|quick-start]]
 * [[FlashTool|flashtool]]
-* [Data Dashboard](SDD-Startup-Guide)
+* [Science Data Dashboard](SDD-Startup-Guide)
 * [[Troubleshooting | troubleshooting]]
 
 # FlatSat Launch
