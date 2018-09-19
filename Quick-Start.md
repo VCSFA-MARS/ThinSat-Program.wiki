@@ -18,7 +18,7 @@ This guide is modular, so you will be accessing other stand-alone guides on the 
 
   [Jump to Section 1: Computer Setup](#section-1-computer-setup)
 
-2. **Assemble your Engineering Model**
+2. **Assemble your WeatherSat**
 
   Putting together your xChips is simple, but there are a few guidelines to follow.
 
@@ -32,9 +32,9 @@ This guide is modular, so you will be accessing other stand-alone guides on the 
 
   [Jump to Section 3: Flashing Your xChips](#section-3-flashing-your-xchips)
 
-4. **Log on to the Data Dashboard and see your data**
+4. **Log on to the Science Data Dashboard and see your data**
 
-  The Data Dashboard is where you can see your collected data in realtime.
+  The Science Data Dashboard is where you can see your collected data in realtime.
 
   [Jump to Section 4: Data Dashboard](#section-4-data-dashboard)
 
@@ -42,7 +42,7 @@ This guide is modular, so you will be accessing other stand-alone guides on the 
 
 # Section 1: Computer Setup
 
-Please check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will be able to connect to the Data Dashboard. *This is where most schools have issues*
+Please check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will be able to connect to the Science Data Dashboard. *This is where most schools have issues*
 
 The software needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have at least one machine that has all the software and drivers.
 
