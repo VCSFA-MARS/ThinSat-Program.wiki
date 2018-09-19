@@ -70,9 +70,9 @@ For each chipset you intend to setup you will need:
 3. 1 OD01 xChip- OLED display module
 4. 1 SW01 xChip- Humidity, Pressure, and Temperature Sensor
 5. 1 SL01 xChip- Light and UV sensor
-5. 5 Connector pieces
+6. 5 Connector pieces
 
-## How to Assemble Your Engineering Model
+## How to Assemble Your WeatherSat
 
 The XinaBox system is very easy to assemble. Simply click a connector onto one of the xChips and then click another chip onto it.
 
@@ -98,7 +98,7 @@ As long as you follow the rules above, xChips can be clicked together any way th
 
 ![](startup-guide-images/data-dashboard-assembly.jpg)
 
-The first time we power the xChips, you won't see anything on the screen  because they don't have any software loaded.
+The first time we power the xChips, you won't see anything on the screen because they don't have any software loaded.
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
@@ -115,7 +115,7 @@ The CW01 xChip is the Wifi module and processor for all of the ThinSat Program. 
 ***
 # Section 4: Data Dashboard
 
-As soon as the FlashTool was loaded and properly configured on your Engineering Model it began collecting data from the sensors and sending it to the Data Dashboard.
+As soon as the FlashTool was loaded and properly configured on your WeatherSat it began collecting data from the sensors and sending it to the Data Dashboard.
 
 Jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
 
@@ -125,7 +125,7 @@ Jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to lear
 
 # All Done
 
-Congratulations, you went from a box of bits and pieces to having a working Enginerring Model streaming live data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom and prepare for your first Balloon Launch Mission.
+Congratulations, you went from a box of bits and pieces to having a working WeatherSat streaming live data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom.
 
 Now that you've been through this Quick Start Guide, you have worked through all of the potential stumbling blocks. Let's review what we've learned:
 
