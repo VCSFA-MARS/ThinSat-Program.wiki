@@ -8,27 +8,27 @@ Have no fear, we'll get you up and running in no time.
 
 # Get Started!
 
-This modular guide will walk you through the basic steps to get you up and running. By the end, you will be on the Data Dashboard watching your sensor data updating live!
+This modular guide will walk you through the basic steps to get you up and running. By the end, you will be on the Science Data Dashboard (SDD) watching your sensor data updating live!
 
 This guide is modular, so you will be accessing other stand-alone guides on the wiki throughout. This makes the program easily updateable and simpler to reference later.
 
 1. **Set up your computer and check your wifi**
 
-   You will need a Windows based computer (or a Windows virtual machine) for the balloon launch.
+  You will need a Windows based computer (or a Windows virtual machine) for the WeatherSat and FlatSat launch.
 
   [Jump to Section 1: Computer Setup](#section-1-computer-setup)
 
-2. **Assemble your WeatherSat**
+2. **Assemble your WeatherSat and FlatSat**
 
   Putting together your xChips is simple, but there are a few guidelines to follow.
 
-  An engineering model is a working model that allows you to test assemblies, data connections and components before launch. Both phase 1 and phase 2 of the ThinSat program have engineering models.
+  The WeatherSat plugs into your computer and uploads data via a WIFI chip to the SDD. The FlatSat is a flat satellite with several sensors, it portable, and is uses a ground station to upload data. Let's focus on WeatherSats for now. 
 
-  [Jump to Section 2: Engineering Model Assembly](#section-2-xchip-setup)
+  [Jump to Section 2: WeatherSat Assembly](#section-2-xchip-setup)
 
 3. **Flash the xChips in your ThinSat Kit using FlashTool**
 
-  The FlashTool programs your XinaBox kit to connect to the internet and send data to the Data Dashboard.
+  The FlashTool programs your XinaBox kit to connect to the internet and send data to the Science Data Dashboard (SDD).
 
   [Jump to Section 3: Flashing Your xChips](#section-3-flashing-your-xchips)
 
@@ -36,13 +36,13 @@ This guide is modular, so you will be accessing other stand-alone guides on the 
 
   The Science Data Dashboard is where you can see your collected data in realtime.
 
-  [Jump to Section 4: Data Dashboard](#section-4-data-dashboard)
+  [Jump to Section 4: Science Data Dashboard](#section-4-data-dashboard)
 
 ***
 
 # Section 1: Computer Setup
 
-Please check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will be able to connect to the Science Data Dashboard. *This is where most schools have issues*
+Please check the [ThinSat Internet Requirements Guide](internet\ThinSat-Internet-Requirements.md) and work with your IT department to ensure you will be able to connect to the Science Data Dashboard. *This is where most schools have issues.*
 
 The software needed to program the xChips for use with the ThinSat Data Dashboard are only available on Windows, so you will need a Windows computer or Windows virtual machine. We recommend teachers have at least one machine that has all the software and drivers.
 
@@ -54,9 +54,9 @@ If you do the Programming Labs, any operating system can use those programs.
 
 ***
 
-# Section 2: Engineering Model Assembly
+# Section 2: WeatherSat Assembly
 
-This section will load the new firmware onto all the xChips Wi-Fi and Radio modules. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
+This section will load the new firmware onto all the xChips Wi-Fi and processor units. You will need the computer we setup in the previous section and an assortment of xChips. Let's open the kit!
 
 Inside the box you should see bundles of chips, each in their own bag.
 
@@ -64,7 +64,7 @@ Inside the box you should see bundles of chips, each in their own bag.
 
 ## What do you need to get started?
 
-For each chipset you intend to setup you will need:
+For each WeatherSat you intend to setup you will need:
 1. 1 IP01 xChip- USB module
 2. 1 CW01 xChip- WiFi module and processor
 3. 1 OD01 xChip- OLED display module
@@ -94,7 +94,7 @@ As long as you follow the rules above, xChips can be clicked together any way th
 
 ![](startup-guide-images/valid-assemblies.jpg)
 
- Your final assembly should look something like this.
+For Flashing the processor and wifi, your assembly should look something like this.
 
 ![](startup-guide-images/data-dashboard-assembly.jpg)
 
@@ -106,16 +106,16 @@ The first time we power the xChips, you won't see anything on the screen because
 
 # Section 3: Flashing your xChips
 
-Now that your model is built, we will load software onto the CW01 xChip using the [FlashTool Tutorial](flashtool).
+Now that your model is built, we will load software onto the IP01 and CW01 xChips using the [FlashTool Tutorial](flashtool).
 
-The CW01 xChip is the Wifi module and processor for all of the ThinSat Program. It runs the software and sends collected data over WiFi to the Data Dashboard.
+The CW01 xChip is the Wifi module and the IP01 xChip is the processor module. It runs the software and sends collected data over WiFi to the Science Data Dashboard.
 
 [Back to Table of Contents](#four-steps-to-get-started)
 
 ***
-# Section 4: Data Dashboard
+# Section 4: Science Data Dashboard (SDD)
 
-As soon as the FlashTool was loaded and properly configured on your WeatherSat it began collecting data from the sensors and sending it to the Data Dashboard.
+Once the FlashTool was loaded and properly configured/connected on your WeatherSat, plug in your sensors. After the WeatherSat has been plugged back in and connected to Wifi, it began collecting data from the sensors and sending it to the Data Dashboard.
 
 Jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to learn the basics and view your data!
 
@@ -125,15 +125,15 @@ Jump over to the [Space Data Dashboard Startup Guide](sdd-startup-guide) to lear
 
 # All Done
 
-Congratulations, you went from a box of bits and pieces to having a working WeatherSat streaming live data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom.
+Congratulations, you went from a box of bits and pieces to having a working WeatherSat streaming data to the Space Data Dashboard! You and your students will be able to design and run experiments in the classroom.
 
 Now that you've been through this Quick Start Guide, you have worked through all of the potential stumbling blocks. Let's review what we've learned:
 
 1. Downloaded and installed the drivers needed for your computer to program the xChips
-2. Flashed the CW01 xChip with the latest XinaBox firmware
+2. Flashed the CW01 and PI01 xChips with the latest XinaBox firmware
 3. Connected to your CW01 and configured it to use your Wi-Fi internet connection
-4. Added your CW01 to the Space Data Dashboard
-5. Plotted your live data on the Space Data Dashboard and downloaded your data
+4. Added your CW01 to the Space Data Dashboard (SDD)
+5. Plotted your data suites on the Space Data Dashboard (SDD) and downloaded your data
 
 That's a lot of stuff! These skills will let you tackle nearly any issue you may encounter while running Phase 1 of the ThinSat Program.
 
