@@ -5,17 +5,16 @@
 
 ***
 
-# Engineering Model
+# WeatherSat
 * [[Quick Start Guide|quick-start]]
 * [[FlashTool|flashtool]]
 * [Data Dashboard](SDD-Startup-Guide)
 * [[Troubleshooting | troubleshooting]]
 
-# Balloon Launch
+# FlatSat Launch
 
 * [[xLoader|xloader]]
-* [[Blynk App|blynk]]
-* [[Build your WeatherSat|Build-your-WeatherSat]]
+* [[Build your FlatSat|Build-your-FlatSat]]
 * [[Build your Ground Station|Build-your-Ground-Station]]
 
 # Coding Labs
