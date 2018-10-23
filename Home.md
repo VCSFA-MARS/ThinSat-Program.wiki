@@ -4,7 +4,7 @@
 
 The [Quick Start Guide](quick-start) has been made to help teachers and students collect data on an engineering model and display it on the Data Dashboard. The engineering model does not get launched on the balloon but will help you test sensors and work through any difficulties connecting to the Data Dashboard.
 
-There are enough xChips in your ThinSat kit to make 10 Engineering Models.
+There are enough xChips in your ThinSat kit to make 5 WeatherSats.
 
 [Get Data to the Dashboard: A Flowchart](https://github.com/VCSFA-MARS/ThinSat-Program/blob/master/Teacher%20Resources/)
 
