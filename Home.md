@@ -24,17 +24,21 @@ There are enough xChips in your ThinSat kit to make 10 Engineering Models.
 
 ***
 
-# Phase 1 Balloon Launch
+# Phase 1 Launch
 
-The Balloon launch is the grand finale of Phase 1. You will build a Ground Station and WeatherSat. Here we will add the radio modules and get ready for remote communications.
+The launch is the grand finale of Phase 1. You will build a Ground Station and WeatherSat. Here we will add the radio modules and get ready for remote communications.
 
-There are enough xChips in your XinaBox kit to make one WeatherSat and one Ground Station.
+There are enough xChips in your XinaBox kit to make two FlatSats and one Ground Station.
+
+To launch the FlatSat there are two options:
+1. Use tethered helium balloons, or
+2. Use a drone.
 
 [[Launch Day Checklist]]
 
 [Use xLoader to flash your radio chips](xloader)
 
-[Build your WeatherSat](Build-your-WeatherSat)
+[Build your FlatSat](Build-your-WeatherSat)
 
 [Build your Ground Station](Build-your-Ground-Station)
 
