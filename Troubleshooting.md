@@ -76,29 +76,22 @@ Please review the [Internet Requirements Guide](internet\ThinSat-Internet-Requir
 Your OD01 will display an error code when something is wrong. The following table lists the error codes, their meaning, and a suggested resolution
 
 Error Codes:
-CODE	DESCRIPTION	RESOLUTION
-E100	SW01 error	
-Reseat the SW01 and the connector. Try a different SW01
-
-F101	SL01 error	
-Reseat the SL01 and the connector. Try a different SL01
-
-E102	SI01 error	
-Reseat the SI01 and the connector. Try a different SI01
-
-E103	SN01 error	
-Reseat the SN01 and the connector. Try a different SN01
-
-E200	Blynk Connection Failed on ports 80 and 8442	No connection to the Blynk server. Reconfigure the CW01 and submit the "Configure Blynk" page with a blank "Auth Token" or work with IT to ensure the Blynk server and ports aren't blocked by the firewall. Using a cell phone hotspot is a good short term solution.
-E201	Blynk Auth Token error	 
-E300	MQTT Connection failed on ports 80, 1883, or 8883	Work with IT to ensure the MQTT server and ports aren't blocked. Using a cell phone hotspot is a good short term solution.
-E301	MQTT Broker Publish Fail	Typically caused by temporary loss of interest connection by the CW01. Check your Wi-Fi router.
-E400	Captive Portal Index Invalid	The "smallsat" index is missing. Re-configure your CW01 and leave the default value in place.
-E401	Captive Portal Longitude Invalid	You are using degrees or East and West instead of the +/- decimal  convention.
-E402	Captive Portal Latitude Invalid	You are using degrees or East and West instead of the +/- decimal  convention. 
-E403	Captive Portal Altitude Invalid	 
-E404	User has not set a unit name which is required.	N/A prior to v1.316
-E405	User has not set a Organization which is required	N/A prior to v1.316
+|Code|    Description    |    Resolution    |
+|-------|------------------|------------|
+|E100| SW01 error| Reseat the SW01 and the connector. Try a different SW01|
+|F101| SL01 error| Reseat the SL01 and the connector. Try a different SL01|
+|E102| SI01 error| Reseat the SI01 and the connector. Try a different SI01|
+|E103| SN01 error| Reseat the SN01 and the connector. Try a different SN01|
+|E200| Blynk Connection Failed on ports 80 and 8442| No connection to the Blynk server. Reconfigure the CW01 and submit the "Configure Blynk" page with a blank "Auth Token" or work with IT to ensure the Blynk server and ports aren't blocked by the firewall. Using a cell phone hotspot is a good short term solution.|
+|E201| Blynk Auth Token error	 
+|E300| MQTT Connection failed on ports 80, 1883, or 8883| Work with IT to ensure the MQTT server and ports aren't blocked. Using a cell phone hotspot is a good short term solution.|
+|E301| MQTT Broker Publish Fail| Typically caused by temporary loss of interest connection by the CW01. Check your Wi-Fi router.|
+|E400| Captive Portal Index Invalid| The "smallsat" index is missing. Re-configure your CW01 and leave the default value in place.|
+|E401| Captive Portal Longitude Invalid| You are using degrees or East and West instead of the +/- decimal  convention.|
+|E402||Captive Portal Latitude Invalid| You are using degrees or East and West instead of the +/- decimal convention. |
+|E403| Captive Portal| Altitude Invalid|
+|E404| User has not set a unit name which is required.| N/A prior to v1.316|
+|E405| User has not set a Organization which is required| N/A prior to v1.316|
  
 ***
 
