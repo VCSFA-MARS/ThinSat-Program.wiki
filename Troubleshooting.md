@@ -77,6 +77,7 @@ Your OD01 will display an error code when something is wrong. The following tabl
 
 Error Codes:
 |Code|    Description    |    Resolution    |
+
 |-------|------------------|------------|
 |E100| SW01 error| Reseat the SW01 and the connector. Try a different SW01|
 |F101| SL01 error| Reseat the SL01 and the connector. Try a different SL01|
